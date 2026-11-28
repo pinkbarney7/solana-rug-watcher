@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:51:01",
+ "updated": "2026-11-28T21:08:51",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -159,18 +159,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-27T11:23:11+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "8kXyaKo95LDMq2ZyNqdKzwnoRXVYWYoioNrZuBgNuwX7",
-   "ticker": "SuperFIONA",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T08:57:37+00:00",
    "path": "young"
   },
   {
