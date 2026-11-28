@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:00:44",
+ "updated": "2026-11-28T17:18:06",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -125,19 +125,6 @@
    "path": "survivor"
   },
   {
-   "mint": "4szpC6VF7muZ5rjgxxAjV6r3hQb4BgHPAcJbykjsUGfp",
-   "ticker": "Thanksgivi",
-   "risk": 67,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link",
-    "exit test"
-   ],
-   "scored_at": "2026-11-27T05:17:44+00:00",
-   "path": "young"
-  },
-  {
    "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
    "ticker": "MPLX",
    "risk": 74,
@@ -161,18 +148,6 @@
    ],
    "scored_at": "2026-11-27T05:42:32+00:00",
    "path": "young"
-  },
-  {
-   "mint": "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
-   "ticker": "CYBERLEEK",
-   "risk": 39,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T05:09:10+00:00",
-   "path": "survivor"
   },
   {
    "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
