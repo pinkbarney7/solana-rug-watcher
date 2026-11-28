@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:21:08",
+ "updated": "2026-11-28T22:32:30",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -122,19 +122,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T13:06:48+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
-   "ticker": "MPLX",
-   "risk": 74,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "authorities",
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T10:27:19+00:00",
    "path": "survivor"
   },
   {
