@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-11-28 18:33 UTC
+# Outcomes (DEX Screener, free) - 2026-11-28 18:43 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,9 +6,8 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 10 | 2.4% | 3 |
 | CAUTION | 6h | 8 | -2.4% | 3 |
-| SKIP | 1h | 29 | -1.3% | 12 |
-| SKIP | 6h | 29 | -24.8% | 14 |
-| SKIP | 24h | 2 | -6.1% | 1 |
+| SKIP | 1h | 27 | -1.9% | 12 |
+| SKIP | 6h | 27 | -73.9% | 14 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
@@ -49,5 +48,3 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | -0.7% / liq $1,966,219 | -2.8% / liq $1,948,774 | - |
 | NBA | `AjucUKL3i8wh7SvFL9h5cZbWkd3M9JibLkdvRJKppump` | SKIP | 57 | -99.7% / liq $1,655 | -99.7% / liq $1,645 | - |
 | MEMECARD | `8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump` | SKIP | 60 | -94.7% / liq $22,845 | -99.9% / liq $2,091 | - |
-| pippin | `Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump` | SKIP | 52 | -0.9% / liq $3,320,613 | -2.7% / liq $3,287,061 | -6.1% / liq $3,205,247 |
-| GAIB | `2JjmRdQ71UzAUkTCGsFXNEBdqYBAbh9LMzSb8eHnzYJT` | SKIP | 53 | 19.2% / liq $198,665 | 91.9% / liq $166,196 | -100.0% / liq $0 |
