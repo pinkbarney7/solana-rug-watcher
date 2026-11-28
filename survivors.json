@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:52:03",
+ "updated": "2026-11-28T22:03:38",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -159,32 +159,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-27T11:23:11+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "3UPbAqDetbPp8dVbBm8qXtV27zvVnedZryterN8rGtAo",
-   "ticker": "MOSTO",
-   "risk": 69,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link",
-    "exit test"
-   ],
-   "scored_at": "2026-11-27T10:00:10+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "9p3H9N4sbSTaBe95stavYTH3b4B5gcQUjsJF1BTNCBze",
-   "ticker": "PETER",
-   "risk": 69,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link",
-    "exit test"
-   ],
-   "scored_at": "2026-11-27T10:00:08+00:00",
    "path": "young"
   },
   {
