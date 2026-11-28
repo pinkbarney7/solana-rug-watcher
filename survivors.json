@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:08:51",
+ "updated": "2026-11-28T21:15:00",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -172,18 +172,6 @@
    ],
    "scored_at": "2026-11-27T09:38:25+00:00",
    "path": "young"
-  },
-  {
-   "mint": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
-   "ticker": "ALCH",
-   "risk": 51,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T09:13:16+00:00",
-   "path": "survivor"
   },
   {
    "mint": "3UPbAqDetbPp8dVbBm8qXtV27zvVnedZryterN8rGtAo",
