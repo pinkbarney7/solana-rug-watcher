@@ -1,5 +1,5 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-11-28 17:23 EST. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-11-28 17:39 EST. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
 Closed: 57 | Open: 1 | Not opened (failed sell gate): 0
 Win rate 23% | avg return -24.7% | expectancy $-6.18 per $25 trade | total $-352.03
@@ -7,7 +7,7 @@ Win rate 23% | avg return -24.7% | expectancy $-6.18 per $25 trade | total $-352
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
 | Fireball | [`B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump`](https://pump.fun/coin/B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump) | scored_fast_scan | CAUTION | 2026-11-28 13:08 EST | closed (stop -50%) | -63.5% |
-| Mona | [`4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy`](https://dexscreener.com/solana/4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy) | scored_fast_scan | CAUTION | 2026-11-28 13:08 EST | open | +68.6% |
+| Mona | [`4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy`](https://dexscreener.com/solana/4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy) | scored_fast_scan | CAUTION | 2026-11-28 13:08 EST | open | +83.8% |
 | NINE | [`GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB`](https://dexscreener.com/solana/GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB) | scored_fast_scan | CAUTION | 2026-11-28 08:05 EST | closed (pool dead/delisted (-100%)) | -100.0% |
 | BASKET | [`RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4`](https://dexscreener.com/solana/RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4) | scored_fast_scan | CAUTION | 2026-11-28 08:05 EST | closed (pool dead/delisted (-100%)) | -100.0% |
 | Snowball | [`9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`](https://pump.fun/coin/9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump) | scored_fast_scan | CAUTION | 2026-11-27 13:06 EST | closed (stop -50%) | -57.6% |
