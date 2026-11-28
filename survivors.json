@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:16:33",
+ "updated": "2026-11-28T23:27:05",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -135,18 +135,6 @@
    ],
    "scored_at": "2026-11-27T13:09:21+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "G2ZDG8q3QMYk3KR58JFFYsvaTk4Gy94UzMo7Re7spump",
-   "ticker": "KAI",
-   "risk": 66,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T11:23:11+00:00",
-   "path": "young"
   },
   {
    "mint": "4AnNhsdRfTEkXN2NDpxwayhqu68pj7hFRuhCAotppXgG",
