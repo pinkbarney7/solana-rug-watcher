@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:38:03",
+ "updated": "2026-11-28T21:47:48",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -159,18 +159,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-27T11:23:11+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "6DARe6XUHsxgmF49Fxb3hE4NnnTqfHYHc8ryHUyE5Aym",
-   "ticker": "future",
-   "risk": 56,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T09:38:25+00:00",
    "path": "young"
   },
   {
