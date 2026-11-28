@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:30:42",
+ "updated": "2026-11-28T20:48:28",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -171,18 +171,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-27T08:57:37+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "Me3c36ueyXkeTSdDDHLMydKfB7H7bDbo4Qdz2FoVi2z",
-   "ticker": "Kibo",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T08:46:29+00:00",
    "path": "young"
   },
   {
