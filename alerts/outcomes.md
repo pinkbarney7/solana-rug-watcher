@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-11-28 23:27 UTC
+# Outcomes (DEX Screener, free) - 2026-11-28 23:40 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -11,6 +11,10 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
+| STEADY | `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT` | SKIP | 52 | - | - | - |
+| Fartcoin  | `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump` | SKIP | 56 | - | - | - |
+| CEO | `FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat` | CAUTION | 33 | - | - | - |
+| UGOS | `FTF6S5GJvnBMcKALHZFP5Lbg9DeEEqtdrVBBraUYpump` | SKIP | 67 | - | - | - |
 | BITCOINU | `54TPNZr3giK5DFkBgUGjn9WR88a9G876mW6XMpB6gfty` | CAUTION | 47 | 8.2% / liq $219,096 | -76.9% / liq $0 | - |
 | BASKET | `RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4` | CAUTION | 47 | 7.8% / liq $0 | -100.0% / liq $0 | - |
 | NINE | `GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB` | CAUTION | 47 | 23.9% / liq $220,159 | -74.8% / liq $0 | - |
