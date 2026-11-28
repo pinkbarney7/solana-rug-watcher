@@ -1,18 +1,18 @@
-# Outcomes (DEX Screener, free) - 2026-11-28 18:43 UTC
+# Outcomes (DEX Screener, free) - 2026-11-28 18:54 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
 | CAUTION | 1h | 10 | 2.4% | 3 |
-| CAUTION | 6h | 8 | -2.4% | 3 |
+| CAUTION | 6h | 9 | -7.2% | 4 |
 | SKIP | 1h | 27 | -1.9% | 12 |
 | SKIP | 6h | 27 | -73.9% | 14 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
 | BITCOINU | `54TPNZr3giK5DFkBgUGjn9WR88a9G876mW6XMpB6gfty` | CAUTION | 47 | 8.2% / liq $219,096 | - | - |
-| BASKET | `RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4` | CAUTION | 47 | 7.8% / liq $0 | - | - |
+| BASKET | `RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4` | CAUTION | 47 | 7.8% / liq $0 | -100.0% / liq $0 | - |
 | NINE | `GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB` | CAUTION | 47 | 23.9% / liq $220,159 | -74.8% / liq $0 | - |
 | GOAT | `Ja83qGTqk9eDcrW3X86r217J6eF3X5DYQ9eoPGDqDS6` | CAUTION | 47 | 7.9% / liq $0 | 7.9% / liq $0 | - |
 | Mojave | `3kzBSsT32SyWx8QyGihmbena8v1w2mW7cCWtwHnwx2WW` | CAUTION | 47 | -76.6% / liq $0 | -76.6% / liq $0 | - |
