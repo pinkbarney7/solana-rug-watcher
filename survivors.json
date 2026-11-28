@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:09:40",
+ "updated": "2026-11-28T23:16:33",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -159,19 +159,6 @@
    ],
    "scored_at": "2026-11-27T11:49:00+00:00",
    "path": "young"
-  },
-  {
-   "mint": "TTWofwAge91oFhZs7kpQdyrVRkmevgM88xijGvQFbKo",
-   "ticker": "TTWO",
-   "risk": 72,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "authorities",
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T11:11:24+00:00",
-   "path": "survivor"
   },
   {
    "mint": "A2mkRc2RBbXgF63av2kNjiA3JtqybM5UnzQyRsNRaRVg",
