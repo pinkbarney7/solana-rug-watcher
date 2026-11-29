@@ -27426,12 +27426,13 @@
   {
    "address": "52BaskN1ESY2UK24PWN2aRhCsgTYKeFGL9xQZ141BGuP",
    "label": "bundle buyer (sold into retail)",
-   "evidence": "Took 20.5% of USDP in launch slot +0 and now holds 0.0%; USDP SKIP (#7 insider FAIL; outcome alive) | Took 20.4% of USOE in launch slot +0 and now holds 0.0%; USOE SKIP (#7 insider FAIL; outcome rugged)",
+   "evidence": "Took 20.5% of USDP in launch slot +0 and now holds 0.0%; USDP SKIP (#7 insider FAIL; outcome alive) | Took 20.4% of USOE in launch slot +0 and now holds 0.0%; USOE SKIP (#7 insider FAIL; outcome rugged) | Took 20.3% of UGOS in launch slot +0 and now holds 0.0%; UGOS SKIP (#15 rug-list link; #7 insider FAIL; outcome survived)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-10-27",
    "linked_mints": [
     "Hzj2prxgVw7HzryZCiTd7xCcNKF7HvYGkobxhKunpump",
-    "CSKHwfFbBByq2SH8J9UfuNHapyJYLwGTghxxbHwApump"
+    "CSKHwfFbBByq2SH8J9UfuNHapyJYLwGTghxxbHwApump",
+    "FTF6S5GJvnBMcKALHZFP5Lbg9DeEEqtdrVBBraUYpump"
    ],
    "confidence": "medium",
    "roles": [
@@ -35956,6 +35957,585 @@
    "confidence": "medium",
    "roles": [
     "creator"
+   ]
+  },
+  {
+   "address": "D9e2AM1RCUsq7QwV8xEkW4woh8qWcceMh6xSm8j6XUkm",
+   "label": "MemeGuys creator",
+   "evidence": "Deployer of MemeGuys (5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump); coordinated-launch FAIL (#14)",
+   "source": "learn_rugs.py (scorecard Helius + DexS/GeckoTerminal)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "address": "3afMNi2J5JjE7JhczoNfdBchHtgBRZ2cRN2gELbXA1y7",
+   "label": "Memeball creator",
+   "evidence": "Deployer of Memeball (9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump); coordinated-launch FAIL (#14)",
+   "source": "learn_rugs.py (scorecard Helius + DexS/GeckoTerminal)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "address": "9F79zavDyCyQy1zG64tvCh31PrANScbEDU16supfA4E8",
+   "label": "Memeball operator funder",
+   "evidence": "Funded Memeball creator + 27 other checked wallet(s); cluster got 89.4% at launch; coordinated-launch FAIL (#14)",
+   "source": "learn_rugs.py (scorecard Helius + DexS/GeckoTerminal)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium"
+  },
+  {
+   "address": "AzKqmCn9rDpvLqw6ccAAz3uBaQMzqu3qqeb6VDx7Lz3r",
+   "label": "creator",
+   "evidence": "Deployer of MoonBoy (GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump); MoonBoy SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "775QCcN3ZYXMx137YbtogqyoX9X82b8qf3FrzauqHLWE",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the MoonBoy creator (13.126 SOL); MoonBoy SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "8paHy6unmPadYdVkPVZRfMn7aQBxBJ1yCxQggKRf46bi",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 8.5% of MoonBoy in launch slot +1 and now holds 0.0%; MoonBoy SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "HNz5mUJz8Woksrr5TxfT7WdsRvJocaSBL26YVYD6qEPD",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 10.8% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "TB9xkf44DN9chDU35HcbKHx2Qa843Ej76TLNWDYYtWv",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 10.7% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7brtcaGbAbL7mXsBqH18eQGSBy4LtkBEJ5C1kYBbUZaq",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 9.8% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "Fk54u4L1EF8ijLkuiV16PSdTiuyyYG3JrB1AnADFnbny",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 9.7% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "4aDb1tqhowtTRnwkprTPWnqfmbhrchGoWFzHdXAviHRa",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 8.0% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "FfPVqwV2Z6aMXn6ATYkaoRLLCMVS7LA4moYRBtPz7djU",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 7.3% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "3wSB6SrQW76hsicRpby91oLX2jyvUGnyV24L6UHDx41g",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 6.5% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "H34AWqetCn7XZRNmM2Fagd6HFiBJdbrktpcwLMEAXTeT",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.7% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "9dpgu9Ae27p5n7PuQeiGp4YVjwycG2sMApTcdEig6fiF",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.6% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "4tmr88U2qcbNDXCP14eNLkaDrTY8NuExvms915cJxtsm",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.6% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "EYf9Asm6n2MX1wcXAsCKhaW9rQKzWx52HrsFPf13mhGq",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.4% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "J4oSrNPJMrb6Kz2JbuRu6Z3Eyzy4U3oYu4nBEFPd42rH",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.2% of MemeGuys in launch slot +0 and now holds 0.0%; MemeGuys SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7UY3b9xbkyFozr8bJqKLdcX7hZ7ZDuDcgczjd24Em6wp",
+   "label": "creator",
+   "evidence": "Deployer of STEADY (AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT); STEADY SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "9t3Fry1xt8a1RufZrGFBGyPucLkqgH7e75LaqEwsq4ZP",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the STEADY creator (3.000 SOL); STEADY SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
+   "label": "creator",
+   "evidence": "Deployer of KarenBench (6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump); KarenBench SKIP (#15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "4sWSFGcgUAkaZQxSGMCXQsZnjLPtmRvrbntUHkfQ7VgL",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the KarenBench creator (0.192 SOL); KarenBench SKIP (#15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "CekgnQ8uXndjwpM2RpSitgr46USTieTNJ3Zs6VkEm3qN",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 15.1% of KarenBench in launch slot +0 and now holds 0.0%; KarenBench SKIP (#15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "87NUxacC731aCus2GMKfJHNEiZZW9RigWRKBV453PcLv",
+   "label": "creator",
+   "evidence": "Deployer of UGOS (FTF6S5GJvnBMcKALHZFP5Lbg9DeEEqtdrVBBraUYpump); UGOS SKIP (#15 rug-list link; #7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "FTF6S5GJvnBMcKALHZFP5Lbg9DeEEqtdrVBBraUYpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "5uej6bhxmEduUptJ8ujQzFXkjeGjCT1c8ZR14AKkzmci",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the UGOS creator (7763.094 SOL); UGOS SKIP (#15 rug-list link; #7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "FTF6S5GJvnBMcKALHZFP5Lbg9DeEEqtdrVBBraUYpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "J3k4T9XHhhAGrZ64ukcya19FApC8jf8xaTWwYJfjTR4p",
+   "label": "creator",
+   "evidence": "Deployer of WOJAK (8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump); WOJAK SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "877rQNS5gzqpXdbgZigyx9ytFsuedskq5CRK6EDyDn3N",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.5% of WOJAK in launch slot +2 and now holds 0.0%; WOJAK SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "JEFAgDsq4SYPomUHekjwE1BSsMVf4KsvZ572Hr17uLXY",
+   "label": "creator",
+   "evidence": "Deployer of CEO (FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat); CEO SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "Fv8JdUf3f5nqmbyQEs19PQZVA1m9Cn8sWroVD4tCvbUU",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 11.3% of CEO in launch slot +0 and now holds 0.0%; CEO SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7sdQr1E2DKXsj3gRCpY2pQMr5q1SXRVX2byo4BjZsQ8F",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.3% of CEO in launch slot +0 and now holds 0.0%; CEO SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "E5HS3Cv18wFJzzXx3czSKoWE2xsmDewqJiwbvrZN4Neb",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.0% of CEO in launch slot +0 and now holds 0.0%; CEO SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "67ipNJbzft831GusAKED2wDiBB3xagfTrSoAuSL14Fwg",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 10.8% of Memeball in launch slot +0 and now holds 0.2%; Memeball SKIP (#14 FAIL coordinated launch; #12 launch bundle 89%; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "3Pk4vuPaj42Gra3Uge2U622QuhBaWm7CbDn56WZg5gEE",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 10.5% of Memeball in launch slot +0 and now holds 0.2%; Memeball SKIP (#14 FAIL coordinated launch; #12 launch bundle 89%; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "DYHrzL94Y4TBcb62XxK5LessxvY7M5hs8ppXnRZe9AGZ",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 10.4% of Memeball in launch slot +0 and now holds 0.2%; Memeball SKIP (#14 FAIL coordinated launch; #12 launch bundle 89%; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "HomVyoot7ZTWyAsi9c1JSewFC3CFqckRFCiLepNxi5TR",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 9.5% of Memeball in launch slot +0 and now holds 0.1%; Memeball SKIP (#14 FAIL coordinated launch; #12 launch bundle 89%; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7BNXX4jzvRsEXa1qxLDMCNzmpzCPF9ZiTnCDkcUm2L23",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 8.3% of Memeball in launch slot +0 and now holds 0.2%; Memeball SKIP (#14 FAIL coordinated launch; #12 launch bundle 89%; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "J3qCKT9gbYGfUEnVC9emXZTDgJN9U9v4zkyqoTkWJEka",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 8.2% of Memeball in launch slot +0 and now holds 0.2%; Memeball SKIP (#14 FAIL coordinated launch; #12 launch bundle 89%; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "5qV6pwC9CzxR45Xse1Km7G3tYAcDWqo5GYq7pFxfbbo2",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 6.6% of Memeball in launch slot +0 and now holds 0.2%; Memeball SKIP (#14 FAIL coordinated launch; #12 launch bundle 89%; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "A5jZ1C4ucHqfFPki9gAWMg7WKPX21gZc5rYLWKP639bv",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.9% of Memeball in launch slot +0 and now holds 0.2%; Memeball SKIP (#14 FAIL coordinated launch; #12 launch bundle 89%; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "4A6WziwfPNKSf3CwP4h18XvcCHknnPBioJQjy6FZGn7u",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.9% of Memeball in launch slot +0 and now holds 0.0%; Memeball SKIP (#14 FAIL coordinated launch; #12 launch bundle 89%; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7AqukHWQW9KwvkVpd8YDqGmAjiXwoNxtPacdHjJgkJki",
+   "label": "creator",
+   "evidence": "Deployer of TESLASI (BqgyEAaWTbbSEaY8nJ6dsFEMh1jtCAKQk472AqcqWmyd); TESLASI SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "BqgyEAaWTbbSEaY8nJ6dsFEMh1jtCAKQk472AqcqWmyd"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "ALzbb6aoCWTns2yGv2KmTeLcj5Ko2ZF4dpRWsKBRsoRC",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the TESLASI creator (723.406 SOL); TESLASI SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "BqgyEAaWTbbSEaY8nJ6dsFEMh1jtCAKQk472AqcqWmyd"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
    ]
   }
  ]
