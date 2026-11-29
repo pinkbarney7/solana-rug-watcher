@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:53:34",
+ "updated": "2026-11-29T23:07:45",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -157,42 +157,6 @@
    ],
    "scored_at": "2026-11-28T12:07:47+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "43B7Qd2Xy2Dw2bjEN4kB8APjMegz1yZNSW789YFeAsap",
-   "ticker": "NIAN",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T11:03:20+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
-   "ticker": "VINE",
-   "risk": 50,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T11:05:43+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "9ug1ZrRRA62yA24LbTLN1pSbwL1vvNK6mXc2gvgYmpBg",
-   "ticker": "DOG",
-   "risk": 47,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T11:03:47+00:00",
-   "path": "young"
   },
   {
    "mint": "3b71UijUNK5iVRCAeBRorB4A8Y3qErdAhMcoTX28gXS6",
