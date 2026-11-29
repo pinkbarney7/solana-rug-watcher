@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:55:46",
+ "updated": "2026-11-29T22:04:59",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -168,18 +168,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T11:03:20+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "2X879XRBj6J4KvnR2qLhSGnVf2rXj9UGmrexj2wR36d6",
-   "ticker": "USFF",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T09:56:38+00:00",
    "path": "young"
   },
   {
