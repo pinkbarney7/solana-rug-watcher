@@ -1,12 +1,12 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-11-29 07:51 EST. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-11-29 08:16 EST. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
 Closed: 58 | Open: 1 | Not opened (failed sell gate): 0
 Win rate 22% | avg return -26.0% | expectancy $-6.50 per $25 trade | total $-377.03
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| MoonBoy | [`GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`](https://pump.fun/coin/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump) | scored_fast_scan | CAUTION | 2026-11-28 18:11 EST | open | +5.5% |
+| MoonBoy | [`GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`](https://pump.fun/coin/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump) | scored_fast_scan | CAUTION | 2026-11-28 18:11 EST | open | +5.6% |
 | Fireball | [`B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump`](https://pump.fun/coin/B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump) | scored_fast_scan | CAUTION | 2026-11-28 13:08 EST | closed (stop -50%) | -63.5% |
 | Mona | [`4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy`](https://dexscreener.com/solana/4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy) | scored_fast_scan | CAUTION | 2026-11-28 13:08 EST | closed (pool dead/delisted (-100%)) | -100.0% |
 | NINE | [`GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB`](https://dexscreener.com/solana/GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB) | scored_fast_scan | CAUTION | 2026-11-28 08:05 EST | closed (pool dead/delisted (-100%)) | -100.0% |
