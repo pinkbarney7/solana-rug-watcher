@@ -36537,6 +36537,104 @@
    "roles": [
     "creator funder"
    ]
+  },
+  {
+   "address": "4Thiubku99nMDvEqZeWcw2cgpcJNR7KN1S4xEiYWhosD",
+   "label": "creator",
+   "evidence": "Deployer of USAR (AcPnnNVuQifprGdp3rEYMhv7V9KsyehydXFvfr9pump); USAR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "AcPnnNVuQifprGdp3rEYMhv7V9KsyehydXFvfr9pump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "8NUDDDHGBPndsj6CdpCf3QhYdKAGDxvSqhjq9n7AY5iE",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the USAR creator (0.100 SOL); USAR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "AcPnnNVuQifprGdp3rEYMhv7V9KsyehydXFvfr9pump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "GCSofWLhgrz769yyXZL3rjSYkKz97EAWHYdy9K7wNsDZ",
+   "label": "creator",
+   "evidence": "Deployer of Ani (GtFk3sLt1VrbR2PbiFQ1ink5KzReXZ1cKZD6WYBAaDyo); Ani SKIP (#15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "GtFk3sLt1VrbR2PbiFQ1ink5KzReXZ1cKZD6WYBAaDyo"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "7Biv4NyW2JcXnEAhUtZhvAzcuqtQkhgwBoSBbzia5RJ6",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the Ani creator (1139.381 SOL); Ani SKIP (#15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "GtFk3sLt1VrbR2PbiFQ1ink5KzReXZ1cKZD6WYBAaDyo"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "DnGYBnRjXt4ZZrSHYAN5R17sYfJd9LBEeihMyFt2TEfS",
+   "label": "creator",
+   "evidence": "Deployer of USOI (2QDF1SakZ6udbcHAT83B6q7EYnvSH13vTVwiZywKpump); USOI SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "2QDF1SakZ6udbcHAT83B6q7EYnvSH13vTVwiZywKpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "HfzHgTRXKdzbUpdesoXjT6KvEgVbFhcf92jQqedQDcAj",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the USOI creator (6367.579 SOL); USOI SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "2QDF1SakZ6udbcHAT83B6q7EYnvSH13vTVwiZywKpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "64GEJKwcGUZYe9RtQZsXhiLqWdKo8tzJwjGr5DwLznLE",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 20.3% of USOI in launch slot +0 and now holds 0.0%; USOI SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "2QDF1SakZ6udbcHAT83B6q7EYnvSH13vTVwiZywKpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
   }
  ]
 }
