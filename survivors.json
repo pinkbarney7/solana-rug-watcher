@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:17:35",
+ "updated": "2026-11-29T00:28:58",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -147,19 +147,6 @@
     "exit test"
    ],
    "scored_at": "2026-11-27T12:34:48+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "A2pRKGwsyLi47pLZEaJah17cN2CHezPrEYfwDpP1tL5R",
-   "ticker": "UATF",
-   "risk": 56,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link",
-    "exit test"
-   ],
-   "scored_at": "2026-11-27T12:17:41+00:00",
    "path": "survivor"
   },
   {
