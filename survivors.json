@@ -1,18 +1,6 @@
 {
- "updated": "2026-11-29T04:15:01",
+ "updated": "2026-11-29T13:23:28",
  "coins": [
-  {
-   "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
-   "ticker": "pippin",
-   "risk": 52,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T16:36:22+00:00",
-   "path": "survivor"
-  },
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "ticker": "SPCX",

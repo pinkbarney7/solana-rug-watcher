@@ -1,49 +1,22 @@
-# Outcomes (DEX Screener, free) - 2026-11-29 04:15 UTC
+# Outcomes (DEX Screener, free) - 2026-11-29 13:23 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
-| CAUTION | 1h | 10 | 2.4% | 3 |
-| CAUTION | 6h | 9 | -32.7% | 5 |
-| SKIP | 1h | 26 | -1.0% | 12 |
-| SKIP | 6h | 23 | -73.9% | 14 |
+| CAUTION | 1h | 5 | 7.9% | 2 |
+| CAUTION | 6h | 5 | -74.8% | 4 |
+| CAUTION | 24h | 3 | -99.6% | 3 |
+| SKIP | 1h | 3 | 0.8% | 0 |
+| SKIP | 6h | 3 | 14.6% | 0 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| STEADY | `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT` | SKIP | 52 | 53.0% / liq $71,111 | - | - |
-| Fartcoin  | `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump` | SKIP | 56 | -0.5% / liq $4,538,489 | - | - |
-| CEO | `FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat` | CAUTION | 33 | -20.7% / liq $83,067 | - | - |
-| UGOS | `FTF6S5GJvnBMcKALHZFP5Lbg9DeEEqtdrVBBraUYpump` | SKIP | 67 | 0.8% / liq $1,048,991 | - | - |
-| BITCOINU | `54TPNZr3giK5DFkBgUGjn9WR88a9G876mW6XMpB6gfty` | CAUTION | 47 | 8.2% / liq $219,096 | -76.9% / liq $0 | - |
-| BASKET | `RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4` | CAUTION | 47 | 7.8% / liq $0 | -100.0% / liq $0 | - |
-| NINE | `GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB` | CAUTION | 47 | 23.9% / liq $220,159 | -74.8% / liq $0 | - |
+| STEADY | `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT` | SKIP | 52 | 53.0% / liq $71,111 | 202.8% / liq $100,231 | - |
+| Fartcoin  | `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump` | SKIP | 56 | -0.5% / liq $4,538,489 | -1.9% / liq $4,519,161 | - |
+| CEO | `FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat` | CAUTION | 33 | -20.7% / liq $83,067 | 41.2% / liq $111,580 | - |
+| UGOS | `FTF6S5GJvnBMcKALHZFP5Lbg9DeEEqtdrVBBraUYpump` | SKIP | 67 | 0.8% / liq $1,048,991 | 14.6% / liq $1,122,229 | - |
+| BITCOINU | `54TPNZr3giK5DFkBgUGjn9WR88a9G876mW6XMpB6gfty` | CAUTION | 47 | 8.2% / liq $219,096 | -76.9% / liq $0 | -99.6% / liq $0 |
+| BASKET | `RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4` | CAUTION | 47 | 7.8% / liq $0 | -100.0% / liq $0 | -100.0% / liq $0 |
+| NINE | `GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB` | CAUTION | 47 | 23.9% / liq $220,159 | -74.8% / liq $0 | -74.8% / liq $0 |
 | GOAT | `Ja83qGTqk9eDcrW3X86r217J6eF3X5DYQ9eoPGDqDS6` | CAUTION | 47 | 7.9% / liq $0 | 7.9% / liq $0 | - |
-| Mojave | `3kzBSsT32SyWx8QyGihmbena8v1w2mW7cCWtwHnwx2WW` | CAUTION | 47 | -76.6% / liq $0 | -76.6% / liq $0 | - |
-| BITCOINU | `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump` | SKIP | 59 | -12.8% / liq $72,253 | 7.5% / liq $81,540 | - |
-| USD2 | `7Hdb2CicU2eMs3Q4CRQUs8P6eesk81i1qeVrujJAZ3en` | SKIP | 53 | -76.6% / liq $0 | 401.9% / liq $0 | - |
-| Optimus | `3b71UijUNK5iVRCAeBRorB4A8Y3qErdAhMcoTX28gXS6` | SKIP | 53 | -75.1% / liq $0 | -75.1% / liq $0 | - |
-| BASKET | `Gn9a2aeZaWU5NWRwwsem8G2HHnPkta6Mb1LgDFWNoMH` | SKIP | 53 | 0.6% / liq $0 | 0.6% / liq $0 | - |
-| DOG | `9ug1ZrRRA62yA24LbTLN1pSbwL1vvNK6mXc2gvgYmpBg` | SKIP | 53 | 25.8% / liq $182,737 | -76.8% / liq $0 | - |
-| COMM | `3SPuqaCE2tTfTSr5Kn9sNh9J1VQJRtW6yNiEj32Mjh3X` | SKIP | 53 | -75.8% / liq $0 | -75.8% / liq $0 | - |
-| VINE | `6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump` | SKIP | 47 | -1.0% / liq $1,466,546 | -2.1% / liq $1,452,498 | - |
-| GTAVI | `AbCdnrykKCfAFEDAbjj4zrJN1e9zhKWAXKYXy21cu85a` | SKIP | 53 | -78.3% / liq $0 | -78.3% / liq $0 | - |
-| Optimus | `9H9yEtVcGt3cG2NWA94W3C28KXM3mZpsz4D7wR7Bzin7` | SKIP | 53 | -78.7% / liq $0 | -78.7% / liq $0 | - |
-| STEADY | `RRkWU2bsiAYbJeCL6VnWYtHL3u7YWBW553hLUJZMYXU` | SKIP | 53 | 0.7% / liq $0 | 0.7% / liq $0 | - |
-| STEADY | `Fywat1sPFqt1EZr1Ki8aUsvJggMPUknGaTyBxPZE8LS` | SKIP | 53 | -100.0% / liq $0 | -100.0% / liq $0 | - |
-| USFF | `2X879XRBj6J4KvnR2qLhSGnVf2rXj9UGmrexj2wR36d6` | SKIP | 53 | -75.9% / liq $0 | -75.9% / liq $0 | - |
-| WLFI | `9Shv9yqweJVTBvAPA9Cgk2wvmaSqvSadMHb4SmB98uAK` | SKIP | 53 | -75.5% / liq $0 | -75.5% / liq $0 | - |
-| paired | `Bx5Ax1HrQfiJoB1e6CKyMZ6dAbFeGo4qN7rVY1emJBsL` | SKIP | 53 | -100.0% / liq $0 | -100.0% / liq $0 | - |
-| NIAN | `43B7Qd2Xy2Dw2bjEN4kB8APjMegz1yZNSW789YFeAsap` | SKIP | 53 | 20.4% / liq $215,341 | -73.9% / liq $0 | - |
-| mihao | `4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump` | CAUTION | 38 | 2.4% / liq $308,741 | -7.2% / liq $292,152 | - |
-| CATE | `Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump` | SKIP | 64 | -100.0% / liq $1,301,638 | -100.0% / liq $1,292,790 | - |
-| Memeball | `9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump` | SKIP | 58 | -1.9% / liq $69,255 | -18.0% / liq $63,378 | - |
-| Snowball | `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump` | CAUTION | 41 | -16.4% / liq $47,909 | -32.7% / liq $43,136 | - |
-| Rizzmas | `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg` | CAUTION | 39 | -0.2% / liq $218,883 | 5.2% / liq $224,019 | - |
-| SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 72 | -0.0% / liq $2,597,092 | -0.1% / liq $2,641,200 | - |
-| Pnut  | `2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump` | SKIP | 56 | -1.3% / liq $2,019,974 | -2.1% / liq $2,004,211 | - |
-| ACT | `GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump` | SKIP | 52 | -0.7% / liq $1,175,519 | -0.5% / liq $1,173,048 | - |
-| USOI | `HQs4Zd8w1jGR72o43iP58U43QtDdTTUE3Dq9Dv4dpump` | SKIP | 67 | 0.5% / liq $776,842 | -100.0% / liq $1,409 | - |
-| neet | `Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump` | CAUTION | 43 | -0.9% / liq $1,196,761 | -2.4% / liq $1,183,469 | - |
-| MoonBoy | `APzXPGGfnXQgabrt9tCyXdBFLCgwKRdkminNjFfXmQV` | SKIP | 53 | 13.6% / liq $0 | 13.6% / liq $0 | - |
-| MoonBoy | `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump` | SKIP | 55 | 2.9% / liq $73,397 | 9.7% / liq $76,181 | - |
