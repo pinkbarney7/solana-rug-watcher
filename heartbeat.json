@@ -2,9 +2,9 @@
  "ts": "2026-11-29T17:09:57+00:00",
  "ts_epoch": 1795972197,
  "source": "box",
- "realtime_running": true,
- "realtime_status_age_s": 1,
- "credits_today": 2822.4,
+ "realtime_running": false,
+ "realtime_status_age_s": 219,
+ "credits_today": 2824.6,
  "credit_cap": 16000,
  "paused_helius": false
 }
