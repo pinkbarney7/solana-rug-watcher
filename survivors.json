@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:28:58",
+ "updated": "2026-11-29T00:37:07",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -36,19 +36,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-27T12:54:47+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "6fnowXxtdKwGqBz1tKUWdZXNehmFDFBthuA7SnMzDaS3",
-   "ticker": "FSD V15",
-   "risk": 63,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link",
-    "exit test"
-   ],
-   "scored_at": "2026-11-27T12:34:48+00:00",
    "path": "young"
   },
   {
@@ -134,19 +121,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T11:27:51+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "CvuLMpiNq6VdaT7k7P7arU65sW5cu8q1z6hPT4wCzL22",
-   "ticker": "PAXG",
-   "risk": 56,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link",
-    "exit test"
-   ],
-   "scored_at": "2026-11-27T12:34:48+00:00",
    "path": "survivor"
   },
   {
