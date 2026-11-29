@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:10:20",
+ "updated": "2026-11-29T21:27:26",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -192,42 +192,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T09:38:14+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "Fywat1sPFqt1EZr1Ki8aUsvJggMPUknGaTyBxPZE8LS",
-   "ticker": "STEADY",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T09:24:27+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "9H9yEtVcGt3cG2NWA94W3C28KXM3mZpsz4D7wR7Bzin7",
-   "ticker": "Optimus",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T09:24:37+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "RRkWU2bsiAYbJeCL6VnWYtHL3u7YWBW553hLUJZMYXU",
-   "ticker": "STEADY",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T09:11:32+00:00",
    "path": "young"
   },
   {
