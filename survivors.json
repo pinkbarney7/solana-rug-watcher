@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:30:01",
+ "updated": "2026-11-29T19:44:07",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -25,19 +25,6 @@
    ],
    "scored_at": "2026-11-28T13:16:45+00:00",
    "path": "young"
-  },
-  {
-   "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-   "ticker": "ZEC",
-   "risk": 73,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "authorities",
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T07:37:00+00:00",
-   "path": "survivor"
   },
   {
    "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
