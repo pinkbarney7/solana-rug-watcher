@@ -1,5 +1,5 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-11-29 18:52 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-11-29 19:01 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
 Closed: 71 | Open: 1 | Not opened (failed sell gate): 0
 Win rate 20% | avg return -28.0% | expectancy $-6.99 per $25 trade | total $-496.59
@@ -7,7 +7,7 @@ Win rate 20% | avg return -28.0% | expectancy $-6.99 per $25 trade | total $-496
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
 | CEO | [`FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat`](https://dexscreener.com/solana/FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat) | scored_fast_scan | CAUTION | 2026-11-28 23:40 UTC | closed (take profit +100%) | +100.6% |
-| MoonBoy | [`GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`](https://pump.fun/coin/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump) | scored_fast_scan | CAUTION | 2026-11-28 23:40 UTC | open | -12.1% |
+| MoonBoy | [`GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`](https://pump.fun/coin/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump) | scored_fast_scan | CAUTION | 2026-11-28 23:40 UTC | open | -10.7% |
 | BITCOINU | [`54TPNZr3giK5DFkBgUGjn9WR88a9G876mW6XMpB6gfty`](https://dexscreener.com/solana/54TPNZr3giK5DFkBgUGjn9WR88a9G876mW6XMpB6gfty) | scored_fast_scan | CAUTION | 2026-11-28 13:18 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
 | BASKET | [`RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4`](https://dexscreener.com/solana/RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4) | scored_fast_scan | CAUTION | 2026-11-28 12:52 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
 | NINE | [`GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB`](https://dexscreener.com/solana/GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB) | scored_fast_scan | CAUTION | 2026-11-28 12:19 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
