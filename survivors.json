@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:10:04",
+ "updated": "2026-11-29T19:25:33",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -50,18 +50,6 @@
    ],
    "scored_at": "2026-11-28T13:17:56+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump",
-   "ticker": "Snowball",
-   "risk": 41,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T07:18:49+00:00",
-   "path": "young"
   },
   {
    "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
