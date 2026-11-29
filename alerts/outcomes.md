@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-11-29 01:52 UTC
+# Outcomes (DEX Screener, free) - 2026-11-29 02:06 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,8 +6,10 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 11 | -0.2% | 3 |
 | CAUTION | 6h | 10 | -7.2% | 5 |
+| CAUTION | 24h | 1 | 8.9% | 0 |
 | SKIP | 1h | 30 | -1.0% | 12 |
 | SKIP | 6h | 27 | -73.9% | 14 |
+| SKIP | 24h | 4 | -99.6% | 0 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
@@ -47,8 +49,8 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | neet | `Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump` | CAUTION | 43 | -0.9% / liq $1,196,761 | -2.4% / liq $1,183,469 | - |
 | MoonBoy | `APzXPGGfnXQgabrt9tCyXdBFLCgwKRdkminNjFfXmQV` | SKIP | 53 | 13.6% / liq $0 | 13.6% / liq $0 | - |
 | MoonBoy | `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump` | SKIP | 55 | 2.9% / liq $73,397 | 9.7% / liq $76,181 | - |
-| FLOAT | `Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr` | CAUTION | 38 | -2.2% / liq $285,181 | 0.0% / liq $287,466 | - |
-| Fireball | `B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump` | SKIP | 52 | 2.4% / liq $52,526 | -24.8% / liq $45,209 | - |
-| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | -0.7% / liq $1,966,219 | -2.8% / liq $1,948,774 | - |
-| NBA | `AjucUKL3i8wh7SvFL9h5cZbWkd3M9JibLkdvRJKppump` | SKIP | 57 | -99.7% / liq $1,655 | -99.7% / liq $1,645 | - |
-| MEMECARD | `8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump` | SKIP | 60 | -94.7% / liq $22,845 | -99.9% / liq $2,091 | - |
+| FLOAT | `Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr` | CAUTION | 38 | -2.2% / liq $285,181 | 0.0% / liq $287,466 | 8.9% / liq $299,530 |
+| Fireball | `B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump` | SKIP | 52 | 2.4% / liq $52,526 | -24.8% / liq $45,209 | -99.6% / liq $2,207 |
+| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | -0.7% / liq $1,966,219 | -2.8% / liq $1,948,774 | -4.7% / liq $1,935,978 |
+| NBA | `AjucUKL3i8wh7SvFL9h5cZbWkd3M9JibLkdvRJKppump` | SKIP | 57 | -99.7% / liq $1,655 | -99.7% / liq $1,645 | -99.8% / liq $1,541 |
+| MEMECARD | `8sAxwsNzhRj6LF5npy1HtPir94TzSgP1QaczUmGcpump` | SKIP | 60 | -94.7% / liq $22,845 | -99.9% / liq $2,091 | -99.9% / liq $1,878 |
