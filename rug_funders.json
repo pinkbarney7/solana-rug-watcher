@@ -8461,7 +8461,7 @@
   {
    "address": "BY4StcU9Y2BpgH8quZzorg31EGE4L1rjomN8FNsCBEcx",
    "label": "creator funder",
-   "evidence": "First SOL funder of the Solamians creator (0.292 SOL); Solamians SKIP (#15 rug-list link; outcome alive) | First SOL funder of the ANSEM creator (4.432 SOL); ANSEM SKIP (#15 rug-list link; outcome survived) | First SOL funder of the Solamians creator (0.292 SOL); Solamians SKIP (#15 rug-list link; outcome rugged) | First SOL funder of the UHI creator (0.292 SOL); UHI SKIP (#15 rug-list link; outcome alive) | First SOL funder of the UHI creator (0.292 SOL); UHI SKIP (#15 rug-list link; outcome rugged) | First SOL funder of the safufun creator (0.292 SOL); down 98.1% from 30d daily high, liquidity $2,327 | First SOL funder of the Elon creator (4.432 SOL); Elon SKIP (#15 rug-list link; outcome alive)",
+   "evidence": "First SOL funder of the Solamians creator (0.292 SOL); Solamians SKIP (#15 rug-list link; outcome alive) | First SOL funder of the ANSEM creator (4.432 SOL); ANSEM SKIP (#15 rug-list link; outcome survived) | First SOL funder of the Solamians creator (0.292 SOL); Solamians SKIP (#15 rug-list link; outcome rugged) | First SOL funder of the UHI creator (0.292 SOL); UHI SKIP (#15 rug-list link; outcome alive) | First SOL funder of the UHI creator (0.292 SOL); UHI SKIP (#15 rug-list link; outcome rugged) | First SOL funder of the safufun creator (0.292 SOL); down 98.1% from 30d daily high, liquidity $2,327 | First SOL funder of the Elon creator (4.432 SOL); Elon SKIP (#15 rug-list link; outcome alive) | First SOL funder of the inu creator (4.432 SOL); inu SKIP (#15 rug-list link; outcome alive)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-10-12",
    "linked_mints": [
@@ -8471,7 +8471,8 @@
     "FGkCj28xhabWTYg9QyzACvs4NsN6LUyesP6EwiHepump",
     "F7Pwpisgpnxq3Ho8nEHJovMA5kxqr9a5pDH6BDDCpump",
     "HBa1MeHra7mBrebq3JXxPRKEMM6aeRbGtjQusuyWpump",
-    "Fa1Uqysy2s6UwpcMQhjwpn49dp7oHPvxq8FrBqKqpump"
+    "Fa1Uqysy2s6UwpcMQhjwpn49dp7oHPvxq8FrBqKqpump",
+    "9hdsdZGfRY3xpV2zX9PfTgWL9ZR9puzF6e5BMFLkpump"
    ],
    "confidence": "high",
    "roles": [
@@ -8622,13 +8623,14 @@
   {
    "address": "yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe",
    "label": "creator",
-   "evidence": "Deployer of ANSEM (9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump); ANSEM SKIP (#15 rug-list link; outcome survived) | Deployer of MoonCoin (F7Pwpisgpnxq3Ho8nEHJovMA5kxqr9a5pDH6BDDCpump); MoonCoin SKIP (#15 rug-list link; #7 insider FAIL; outcome alive) | Deployer of Elon (Fa1Uqysy2s6UwpcMQhjwpn49dp7oHPvxq8FrBqKqpump); Elon SKIP (#15 rug-list link; outcome alive)",
+   "evidence": "Deployer of ANSEM (9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump); ANSEM SKIP (#15 rug-list link; outcome survived) | Deployer of MoonCoin (F7Pwpisgpnxq3Ho8nEHJovMA5kxqr9a5pDH6BDDCpump); MoonCoin SKIP (#15 rug-list link; #7 insider FAIL; outcome alive) | Deployer of Elon (Fa1Uqysy2s6UwpcMQhjwpn49dp7oHPvxq8FrBqKqpump); Elon SKIP (#15 rug-list link; outcome alive) | Deployer of inu (9hdsdZGfRY3xpV2zX9PfTgWL9ZR9puzF6e5BMFLkpump); inu SKIP (#15 rug-list link; outcome alive)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-10-12",
    "linked_mints": [
     "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
     "F7Pwpisgpnxq3Ho8nEHJovMA5kxqr9a5pDH6BDDCpump",
-    "Fa1Uqysy2s6UwpcMQhjwpn49dp7oHPvxq8FrBqKqpump"
+    "Fa1Uqysy2s6UwpcMQhjwpn49dp7oHPvxq8FrBqKqpump",
+    "9hdsdZGfRY3xpV2zX9PfTgWL9ZR9puzF6e5BMFLkpump"
    ],
    "confidence": "high",
    "roles": [
@@ -36634,6 +36636,90 @@
    "confidence": "low",
    "roles": [
     "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "D83DL693QWbAvxMXGpupPHafk1LghpbPEJWjHiXNDd77",
+   "label": "creator",
+   "evidence": "Deployer of AVREN (4VcrBmxZRYkWgKiaBXb3DwzLRoGsyh4iBdBcipWjpSEs); AVREN SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "4VcrBmxZRYkWgKiaBXb3DwzLRoGsyh4iBdBcipWjpSEs"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "4cXLbj4ayP3Ykcqiir4jELmyuw2RvnKWnctKCsudpH3M",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the AVREN creator (1730.566 SOL); AVREN SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "4VcrBmxZRYkWgKiaBXb3DwzLRoGsyh4iBdBcipWjpSEs"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "Cma6ffRgGJocrEZc3JaDyeXqg7Zyr4eJBfPmuFQJq94m",
+   "label": "creator",
+   "evidence": "Deployer of Spud (2eJb2FMdf65j5dfwhkqdwNzWzZLJmJCxzCX3mXE94zbU); Spud SKIP (#15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "2eJb2FMdf65j5dfwhkqdwNzWzZLJmJCxzCX3mXE94zbU"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "96yA2N6szVjRfstUTq5RRhtk64XFXrC5aGhLnWChoCRS",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the Spud creator (842.471 SOL); Spud SKIP (#15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "2eJb2FMdf65j5dfwhkqdwNzWzZLJmJCxzCX3mXE94zbU"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "8Mn92vcXLxYFE1SUQagE23UZGHFqEQHqms6Bo6FxBVjH",
+   "label": "creator",
+   "evidence": "Deployer of USOF (26zqXatyUKWbLEN8UzAnXz7XkwV9stdHzVh4MnEfpump); USOF SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "26zqXatyUKWbLEN8UzAnXz7XkwV9stdHzVh4MnEfpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "HotHSboazfAvGgok1TJegtT3JtbzVpPdxABKV691n3mi",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the USOF creator (9500.000 SOL); USOF SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-29",
+   "linked_mints": [
+    "26zqXatyUKWbLEN8UzAnXz7XkwV9stdHzVh4MnEfpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
    ]
   }
  ]
