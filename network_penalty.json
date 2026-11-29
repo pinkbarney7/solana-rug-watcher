@@ -1,6 +1,6 @@
 {
  "_note": "Penalties for live/watched coins sharing creator/funder/hub wallets with confirmed rugs. Leads, not proof. Built by learn.py.",
- "updated_et": "2026-11-29 13:16 EST",
+ "updated_et": "2026-11-29 13:37 EST",
  "coins": {
   "GtFk3sLt1VrbR2PbiFQ1ink5KzReXZ1cKZD6WYBAaDyo": {
    "ticker": "Ani",
@@ -49,7 +49,7 @@
      "rug_role": "rug-list (high)"
     }
    ],
-   "updated_et": "2026-11-29 13:16 EST",
+   "updated_et": "2026-11-29 13:37 EST",
    "note": "linked to rugged network (lead, not proof): shares funder wallet 3PehX3rDq1YVAgJg6VcsJWPFG6k3p3Ltcucusg4xw3AR with 4 rugged coin(s) e.g. USOE 8AoKkE6LgEphTNDGXCDZUtZGTQ9HsyetMxH7Dh9pump; network penalty +30"
   }
  }
