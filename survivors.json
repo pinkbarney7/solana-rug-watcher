@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:07:45",
+ "updated": "2026-11-29T01:18:03",
  "coins": [
   {
    "mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump",
@@ -85,18 +85,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T13:06:48+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
-   "ticker": "TROLL",
-   "risk": 54,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-27T13:09:21+00:00",
    "path": "survivor"
   },
   {
