@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:41:01",
+ "updated": "2026-11-29T23:52:52",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -145,18 +145,6 @@
    ],
    "scored_at": "2026-11-28T12:07:47+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "7Hdb2CicU2eMs3Q4CRQUs8P6eesk81i1qeVrujJAZ3en",
-   "ticker": "USD2",
-   "risk": 47,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T11:41:34+00:00",
-   "path": "young"
   },
   {
    "mint": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
