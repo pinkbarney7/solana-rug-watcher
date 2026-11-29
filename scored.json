@@ -76,20 +76,6 @@
 "risk": 41,
 "verdict": "CAUTION"
 },
-"UgVBFEstTHmbxKcFMDKZnsuh5oTmuQ1AgRSvKD4RoPC": {
-"ts": 1795750611.3071504,
-"liq": 224456.66,
-"holders": null,
-"risk": 53,
-"verdict": "SKIP"
-},
-"6aHvrZ99fXBDRiVNYsuVERXzCeeMdzF9fjvefx1UjR83": {
-"ts": 1795750611.307153,
-"liq": 192041.97,
-"holders": null,
-"risk": 53,
-"verdict": "SKIP"
-},
 "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg": {
 "ts": 1795871877.5614004,
 "liq": 225547.39,
