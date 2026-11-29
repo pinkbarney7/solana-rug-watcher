@@ -1,56 +1,69 @@
 {
  "_note": "Penalties for live/watched coins sharing creator/funder/hub wallets with confirmed rugs. Leads, not proof. Built by learn.py.",
- "updated_et": "2026-11-29 13:52 EST",
+ "updated_et": "2026-11-29 14:20 EST",
  "coins": {
-  "GtFk3sLt1VrbR2PbiFQ1ink5KzReXZ1cKZD6WYBAaDyo": {
-   "ticker": "Ani",
+  "9hdsdZGfRY3xpV2zX9PfTgWL9ZR9puzF6e5BMFLkpump": {
+   "ticker": "inu",
    "penalty": 30,
    "rugged_coins": [
-    "8AoKkE6LgEphTNDGXCDZUtZGTQ9HsyetMxH7Dh9pump",
-    "P82RMk3bNFkc3S5TZfUnM3vJ6F7oYzxtNCn2E44pump",
-    "Wma48HRgFP99CSFFhWrye5Td51vj1erBKsWWvhxpump",
-    "mztvwt7NwGqydAavyf9icyucVMzokbs4KMZ2GXtpump"
+    "5hobnmGxd4cyh4nmo4ANfT3oQuoHheYjk5nrWMTWpump",
+    "9EQbGTfud1wELEndcU92G4xabRrPNSqxijrA5o3ipump",
+    "9hmmhLmMeiHb64dWgRZdin17XW9fDAy2kwu4U9o9pump",
+    "A2XqHk1KJyAtEZJn33hD3grGFbMHUcT5HCYLHMRypump",
+    "D5VqgrRmerKNiY8jmHKJkY9QyYD1QNmjqCoy4etspump",
+    "F7Pwpisgpnxq3Ho8nEHJovMA5kxqr9a5pDH6BDDCpump",
+    "Fa1Uqysy2s6UwpcMQhjwpn49dp7oHPvxq8FrBqKqpump",
+    "FyvhGfbNWuQYWQK4ysyL29nFeQKXBML8u3oo7izrpump",
+    "HBa1MeHra7mBrebq3JXxPRKEMM6aeRbGtjQusuyWpump",
+    "HXHZT27p7C9t62QyDgPoEHiRFsLoqUTYnJAmZ16tpump"
    ],
-   "n_rugged": 4,
+   "n_rugged": 11,
    "via": [
     {
-     "wallet": "3PehX3rDq1YVAgJg6VcsJWPFG6k3p3Ltcucusg4xw3AR",
-     "role": "funder",
-     "rug_mint": "8AoKkE6LgEphTNDGXCDZUtZGTQ9HsyetMxH7Dh9pump",
-     "rug_ticker": "USOE",
-     "rug_role": "hub"
+     "wallet": "yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe",
+     "role": "creator",
+     "rug_mint": "F7Pwpisgpnxq3Ho8nEHJovMA5kxqr9a5pDH6BDDCpump",
+     "rug_ticker": "MoonCoin",
+     "rug_role": "creator"
     },
     {
-     "wallet": "3PehX3rDq1YVAgJg6VcsJWPFG6k3p3Ltcucusg4xw3AR",
-     "role": "funder",
-     "rug_mint": "P82RMk3bNFkc3S5TZfUnM3vJ6F7oYzxtNCn2E44pump",
-     "rug_ticker": "XTO",
-     "rug_role": "funder"
+     "wallet": "yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe",
+     "role": "creator",
+     "rug_mint": "9EQbGTfud1wELEndcU92G4xabRrPNSqxijrA5o3ipump",
+     "rug_ticker": "Kimchi",
+     "rug_role": "creator"
     },
     {
-     "wallet": "3PehX3rDq1YVAgJg6VcsJWPFG6k3p3Ltcucusg4xw3AR",
-     "role": "funder",
-     "rug_mint": "Wma48HRgFP99CSFFhWrye5Td51vj1erBKsWWvhxpump",
-     "rug_ticker": "USDF",
-     "rug_role": "funder"
+     "wallet": "yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe",
+     "role": "creator",
+     "rug_mint": "9hmmhLmMeiHb64dWgRZdin17XW9fDAy2kwu4U9o9pump",
+     "rug_ticker": "BREZ",
+     "rug_role": "creator"
     },
     {
-     "wallet": "3PehX3rDq1YVAgJg6VcsJWPFG6k3p3Ltcucusg4xw3AR",
-     "role": "funder",
-     "rug_mint": "mztvwt7NwGqydAavyf9icyucVMzokbs4KMZ2GXtpump",
-     "rug_ticker": "USOE",
-     "rug_role": "hub"
+     "wallet": "yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe",
+     "role": "creator",
+     "rug_mint": "Fa1Uqysy2s6UwpcMQhjwpn49dp7oHPvxq8FrBqKqpump",
+     "rug_ticker": "Elon",
+     "rug_role": "creator"
     },
     {
-     "wallet": "3PehX3rDq1YVAgJg6VcsJWPFG6k3p3Ltcucusg4xw3AR",
-     "role": "funder",
+     "wallet": "yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe",
+     "role": "creator",
      "rug_mint": null,
-     "rug_ticker": "launch hub",
+     "rug_ticker": "creator",
      "rug_role": "rug-list (high)"
+    },
+    {
+     "wallet": "BY4StcU9Y2BpgH8quZzorg31EGE4L1rjomN8FNsCBEcx",
+     "role": "creator funder",
+     "rug_mint": "HXHZT27p7C9t62QyDgPoEHiRFsLoqUTYnJAmZ16tpump",
+     "rug_ticker": "Pepper",
+     "rug_role": "hub"
     }
    ],
-   "updated_et": "2026-11-29 13:52 EST",
-   "note": "linked to rugged network (lead, not proof): shares funder wallet 3PehX3rDq1YVAgJg6VcsJWPFG6k3p3Ltcucusg4xw3AR with 4 rugged coin(s) e.g. USOE 8AoKkE6LgEphTNDGXCDZUtZGTQ9HsyetMxH7Dh9pump; network penalty +30"
+   "updated_et": "2026-11-29 14:20 EST",
+   "note": "linked to rugged network (lead, not proof): shares creator wallet yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe with 11 rugged coin(s) e.g. MoonCoin 5hobnmGxd4cyh4nmo4ANfT3oQuoHheYjk5nrWMTWpump; network penalty +30"
   }
  }
 }
