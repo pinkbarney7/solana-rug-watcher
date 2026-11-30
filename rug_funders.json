@@ -36235,13 +36235,14 @@
   {
    "address": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
    "label": "creator",
-   "evidence": "Deployer of KarenBench (6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump); KarenBench SKIP (#15 rug-list link; outcome alive)",
+   "evidence": "Deployer of KarenBench (6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump); KarenBench SKIP (#15 rug-list link; outcome alive) | Deployer of GROKTIMUS (569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump); GROKTIMUS SKIP (#15 rug-list link; outcome alive)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-11-29",
    "linked_mints": [
-    "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump"
+    "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
+    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "roles": [
     "creator"
    ]
@@ -36249,13 +36250,14 @@
   {
    "address": "4sWSFGcgUAkaZQxSGMCXQsZnjLPtmRvrbntUHkfQ7VgL",
    "label": "creator funder",
-   "evidence": "First SOL funder of the KarenBench creator (0.192 SOL); KarenBench SKIP (#15 rug-list link; outcome alive)",
+   "evidence": "First SOL funder of the KarenBench creator (0.192 SOL); KarenBench SKIP (#15 rug-list link; outcome alive) | First SOL funder of the GROKTIMUS creator (0.192 SOL); GROKTIMUS SKIP (#15 rug-list link; outcome alive)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-11-29",
    "linked_mints": [
-    "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump"
+    "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
+    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "roles": [
     "creator funder"
    ]
@@ -36263,13 +36265,14 @@
   {
    "address": "CekgnQ8uXndjwpM2RpSitgr46USTieTNJ3Zs6VkEm3qN",
    "label": "bundle buyer (sold into retail)",
-   "evidence": "Took 15.1% of KarenBench in launch slot +0 and now holds 0.0%; KarenBench SKIP (#15 rug-list link; outcome alive)",
+   "evidence": "Took 15.1% of KarenBench in launch slot +0 and now holds 0.0%; KarenBench SKIP (#15 rug-list link; outcome alive) | Took 14.1% of GROKTIMUS in launch slot +0 and now holds 0.0%; GROKTIMUS SKIP (#15 rug-list link; outcome alive)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-11-29",
    "linked_mints": [
-    "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump"
+    "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
+    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump"
    ],
-   "confidence": "low",
+   "confidence": "medium",
    "roles": [
     "bundle buyer (sold into retail)"
    ]
@@ -36720,6 +36723,301 @@
    "confidence": "medium",
    "roles": [
     "creator funder"
+   ]
+  },
+  {
+   "address": "2Ketc5Ad7PV9MRp6thKSeRZ2VeB8HBUtkwfTViXiXqpP",
+   "label": "creator",
+   "evidence": "Deployer of PUMPGASM (14orm9fEyjp7sbzvJkyVfjBjvAAdCsQ2xfEq4zVDpump); PUMPGASM SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "14orm9fEyjp7sbzvJkyVfjBjvAAdCsQ2xfEq4zVDpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "75MNQ1E9kNb5ntSHnzpLiswXGsze4LFpFDJc6xu9tGXW",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the PUMPGASM creator (90.380 SOL); PUMPGASM SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "14orm9fEyjp7sbzvJkyVfjBjvAAdCsQ2xfEq4zVDpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+   "label": "creator",
+   "evidence": "Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 14.1% of Kimchi in launch slot +0 and now holds 0.0%; Kimchi SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "9JLFZgzZUtZC3DmveSiXHRuFP76bNWspc1SR4GB3Kny5",
+   "label": "creator",
+   "evidence": "Deployer of swarms (74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump); swarms SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "6t4kezNfjhheezZ7uTVFCB7idxtLZfux6KwDNFN28ezP",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the swarms creator (0.600 SOL); swarms SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "hs2ubCbi6hqgPkUyHqF3qVna2Ay8hy7DJ8zFHHemP5B",
+   "label": "creator",
+   "evidence": "Deployer of ABR (BFdEqZx5AjnTgBSEuVyCh51KjZA1pS66ihcSDJ21pump); ABR SKIP (#15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "BFdEqZx5AjnTgBSEuVyCh51KjZA1pS66ihcSDJ21pump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "7n576fXNyKzYzzEpPW5XTPZnyH129F63AJ1SaHdnsWk3",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the ABR creator (7943.293 SOL); ABR SKIP (#15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "BFdEqZx5AjnTgBSEuVyCh51KjZA1pS66ihcSDJ21pump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "CR8diuzxZGzpydBGZV44crXua2966aMvbR18X2bYnT23",
+   "label": "creator",
+   "evidence": "Deployer of ABR (4gkLqf6ZNFyb9LwacTyAiCEMuEYUDzuDGQdGm1NRpump); ABR SKIP (#14 FAIL coordinated launch; #12 launch bundle 79%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "4gkLqf6ZNFyb9LwacTyAiCEMuEYUDzuDGQdGm1NRpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "DHxWwkYNB1EG9ZNTUhkHqhhLo3mDkNkJdf5vMFbBVqeG",
+   "label": "creator funder/launch hub",
+   "evidence": "First SOL funder of the ABR creator (1568.633 SOL); ABR SKIP (#14 FAIL coordinated launch; #12 launch bundle 79%; #15 rug-list link; outcome alive) | Multi-hop hub linked to the creator + 4 launch buyer(s) of ABR; ABR SKIP (#14 FAIL coordinated launch; #12 launch bundle 79%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "4gkLqf6ZNFyb9LwacTyAiCEMuEYUDzuDGQdGm1NRpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder",
+    "launch hub"
+   ]
+  },
+  {
+   "address": "4MUizXRtKDg2cNaLnVX4pfWaqhcMiYqh4BW7Gsggjzhe",
+   "label": "creator",
+   "evidence": "Deployer of Dogetimus (7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump); Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "CRfncSLwDEFDPfkXQ21iWH9t5bneqcKkkJfXdbHiDju4",
+   "label": "launch hub",
+   "evidence": "Multi-hop hub linked to 22 launch buyer(s) of Dogetimus; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "launch hub"
+   ]
+  },
+  {
+   "address": "AYkp6t6b3s9sNqd7so9oMz1orbgLRUwB5nRvY9D6rzo6",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 11.3% of Dogetimus in launch slot +0 and now holds 0.8%; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "ArGyGMk7oqL2aJjciwFQjZhcdZRB5SuLDqUXQmh6LDQ7",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 11.0% of Dogetimus in launch slot +0 and now holds 0.8%; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "2xd5KUaX1bqfZUH9UXCD5CrZAbzDuj5EkKrVA4TSPFje",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 10.8% of Dogetimus in launch slot +0 and now holds 0.8%; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7KmuwLJTzPRZ3cDsDZFa3Mcnr4nM4MJSWQPcWfLY3mi5",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 9.6% of Dogetimus in launch slot +0 and now holds 0.7%; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "D8We8Ge2ivxssjcZXJiuiyULGj5gd7SXAZsqtMiqP8CK",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 7.8% of Dogetimus in launch slot +0 and now holds 0.9%; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "2Ak8h1mUWCy8TxDLaK19p1AYowYy2CdMK3hQNQagXMRY",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 7.7% of Dogetimus in launch slot +0 and now holds 0.7%; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "HRD4TnseEVZhJsHQu2agPdNWSGBmQY5rtbHQTYhCteVq",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 6.0% of Dogetimus in launch slot +0 and now holds 0.8%; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "9NSbosHsYSzjiBDFmcnyCV5WKnqfHgdDrorTKPf5t5qH",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.4% of Dogetimus in launch slot +0 and now holds 0.7%; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7rA3KSJ7tqgakbpnkUZuuJ5dN9kHx3XhLpQbLmhp3gj8",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.7% of Dogetimus in launch slot +0 and now holds 0.7%; Dogetimus SKIP (#14 FAIL coordinated launch; #12 launch bundle 94%; #15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
    ]
   }
  ]
