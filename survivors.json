@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:08:03",
+ "updated": "2026-11-30T01:33:32",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -15,30 +15,6 @@
    "path": "survivor"
   },
   {
-   "mint": "Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
-   "ticker": "PUMPCHAN",
-   "risk": 59,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T13:16:45+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg",
-   "ticker": "Rizzmas",
-   "risk": 39,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T13:17:56+00:00",
-   "path": "survivor"
-  },
-  {
    "mint": "FTF6S5GJvnBMcKALHZFP5Lbg9DeEEqtdrVBBraUYpump",
    "ticker": "UGOS",
    "risk": 67,
@@ -48,18 +24,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T23:39:57+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump",
-   "ticker": "Fireball",
-   "risk": 56,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T13:16:54+00:00",
    "path": "young"
   },
   {
@@ -73,18 +37,6 @@
    ],
    "scored_at": "2026-11-28T23:40:07+00:00",
    "path": "young"
-  },
-  {
-   "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
-   "ticker": "ACT",
-   "risk": 52,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T13:16:36+00:00",
-   "path": "survivor"
   },
   {
    "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
@@ -108,42 +60,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T23:40:31+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
-   "ticker": "BITCOINU",
-   "risk": 62,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T13:17:11+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "GKHx5vA1PKRWuXvPdD5UVqPdhGgaQHzYNaiHg7WPrcsB",
-   "ticker": "NINE",
-   "risk": 47,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T13:17:03+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "54TPNZr3giK5DFkBgUGjn9WR88a9G876mW6XMpB6gfty",
-   "ticker": "BITCOINU",
-   "risk": 47,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T13:17:02+00:00",
    "path": "young"
   },
   {
