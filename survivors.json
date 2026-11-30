@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:51:00",
+ "updated": "2026-11-30T01:08:03",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -36,18 +36,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T13:17:56+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
-   "ticker": "CATE",
-   "risk": 64,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T13:06:48+00:00",
    "path": "survivor"
   },
   {
@@ -144,18 +132,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T13:17:03+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "RTmAZjczYvBBjaysjSn4bdQvQAqZxxNCEvyZKQZuZh4",
-   "ticker": "BASKET",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T13:05:55+00:00",
    "path": "young"
   },
   {
