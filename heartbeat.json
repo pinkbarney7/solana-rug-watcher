@@ -3,8 +3,8 @@
  "ts_epoch": 1796077394,
  "source": "box",
  "realtime_running": false,
- "realtime_status_age_s": 218,
- "credits_today": 5726.6,
+ "realtime_status_age_s": 416,
+ "credits_today": 5729.0,
  "credit_cap": 16000,
  "paused_helius": false
 }
