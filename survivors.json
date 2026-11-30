@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:52:52",
+ "updated": "2026-11-30T00:09:20",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -87,18 +87,6 @@
    "path": "young"
   },
   {
-   "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
-   "ticker": "neet",
-   "risk": 43,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T11:56:22+00:00",
-   "path": "survivor"
-  },
-  {
    "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
    "ticker": "ACT",
    "risk": 52,
@@ -133,18 +121,6 @@
    ],
    "scored_at": "2026-11-28T23:40:31+00:00",
    "path": "young"
-  },
-  {
-   "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-   "ticker": "mihao",
-   "risk": 38,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T12:07:47+00:00",
-   "path": "survivor"
   },
   {
    "mint": "ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump",
