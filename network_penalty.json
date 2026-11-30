@@ -1,7 +1,33 @@
 {
  "_note": "Penalties for live/watched coins sharing creator/funder/hub wallets with confirmed rugs. Leads, not proof. Built by learn.py.",
- "updated_et": "2026-11-30 11:26 EST",
+ "updated_et": "2026-11-30 11:37 EST",
  "coins": {
+  "T4mwPVHVCbqn3cx4UTjT2WFgEYw8EcLABzMksN5pump": {
+   "ticker": "DCTY",
+   "penalty": 15,
+   "rugged_coins": [
+    "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump"
+   ],
+   "n_rugged": 1,
+   "via": [
+    {
+     "wallet": "HATXv9zNak4YoyUf5CXVeg3JnD1ttmgopNviCL2MoguV",
+     "role": "creator",
+     "rug_mint": "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump",
+     "rug_ticker": "Fortnite2",
+     "rug_role": "creator"
+    },
+    {
+     "wallet": "5bwWyVBBrG4vcB9d2znjcmQLwjddekvjioNzTjPknzTh",
+     "role": "creator funder",
+     "rug_mint": "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump",
+     "rug_ticker": "Fortnite2",
+     "rug_role": "creator funder"
+    }
+   ],
+   "updated_et": "2026-11-30 11:37 EST",
+   "note": "linked to rugged network (lead, not proof): shares creator wallet HATXv9zNak4YoyUf5CXVeg3JnD1ttmgopNviCL2MoguV with 1 rugged coin(s) e.g. Fortnite2 129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump; network penalty +15"
+  },
   "9hdsdZGfRY3xpV2zX9PfTgWL9ZR9puzF6e5BMFLkpump": {
    "ticker": "inu",
    "penalty": 30,
@@ -62,34 +88,8 @@
      "rug_role": "hub"
     }
    ],
-   "updated_et": "2026-11-30 11:26 EST",
+   "updated_et": "2026-11-30 11:37 EST",
    "note": "linked to rugged network (lead, not proof): shares creator wallet yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe with 11 rugged coin(s) e.g. MoonCoin 5hobnmGxd4cyh4nmo4ANfT3oQuoHheYjk5nrWMTWpump; network penalty +30"
-  },
-  "T4mwPVHVCbqn3cx4UTjT2WFgEYw8EcLABzMksN5pump": {
-   "ticker": "DCTY",
-   "penalty": 15,
-   "rugged_coins": [
-    "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump"
-   ],
-   "n_rugged": 1,
-   "via": [
-    {
-     "wallet": "HATXv9zNak4YoyUf5CXVeg3JnD1ttmgopNviCL2MoguV",
-     "role": "creator",
-     "rug_mint": "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump",
-     "rug_ticker": "Fortnite2",
-     "rug_role": "creator"
-    },
-    {
-     "wallet": "5bwWyVBBrG4vcB9d2znjcmQLwjddekvjioNzTjPknzTh",
-     "role": "creator funder",
-     "rug_mint": "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump",
-     "rug_ticker": "Fortnite2",
-     "rug_role": "creator funder"
-    }
-   ],
-   "updated_et": "2026-11-30 11:26 EST",
-   "note": "linked to rugged network (lead, not proof): shares creator wallet HATXv9zNak4YoyUf5CXVeg3JnD1ttmgopNviCL2MoguV with 1 rugged coin(s) e.g. Fortnite2 129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump; network penalty +15"
   }
  }
 }
