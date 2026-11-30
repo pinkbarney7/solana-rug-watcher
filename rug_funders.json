@@ -37019,6 +37019,132 @@
    "roles": [
     "bundle buyer (sold into retail)"
    ]
+  },
+  {
+   "address": "3YrXeB6se1B6ycszHajTAF99VZkPrhnvZLRkxzvWDf9Q",
+   "label": "creator",
+   "evidence": "Deployer of ABR (nFtkVcdio7xuWXGTQLQzTHYAFYjiUoqR1ECmqLupump); ABR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "nFtkVcdio7xuWXGTQLQzTHYAFYjiUoqR1ECmqLupump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "91u5CvSz3HfJiujH8VzBmxu4bw4guNvUJURmWs1a5frB",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the ABR creator (100.000 SOL); ABR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "nFtkVcdio7xuWXGTQLQzTHYAFYjiUoqR1ECmqLupump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "cLqTt6VvtWYzMyZNvhyPMc2UZSwr7vDstcHbNMhD5S4",
+   "label": "creator",
+   "evidence": "Deployer of fuck (rhosMH2JtZ8o8JCLrVKYGfD3SGjYj9mNzNzqp9upump); fuck SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "rhosMH2JtZ8o8JCLrVKYGfD3SGjYj9mNzNzqp9upump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "FtDQptkUCi5sc1YEaR35gfcRp6gdvLzYnV4GzrCh4KiZ",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the fuck creator (158.474 SOL); fuck SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "rhosMH2JtZ8o8JCLrVKYGfD3SGjYj9mNzNzqp9upump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "emdAeDXGVNCtCFQ4y35DdZa55UJfcMf1RX1AgD3JBL3",
+   "label": "launch hub",
+   "evidence": "Multi-hop hub linked to 4 launch buyer(s) of fuck; fuck SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "rhosMH2JtZ8o8JCLrVKYGfD3SGjYj9mNzNzqp9upump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "launch hub"
+   ]
+  },
+  {
+   "address": "9BKtbXBZUkBuSmfg8U4GBVWWvAhTDHk6SCTvjenF6H7F",
+   "label": "launch hub",
+   "evidence": "Multi-hop hub linked to 3 launch buyer(s) of fuck; fuck SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "rhosMH2JtZ8o8JCLrVKYGfD3SGjYj9mNzNzqp9upump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "launch hub"
+   ]
+  },
+  {
+   "address": "jAtXDfcEysxPeunSjH6P3QtTQ2PQoYqV6ymqNwNWU4h",
+   "label": "launch hub",
+   "evidence": "Multi-hop hub linked to 3 launch buyer(s) of fuck; fuck SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "rhosMH2JtZ8o8JCLrVKYGfD3SGjYj9mNzNzqp9upump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "launch hub"
+   ]
+  },
+  {
+   "address": "DhqbLP1ujjQn79F4mX65YbSooUeq1Ycns1GrZ6tBae6n",
+   "label": "creator",
+   "evidence": "Deployer of INFINITE (FM7P34Cs6eVYh454iE9xMC12DTNTUCuZkczif1Wpump); INFINITE SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "FM7P34Cs6eVYh454iE9xMC12DTNTUCuZkczif1Wpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "Butv3MJd7zvTJRke6RbSqKpyhpyTiHiFGfqk6p45zydJ",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the INFINITE creator (235.944 SOL); INFINITE SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-11-30",
+   "linked_mints": [
+    "FM7P34Cs6eVYh454iE9xMC12DTNTUCuZkczif1Wpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator funder"
+   ]
   }
  ]
 }

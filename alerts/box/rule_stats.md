@@ -1,40 +1,40 @@
 # Rule stats - outcome learning (info/risk only, not advice)
-Updated 2026-11-30 12:45 EST. Labeled coins: 1266 (1099 dead/pulled, 167 still alive). Base dead rate 86.8%. Forward 24h samples so far: 158.
+Updated 2026-11-30 13:02 EST. Labeled coins: 1267 (1100 dead/pulled, 167 still alive). Base dead rate 86.8%. Forward 24h samples so far: 160.
 
 **Caveats:** history labels are 'dead now vs alive now' plus the liquidity-pull watch, which mostly watched SKIP coins, so precision is biased upward for SKIP-heavy rules. Clean 1h/6h/24h forward samples need ~a week before thresholds should move. Nothing here changes alerting automatically.
 
 | check # | flagged (FAIL/WARN) n | dead when flagged (precision) | false positives (flagged, alive) | dead when PASS | lift vs base |
 |---|---|---|---|---|---|
-| 1 | 1054 | 87% | 138 (13%) | 68% of 60 | +0% |
-| 2 | 27 | 19% | 22 (81%) | 88% of 1104 | -68% |
-| 3 | 412 | 88% | 50 (12%) | 85% of 708 | +1% |
-| 4 | 155 | 95% | 7 (5%) | 84% of 966 | +9% |
-| 5 | 898 | 91% | 79 (9%) | 66% of 234 | +4% |
-| 6 | 102 | 59% | 42 (41%) | 89% of 934 | -28% |
-| 7 | 479 | 77% | 108 (23%) | 94% of 531 | -9% |
-| 8 | 533 | 83% | 89 (17%) | 85% of 464 | -4% |
-| 9 | 833 | 89% | 89 (11%) | 76% of 288 | +3% |
-| 10 | 848 | 92% | 65 (8%) | 66% of 270 | +6% |
-| 11 | 676 | 88% | 83 (12%) | 84% of 478 | +1% |
-| 12 | 1052 | 90% | 108 (10%) | 51% of 102 | +3% |
-| 13 | 741 | 87% | 100 (13%) | 86% of 413 | -0% |
-| 14 | 525 | 85% | 77 (15%) | 87% of 629 | -1% |
-| 15 | 602 | 80% | 121 (20%) | 93% of 552 | -7% |
-| 16 | 95 | 82% | 17 (18%) | 87% of 1059 | -5% |
-| 18 | 814 | 90% | 82 (10%) | 78% of 340 | +3% |
-| 19 | 378 | 89% | 42 (11%) | 88% of 585 | +2% |
+| 1 | 1055 | 87% | 138 (13%) | 68% of 60 | +0% |
+| 2 | 27 | 19% | 22 (81%) | 88% of 1105 | -68% |
+| 3 | 413 | 88% | 50 (12%) | 85% of 708 | +1% |
+| 4 | 155 | 95% | 7 (5%) | 84% of 967 | +9% |
+| 5 | 899 | 91% | 79 (9%) | 66% of 234 | +4% |
+| 6 | 102 | 59% | 42 (41%) | 89% of 935 | -28% |
+| 7 | 479 | 77% | 108 (23%) | 94% of 532 | -9% |
+| 8 | 534 | 83% | 89 (17%) | 85% of 464 | -3% |
+| 9 | 834 | 89% | 89 (11%) | 76% of 288 | +3% |
+| 10 | 849 | 92% | 65 (8%) | 66% of 270 | +6% |
+| 11 | 677 | 88% | 83 (12%) | 84% of 478 | +1% |
+| 12 | 1053 | 90% | 108 (10%) | 51% of 102 | +3% |
+| 13 | 742 | 87% | 100 (13%) | 86% of 413 | -0% |
+| 14 | 525 | 85% | 77 (15%) | 87% of 630 | -1% |
+| 15 | 603 | 80% | 121 (20%) | 93% of 552 | -7% |
+| 16 | 95 | 82% | 17 (18%) | 87% of 1060 | -5% |
+| 18 | 814 | 90% | 82 (10%) | 78% of 341 | +3% |
+| 19 | 379 | 89% | 42 (11%) | 88% of 585 | +2% |
 
 ## Suggested bar changes (logged to bar_changes.jsonl, need Barney's yes; not applied)
-- check #1: lower weight: flagged coins die no more often than average (precision 87% vs base 87%, n=1054)
-- check #3: lower weight: flagged coins die no more often than average (precision 88% vs base 87%, n=412)
+- check #1: lower weight: flagged coins die no more often than average (precision 87% vs base 87%, n=1055)
+- check #3: lower weight: flagged coins die no more often than average (precision 88% vs base 87%, n=413)
 - check #6: lower weight: flagged coins die no more often than average (precision 59% vs base 87%, n=102)
 - check #7: lower weight: flagged coins die no more often than average (precision 78% vs base 87%, n=479)
-- check #8: lower weight: flagged coins die no more often than average (precision 83% vs base 87%, n=533)
-- check #9: lower weight: flagged coins die no more often than average (precision 89% vs base 87%, n=833)
-- check #11: lower weight: flagged coins die no more often than average (precision 88% vs base 87%, n=676)
-- check #12: lower weight: flagged coins die no more often than average (precision 90% vs base 87%, n=1052)
-- check #13: lower weight: flagged coins die no more often than average (precision 86% vs base 87%, n=741)
+- check #8: lower weight: flagged coins die no more often than average (precision 83% vs base 87%, n=534)
+- check #9: lower weight: flagged coins die no more often than average (precision 89% vs base 87%, n=834)
+- check #11: lower weight: flagged coins die no more often than average (precision 88% vs base 87%, n=677)
+- check #12: lower weight: flagged coins die no more often than average (precision 90% vs base 87%, n=1053)
+- check #13: lower weight: flagged coins die no more often than average (precision 86% vs base 87%, n=742)
 - check #14: lower weight: flagged coins die no more often than average (precision 85% vs base 87%, n=525)
-- check #15: lower weight: flagged coins die no more often than average (precision 80% vs base 87%, n=602)
+- check #15: lower weight: flagged coins die no more often than average (precision 80% vs base 87%, n=603)
 - check #16: lower weight: flagged coins die no more often than average (precision 82% vs base 87%, n=95)
-- check #19: lower weight: flagged coins die no more often than average (precision 89% vs base 87%, n=378)
+- check #19: lower weight: flagged coins die no more often than average (precision 89% vs base 87%, n=379)
