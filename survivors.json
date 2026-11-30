@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:09:20",
+ "updated": "2026-11-30T00:18:47",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -132,18 +132,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-11-28T13:17:11+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "Ja83qGTqk9eDcrW3X86r217J6eF3X5DYQ9eoPGDqDS6",
-   "ticker": "GOAT",
-   "risk": 47,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-11-28T12:18:12+00:00",
    "path": "young"
   },
   {
