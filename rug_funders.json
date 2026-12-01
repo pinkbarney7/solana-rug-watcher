@@ -36756,11 +36756,13 @@
   {
    "address": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
    "label": "creator",
-   "evidence": "Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged)",
+   "evidence": "Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged) | Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-11-30",
    "linked_mints": [
-    "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump"
+    "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
+    "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
+    "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump"
    ],
    "confidence": "high",
    "roles": [
@@ -37340,6 +37342,566 @@
    "confidence": "medium",
    "roles": [
     "creator"
+   ]
+  },
+  {
+   "address": "5MRzn8MZ2iRZNimxx5sKXpT8TBCHugq1MDfBzvFuo1pY",
+   "label": "creator",
+   "evidence": "Deployer of GODF (TSCGEePZnF6EDkrodQi8vwrya5xY5Vc5xAyWMqtpump); GODF SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "TSCGEePZnF6EDkrodQi8vwrya5xY5Vc5xAyWMqtpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "9ievxN6jzkUKtDb6jxAj5PtuGrgsaYNY1PRwynb3Csod",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the GODF creator (0.010 SOL); GODF SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "TSCGEePZnF6EDkrodQi8vwrya5xY5Vc5xAyWMqtpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "F1FfHEK3ZmSa6NZhwo4bPHmkF2PxUyo8wa5BJDy9FzyP",
+   "label": "creator",
+   "evidence": "Deployer of FI (MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump); FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "9vXX6ohAWgjvpVNDe9k5sHTYQYhBKHTbkrYn4bxybes1",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 6.1% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "AbbsRMQ8DGieUr299SZSPubGgBedhRdJz8SmA7MR3zEc",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 5.8% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "yt3YZpx1Tg9FwfqJBuM4gPt6BG2zssTCF5paJCEDks7",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 5.7% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "4WDBnn6tt8bEacnSTweEvKMPnR4ddvbadHhTkx8fFSpw",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 5.2% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "BGQvCGE9qPG1ojaXvP7AL377yF51hvQdEooHgewjcb6W",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 5.1% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "DDChPKP7bsSHCLvABUs3L1qxsiUYWcgGi4QNTN3xyTAr",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 5.0% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "3Hq4xPt7EMRmSxsQwo5NKAWzshQCEogw8nF5wtPvDdtW",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.8% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "GgVckGYSCRa6BtgsrKpPwARbJ6VMEBvwrUJKhedT544p",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.8% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "6NX8RT39Qg3dqHwTuKL2cjxYK4hRTqKBvGxFMBAiVtKo",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.7% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "3NLJp2qr7sy7wrKLXa2fEJyCada9e9uYDjHHUyumVguD",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.6% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7pSTgQ3Qa5Fzx4uahBqJFUcynyr1bRpGzRr4K89BH53Q",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.6% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7q43KxJzpkHiUovgFQMxkhP1moCJj4pgoSQrgDVNt8Y9",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.1% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "DTLDjmrkJVjFsAMj17Gm5w6TDD83YbDfSSt5otvKmg4z",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.0% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "73tUfanTyqzaYDxqXshsBbF8d8KHenb4g8my2aPVTUg4",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.0% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "E5KPPWC2qEYG1G3e4bz7kYBH5GkfwvXdnVTYafkekkmn",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.3% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "GVmaKpXdM3g9NavfM9wucGxWGRCLRieBH1qppinqGUZ7",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.3% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "8syMTwt9jd6G7tJChdErizg7DyzkTuUCXoAuxWksUuYS",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.1% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "4SsEifuzHTpAe8JuHLRhMyKZxQxFeQT5m248cZYAaoXT",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.0% of FI in launch slot +0 and now holds 0.0%; FI SKIP (#12 launch bundle 91%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "3WMi24wbv4Ym8upTixRuodG6584BypPRDCxJ5eqkKbhS",
+   "label": "creator",
+   "evidence": "Deployer of ABR (133GD7eQN2pbCvaoBkm5o5U81JHViWddtnDNKZv4pump); ABR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "133GD7eQN2pbCvaoBkm5o5U81JHViWddtnDNKZv4pump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "HzByetLQcxPUjJXNuzZbPjxBtdqB9wUwqnmS88f7WjfR",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the ABR creator (0.010 SOL); ABR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "133GD7eQN2pbCvaoBkm5o5U81JHViWddtnDNKZv4pump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "8gSdQUhAEA5gVYmdT46DCzFhDvqxL6WpKib2B84zrbkR",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 20.3% of ABR in launch slot +0 and now holds 0.0%; ABR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "133GD7eQN2pbCvaoBkm5o5U81JHViWddtnDNKZv4pump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "5kphiVKzZdhRdwSiNZHMBjkPtDfnRUfV7cboxYgT84MS",
+   "label": "creator",
+   "evidence": "Deployer of ANCIENTINF (5cXMJ9eahvi3PawoxpJjcNgy1MRPrpA3Yd66KvjEpump); ANCIENTINF SKIP (#15 rug-list link; #7 insider FAIL; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "5cXMJ9eahvi3PawoxpJjcNgy1MRPrpA3Yd66KvjEpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "6QbiPAFpfouhtvxy1KkxFSYAGZWJ7rNd5qnM3Gen4jmP",
+   "label": "creator",
+   "evidence": "Deployer of AGORA (8MoD4MkFE5n6pj5xQanzmB99ZEbrvJH8ixzEiHBFmhLk); AGORA SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "8MoD4MkFE5n6pj5xQanzmB99ZEbrvJH8ixzEiHBFmhLk"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "DLphrCYFg257yaCy24nZJxLpzwaqwwgc2p1SnYeFgyMq",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the AGORA creator (1108.314 SOL); AGORA SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "8MoD4MkFE5n6pj5xQanzmB99ZEbrvJH8ixzEiHBFmhLk"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "bLz3cvWMGW4p3cMwKwyNcsTsyFKxDeSSx9gs129sJW1",
+   "label": "creator",
+   "evidence": "Deployer of SICLA (9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump); SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "9BWR7msSZQZw3r4pGhRX7BTCXFpfJLvoDSnYhuVZYamQ",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 10.4% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "2Zzywn5QgouMNNmWVfh5Q67mssmSCLsgs2syf3tSZd1J",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 10.0% of SICLA in launch slot +0 and now holds 0.2%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "5Y5u6HvamXUd8AigcT1Py5QLGhLL2egL9TfG1q4dshD5",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 9.9% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "6tTmtbz5nrJAB78rFjVEonB3obTF71tXDBTAceHX8CQu",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 9.2% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "2XPc2kPVpnTJ1LZL1CGjJ8cYePQ77yH5mGC9NZcYQAFY",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 8.3% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "GXvpiWnTPqn1bGY78vDXZmUa4o6APxQhaw4aK1fneYKG",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 7.2% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "Co3ohhAQnMsf1ErF7jhicCZjRtpjgku32pMZ5Swfge87",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 6.4% of SICLA in launch slot +0 and now holds 0.0%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "J1LCWT6REnSyrXuKkGinLqCokyBN3eSWNpSt8akrAx5C",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 5.4% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7ahG7P2hw65Juyjq9LJdrEZLkWwTm765bK4EmPxczDAC",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.9% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "7YtQ23rYEiXCXdw7QfiNjJivcEKmGUAAKBPZbcTZpUd4",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.6% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "4tNoHWmp8bN6kSRfQGXLQLgJLUVBC7YWLVybX4jidfbJ",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.4% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "CsnQV5RbGbShHWvjC7PVFSaxhhkY2LonbRg4e3EEwt9t",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.0% of SICLA in launch slot +0 and now holds 0.1%; SICLA SKIP (#12 launch bundle 94%; #15 rug-list link; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
    ]
   }
  ]
