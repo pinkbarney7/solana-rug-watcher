@@ -1,10 +1,10 @@
 {
- "ts": "2026-12-01T23:04:30+00:00",
- "ts_epoch": 1796166270,
+ "ts": "2026-12-01T23:11:11+00:00",
+ "ts_epoch": 1796166671,
  "source": "box",
  "realtime_running": true,
- "realtime_status_age_s": 5,
- "credits_today": 4333.0,
+ "realtime_status_age_s": 16,
+ "credits_today": 4338.6,
  "credit_cap": 16000,
  "paused_helius": false
 }
