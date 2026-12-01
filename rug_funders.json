@@ -37903,6 +37903,20 @@
    "roles": [
     "bundle buyer (sold into retail)"
    ]
+  },
+  {
+   "address": "3etmwgxP4Lt2LLEyYpN2f9oKKi1onGy5XHRSP4BRq2vb",
+   "label": "creator",
+   "evidence": "Deployer of CASH (CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH); CASH SKIP (#14 FAIL funder cluster; #7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
   }
  ]
 }

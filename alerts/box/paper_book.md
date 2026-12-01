@@ -1,12 +1,13 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-01 12:55 EST. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-01 13:16 EST. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 59 | Open: 1 | Not opened (failed sell gate): 0
+Closed: 59 | Open: 2 | Not opened (failed sell gate): 0
 Win rate 22% | avg return -25.9% | expectancy $-6.47 per $25 trade | total $-381.82
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| mihao | [`4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump`](https://pump.fun/coin/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump) | new_launch_scored | PASSES-BASIC-CHECKS | 2026-12-01 11:30 EST | open | +9.3% |
+| INFINITE | [`daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`](https://dexscreener.com/solana/daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or) | scored_fast_scan | CAUTION | 2026-12-01 13:06 EST | open | -8.7% |
+| mihao | [`4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump`](https://pump.fun/coin/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump) | new_launch_scored | PASSES-BASIC-CHECKS | 2026-12-01 11:30 EST | open | +2.8% |
 | MoonBoy | [`GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`](https://pump.fun/coin/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump) | scored_fast_scan | CAUTION | 2026-11-28 18:11 EST | closed (24h time exit) | -19.2% |
 | Fireball | [`B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump`](https://pump.fun/coin/B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump) | scored_fast_scan | CAUTION | 2026-11-28 13:08 EST | closed (stop -50%) | -63.5% |
 | Mona | [`4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy`](https://dexscreener.com/solana/4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy) | scored_fast_scan | CAUTION | 2026-11-28 13:08 EST | closed (pool dead/delisted (-100%)) | -100.0% |
@@ -55,4 +56,3 @@ Win rate 22% | avg return -25.9% | expectancy $-6.47 per $25 trade | total $-381
 | HAMSTER | [`7gCND4jhgJ8Mq1XxNhRdercinXh7fcCDPjA9uEQLk3f2`](https://dexscreener.com/solana/7gCND4jhgJ8Mq1XxNhRdercinXh7fcCDPjA9uEQLk3f2) | scored_fast_scan | PASSES-BASIC-CHECKS | 2026-11-03 08:07 EST | closed (stop -50%) | -55.6% |
 | HI | [`6iAj2oywQMiD9NeyTcW1S7UtG7e3jSK7Ud5ZJDqJpump`](https://pump.fun/coin/6iAj2oywQMiD9NeyTcW1S7UtG7e3jSK7Ud5ZJDqJpump) | scored_scorecard | CAUTION | 2026-11-02 08:35 EST | closed (24h time exit) | +6.4% |
 | ANSEM | [`CvRJ8MrnB1AwjrgX25uyeLJiXNSugTo2ZHh8UXDTpump`](https://pump.fun/coin/CvRJ8MrnB1AwjrgX25uyeLJiXNSugTo2ZHh8UXDTpump) | scored_fast_scan | CAUTION | 2026-11-02 08:05 EST | closed (stop -50%) | -52.1% |
-| TripleT | [`J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump`](https://pump.fun/coin/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump) | scored_fast_scan | PASSES-BASIC-CHECKS | 2026-11-02 08:05 EST | closed (24h time exit) | -5.3% |
