@@ -1,7 +1,101 @@
 {
  "_note": "Penalties for live/watched coins sharing creator/funder/hub wallets with confirmed rugs. Leads, not proof. Built by learn.py.",
- "updated_et": "2026-11-30 19:50 EST",
+ "updated_et": "2026-11-30 20:01 EST",
  "coins": {
+  "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
+   "ticker": "ACT",
+   "penalty": 30,
+   "rugged_coins": [
+    "9hmmhLmMeiHb64dWgRZdin17XW9fDAy2kwu4U9o9pump",
+    "EFn88CiiFHhihqdr1Y11XBDxbbYarBf1ij92DsrigYwR",
+    "ESABfJpt9cocXgWX7HF8WwSXrcv785oyaA8imwojpump"
+   ],
+   "n_rugged": 3,
+   "via": [
+    {
+     "wallet": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+     "role": "creator funder",
+     "rug_mint": "EFn88CiiFHhihqdr1Y11XBDxbbYarBf1ij92DsrigYwR",
+     "rug_ticker": "RARI",
+     "rug_role": "creator funder"
+    },
+    {
+     "wallet": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+     "role": "creator funder",
+     "rug_mint": "ESABfJpt9cocXgWX7HF8WwSXrcv785oyaA8imwojpump",
+     "rug_ticker": "Kim",
+     "rug_role": "creator funder"
+    },
+    {
+     "wallet": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+     "role": "creator funder",
+     "rug_mint": "9hmmhLmMeiHb64dWgRZdin17XW9fDAy2kwu4U9o9pump",
+     "rug_ticker": "BREZ",
+     "rug_role": "funder"
+    },
+    {
+     "wallet": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
+     "role": "creator funder",
+     "rug_mint": null,
+     "rug_ticker": "creator funder",
+     "rug_role": "rug-list (high)"
+    }
+   ],
+   "updated_et": "2026-11-30 20:01 EST",
+   "note": "linked to rugged network (lead, not proof): shares creator funder wallet G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t with 3 rugged coin(s) e.g. RARI 9hmmhLmMeiHb64dWgRZdin17XW9fDAy2kwu4U9o9pump; network penalty +30"
+  },
+  "T4mwPVHVCbqn3cx4UTjT2WFgEYw8EcLABzMksN5pump": {
+   "ticker": "DCTY",
+   "penalty": 15,
+   "rugged_coins": [
+    "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump"
+   ],
+   "n_rugged": 1,
+   "via": [
+    {
+     "wallet": "HATXv9zNak4YoyUf5CXVeg3JnD1ttmgopNviCL2MoguV",
+     "role": "creator",
+     "rug_mint": "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump",
+     "rug_ticker": "Fortnite2",
+     "rug_role": "creator"
+    },
+    {
+     "wallet": "5bwWyVBBrG4vcB9d2znjcmQLwjddekvjioNzTjPknzTh",
+     "role": "creator funder",
+     "rug_mint": "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump",
+     "rug_ticker": "Fortnite2",
+     "rug_role": "creator funder"
+    }
+   ],
+   "updated_et": "2026-11-30 20:01 EST",
+   "note": "linked to rugged network (lead, not proof): shares creator wallet HATXv9zNak4YoyUf5CXVeg3JnD1ttmgopNviCL2MoguV with 1 rugged coin(s) e.g. Fortnite2 129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump; network penalty +15"
+  },
+  "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump": {
+   "ticker": "Winston",
+   "penalty": 15,
+   "rugged_coins": [
+    "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump"
+   ],
+   "n_rugged": 1,
+   "via": [
+    {
+     "wallet": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+     "role": "creator",
+     "rug_mint": "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
+     "rug_ticker": "Kimchi",
+     "rug_role": "creator"
+    },
+    {
+     "wallet": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
+     "role": "creator",
+     "rug_mint": null,
+     "rug_ticker": "creator",
+     "rug_role": "rug-list (high)"
+    }
+   ],
+   "updated_et": "2026-11-30 20:01 EST",
+   "note": "linked to rugged network (lead, not proof): shares creator wallet FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58 with 1 rugged coin(s) e.g. Kimchi 99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump; network penalty +15"
+  },
   "9hdsdZGfRY3xpV2zX9PfTgWL9ZR9puzF6e5BMFLkpump": {
    "ticker": "inu",
    "penalty": 30,
@@ -62,102 +156,8 @@
      "rug_role": "hub"
     }
    ],
-   "updated_et": "2026-11-30 19:50 EST",
+   "updated_et": "2026-11-30 20:01 EST",
    "note": "linked to rugged network (lead, not proof): shares creator wallet yHCxHBEaJW5tbndqC8JciSThr7U1cqLpdcsvHcx6PRe with 11 rugged coin(s) e.g. MoonCoin 5hobnmGxd4cyh4nmo4ANfT3oQuoHheYjk5nrWMTWpump; network penalty +30"
-  },
-  "T4mwPVHVCbqn3cx4UTjT2WFgEYw8EcLABzMksN5pump": {
-   "ticker": "DCTY",
-   "penalty": 15,
-   "rugged_coins": [
-    "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump"
-   ],
-   "n_rugged": 1,
-   "via": [
-    {
-     "wallet": "HATXv9zNak4YoyUf5CXVeg3JnD1ttmgopNviCL2MoguV",
-     "role": "creator",
-     "rug_mint": "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump",
-     "rug_ticker": "Fortnite2",
-     "rug_role": "creator"
-    },
-    {
-     "wallet": "5bwWyVBBrG4vcB9d2znjcmQLwjddekvjioNzTjPknzTh",
-     "role": "creator funder",
-     "rug_mint": "129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump",
-     "rug_ticker": "Fortnite2",
-     "rug_role": "creator funder"
-    }
-   ],
-   "updated_et": "2026-11-30 19:50 EST",
-   "note": "linked to rugged network (lead, not proof): shares creator wallet HATXv9zNak4YoyUf5CXVeg3JnD1ttmgopNviCL2MoguV with 1 rugged coin(s) e.g. Fortnite2 129GZwGDeM646q95ASUQYKgrQcuTuTVw7NVyujkApump; network penalty +15"
-  },
-  "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump": {
-   "ticker": "Winston",
-   "penalty": 15,
-   "rugged_coins": [
-    "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump"
-   ],
-   "n_rugged": 1,
-   "via": [
-    {
-     "wallet": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
-     "role": "creator",
-     "rug_mint": "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
-     "rug_ticker": "Kimchi",
-     "rug_role": "creator"
-    },
-    {
-     "wallet": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
-     "role": "creator",
-     "rug_mint": null,
-     "rug_ticker": "creator",
-     "rug_role": "rug-list (high)"
-    }
-   ],
-   "updated_et": "2026-11-30 19:50 EST",
-   "note": "linked to rugged network (lead, not proof): shares creator wallet FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58 with 1 rugged coin(s) e.g. Kimchi 99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump; network penalty +15"
-  },
-  "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
-   "ticker": "ACT",
-   "penalty": 30,
-   "rugged_coins": [
-    "9hmmhLmMeiHb64dWgRZdin17XW9fDAy2kwu4U9o9pump",
-    "EFn88CiiFHhihqdr1Y11XBDxbbYarBf1ij92DsrigYwR",
-    "ESABfJpt9cocXgWX7HF8WwSXrcv785oyaA8imwojpump"
-   ],
-   "n_rugged": 3,
-   "via": [
-    {
-     "wallet": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
-     "role": "creator funder",
-     "rug_mint": "EFn88CiiFHhihqdr1Y11XBDxbbYarBf1ij92DsrigYwR",
-     "rug_ticker": "RARI",
-     "rug_role": "creator funder"
-    },
-    {
-     "wallet": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
-     "role": "creator funder",
-     "rug_mint": "ESABfJpt9cocXgWX7HF8WwSXrcv785oyaA8imwojpump",
-     "rug_ticker": "Kim",
-     "rug_role": "creator funder"
-    },
-    {
-     "wallet": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
-     "role": "creator funder",
-     "rug_mint": "9hmmhLmMeiHb64dWgRZdin17XW9fDAy2kwu4U9o9pump",
-     "rug_ticker": "BREZ",
-     "rug_role": "funder"
-    },
-    {
-     "wallet": "G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t",
-     "role": "creator funder",
-     "rug_mint": null,
-     "rug_ticker": "creator funder",
-     "rug_role": "rug-list (high)"
-    }
-   ],
-   "updated_et": "2026-11-30 19:50 EST",
-   "note": "linked to rugged network (lead, not proof): shares creator funder wallet G2YxRa6wt1qePMwfJzdXZG62ej4qaTC7YURzuh2Lwd3t with 3 rugged coin(s) e.g. RARI 9hmmhLmMeiHb64dWgRZdin17XW9fDAy2kwu4U9o9pump; network penalty +30"
   }
  }
 }
