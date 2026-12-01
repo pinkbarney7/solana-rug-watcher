@@ -36272,7 +36272,7 @@
     "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
     "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "roles": [
     "bundle buyer (sold into retail)"
    ]
@@ -37916,6 +37916,62 @@
    "confidence": "medium",
    "roles": [
     "creator"
+   ]
+  },
+  {
+   "address": "FEqFw39MWohCKSJA5z2dFDWaf6V5JHCpD41YCjUjyDnV",
+   "label": "creator",
+   "evidence": "Deployer of TED (9daRQUNDu3mzUFB9pR6z2Nfpev5LGigonqAxWktV8mor); TED SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9daRQUNDu3mzUFB9pR6z2Nfpev5LGigonqAxWktV8mor"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "G91m2BdikSteYMpEHW4mqSLFyPm9yQsacaNUiq8nN2FV",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the TED creator (1012.673 SOL); TED SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "9daRQUNDu3mzUFB9pR6z2Nfpev5LGigonqAxWktV8mor"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "K9H7VQhZMPqJDKFVBHDxKAfZHak8cbkTGhZCGsDaAun",
+   "label": "creator",
+   "evidence": "Deployer of EMBER (3MonsYjUzqaqVPjL64qYQtdn1KHuTLtynvHJMeD5dVwu); EMBER SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "3MonsYjUzqaqVPjL64qYQtdn1KHuTLtynvHJMeD5dVwu"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "6cosygk84Vu7fEp5QPuYbbRVV9kExra7B2KUwDhijmBU",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the EMBER creator (1118.149 SOL); EMBER SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-01",
+   "linked_mints": [
+    "3MonsYjUzqaqVPjL64qYQtdn1KHuTLtynvHJMeD5dVwu"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
    ]
   }
  ]
