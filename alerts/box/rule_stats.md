@@ -1,5 +1,5 @@
 # Rule stats - outcome learning (info/risk only, not advice)
-Updated 2026-12-02 05:51 EST. Labeled coins: 1298 (1132 dead/pulled, 166 still alive). Base dead rate 87.2%. Forward 24h samples so far: 194.
+Updated 2026-12-02 08:02 EST. Labeled coins: 1298 (1132 dead/pulled, 166 still alive). Base dead rate 87.2%. Forward 24h samples so far: 194.
 
 **Caveats:** history labels are 'dead now vs alive now' plus the liquidity-pull watch, which mostly watched SKIP coins, so precision is biased upward for SKIP-heavy rules. Clean 1h/6h/24h forward samples need ~a week before thresholds should move. Nothing here changes alerting automatically.
 
