@@ -38060,6 +38060,146 @@
    "roles": [
     "creator funder"
    ]
+  },
+  {
+   "address": "2XtUJrMvcDjixjqSHjWa18MDpZumxa31Urj12eQyFXvr",
+   "label": "creator",
+   "evidence": "Deployer of WBR (jDBwRL37rL72uej97zkHaLP2Fo7crK3JcPYSmoxpump); WBR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "jDBwRL37rL72uej97zkHaLP2Fo7crK3JcPYSmoxpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "3mjt26hoNZUh7xj173CW6kxgCx1dK4YcxSB6rpcrvhKf",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the WBR creator (100.000 SOL); WBR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "jDBwRL37rL72uej97zkHaLP2Fo7crK3JcPYSmoxpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "ArfVe1K5gt5zsxzRCWSQeWc1rJSJjZzuuYxmvRh71mMQ",
+   "label": "creator",
+   "evidence": "Deployer of USELESS (Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk); USELESS SKIP (#12 launch bundle 35%; #15 rug-list link; #7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "Dd8iPJaRb5KZ8iyN3RkfSMqqXJbL1YtUhonnWwiuPTED",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 9.3% of USELESS in launch slot +3 and now holds 0.0%; USELESS SKIP (#12 launch bundle 35%; #15 rug-list link; #7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "F8Lew4Bwx8Cfr7d712fib2byi5o5sHpiHXPJaa4Xqwnc",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 8.6% of USELESS in launch slot +3 and now holds 0.0%; USELESS SKIP (#12 launch bundle 35%; #15 rug-list link; #7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "FcksW2AxCqtidkQmCaXGZVivH2CMAmn1PmzPE92Mw7Jh",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.7% of USELESS in launch slot +3 and now holds 0.0%; USELESS SKIP (#12 launch bundle 35%; #15 rug-list link; #7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "4N5vGo5R1cWHb5vktSR5VHhPkt7eHYM8JE7vFE9G9uux",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.9% of USELESS in launch slot +3 and now holds 0.0%; USELESS SKIP (#12 launch bundle 35%; #15 rug-list link; #7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "3ZtwP8peTwTfLUF1rgUQgUxwyeHCxfmoELXghQzKqnAJ",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 3.8% of USELESS in launch slot +3 and now holds 0.0%; USELESS SKIP (#12 launch bundle 35%; #15 rug-list link; #7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "6TxtSr4ZrfvDnsnZB8amB4b5PwQWv7FVrggW4kzJtEz6",
+   "label": "creator",
+   "evidence": "Deployer of BUFFETT (5QQ5W9sjjykhpo74tmDBWz7jsSEafYr1bcTCYvZPmGkp); BUFFETT SKIP (#15 rug-list link; #7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "5QQ5W9sjjykhpo74tmDBWz7jsSEafYr1bcTCYvZPmGkp"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "CB8wGrvUUSWRPpeTWUMKD6xKTuRs9m6MgtjMGZWJZTJQ",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the BUFFETT creator (669.694 SOL); BUFFETT SKIP (#15 rug-list link; #7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "5QQ5W9sjjykhpo74tmDBWz7jsSEafYr1bcTCYvZPmGkp"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
   }
  ]
 }
