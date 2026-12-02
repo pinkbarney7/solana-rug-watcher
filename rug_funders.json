@@ -36756,13 +36756,14 @@
   {
    "address": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
    "label": "creator",
-   "evidence": "Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged) | Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged)",
+   "evidence": "Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged) | Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged) | Deployer of BUFFETT (HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump); BUFFETT SKIP (#15 rug-list link; outcome alive)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-11-30",
    "linked_mints": [
     "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
     "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
-    "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump"
+    "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
+    "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump"
    ],
    "confidence": "high",
    "roles": [
@@ -36772,14 +36773,15 @@
   {
    "address": "Bwdh18LjinKvmaaygPVukBpjisPy1VkrnzKUAYuzHuNc",
    "label": "bundle buyer (sold into retail)",
-   "evidence": "Took 14.1% of Kimchi in launch slot +0 and now holds 0.0%; Kimchi SKIP (#15 rug-list link; outcome rugged) | Took 14.1% of PEGE in launch slot +0 and now holds 0.0%; PEGE SKIP (#15 rug-list link; outcome rugged)",
+   "evidence": "Took 14.1% of Kimchi in launch slot +0 and now holds 0.0%; Kimchi SKIP (#15 rug-list link; outcome rugged) | Took 14.1% of PEGE in launch slot +0 and now holds 0.0%; PEGE SKIP (#15 rug-list link; outcome rugged) | Took 14.1% of BUFFETT in launch slot +0 and now holds 0.0%; BUFFETT SKIP (#15 rug-list link; outcome alive)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-11-30",
    "linked_mints": [
     "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
-    "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump"
+    "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
+    "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "roles": [
     "bundle buyer (sold into retail)"
    ]
@@ -37997,6 +37999,62 @@
    "first_seen": "2026-12-02",
    "linked_mints": [
     "GkjQr7DuvUpWo3kJ4RQDPWaULh5iUzf37Hxz3VTkXNmy"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "AyaTu1osRhRwvxJ1jS85hLRanuGvxR6NMisnDgMLEBNW",
+   "label": "creator",
+   "evidence": "Deployer of GOTF (DEXwbXNWjve48ebYk5Bzj3XzDPvabRC4TtxNgBUHpump); GOTF SKIP (#15 rug-list link; #7 insider FAIL; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "DEXwbXNWjve48ebYk5Bzj3XzDPvabRC4TtxNgBUHpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "Gpop5GXxZMRTVvaM2RrCfT9s5UjCD4cuJPp5Q2sqY64m",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the GOTF creator (6868.150 SOL); GOTF SKIP (#15 rug-list link; #7 insider FAIL; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "DEXwbXNWjve48ebYk5Bzj3XzDPvabRC4TtxNgBUHpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "3qUcWtMNnuL6Xi7me6ToGF7p8DLsYCxKS2mu2JsmUkpQ",
+   "label": "creator",
+   "evidence": "Deployer of Iron Man (YwmA9z4en5yWWaYVzCxgbwTCRaA1XJnidtKgPbWCxew); Iron Man SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "YwmA9z4en5yWWaYVzCxgbwTCRaA1XJnidtKgPbWCxew"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "7dA3GkWWmAfGbJw8xYQEZZaM2Q2MM9Xvv5BPKfZGQbsj",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the Iron Man creator (1386.621 SOL); Iron Man SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-02",
+   "linked_mints": [
+    "YwmA9z4en5yWWaYVzCxgbwTCRaA1XJnidtKgPbWCxew"
    ],
    "confidence": "medium",
    "roles": [
