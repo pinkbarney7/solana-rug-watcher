@@ -36235,12 +36235,13 @@
   {
    "address": "ZXezTa6K1KEtbZwodqu6ScPWraVVdu1Y1AjotR5se5p",
    "label": "creator",
-   "evidence": "Deployer of KarenBench (6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump); KarenBench SKIP (#15 rug-list link; outcome alive) | Deployer of GROKTIMUS (569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump); GROKTIMUS SKIP (#15 rug-list link; outcome alive)",
+   "evidence": "Deployer of KarenBench (6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump); KarenBench SKIP (#15 rug-list link; outcome alive) | Deployer of GROKTIMUS (569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump); GROKTIMUS SKIP (#15 rug-list link; outcome alive) | Deployer of MARS (DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump); MARS SKIP (#15 rug-list link; outcome alive)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-11-29",
    "linked_mints": [
     "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
-    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump"
+    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+    "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump"
    ],
    "confidence": "high",
    "roles": [
@@ -36250,12 +36251,13 @@
   {
    "address": "4sWSFGcgUAkaZQxSGMCXQsZnjLPtmRvrbntUHkfQ7VgL",
    "label": "creator funder",
-   "evidence": "First SOL funder of the KarenBench creator (0.192 SOL); KarenBench SKIP (#15 rug-list link; outcome alive) | First SOL funder of the GROKTIMUS creator (0.192 SOL); GROKTIMUS SKIP (#15 rug-list link; outcome alive)",
+   "evidence": "First SOL funder of the KarenBench creator (0.192 SOL); KarenBench SKIP (#15 rug-list link; outcome alive) | First SOL funder of the GROKTIMUS creator (0.192 SOL); GROKTIMUS SKIP (#15 rug-list link; outcome alive) | First SOL funder of the MARS creator (0.192 SOL); MARS SKIP (#15 rug-list link; outcome alive)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-11-29",
    "linked_mints": [
     "6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump",
-    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump"
+    "569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump",
+    "DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump"
    ],
    "confidence": "high",
    "roles": [
@@ -36756,14 +36758,15 @@
   {
    "address": "FcSCwPNo9jEi6T2hpJyS6Qyf7gnbCQBMRp9j4EQq4G58",
    "label": "creator",
-   "evidence": "Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged) | Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged) | Deployer of BUFFETT (HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump); BUFFETT SKIP (#15 rug-list link; outcome alive)",
+   "evidence": "Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged) | Deployer of Kimchi (99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump); Kimchi SKIP (#15 rug-list link; outcome rugged) | Deployer of BUFFETT (HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump); BUFFETT SKIP (#15 rug-list link; outcome alive) | Deployer of BUFFETT (HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump); BUFFETT SKIP (#15 rug-list link; outcome rugged)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-11-30",
    "linked_mints": [
     "99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump",
     "3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump",
     "7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump",
-    "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump"
+    "HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump",
+    "BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump"
    ],
    "confidence": "high",
    "roles": [
@@ -38199,6 +38202,90 @@
    "confidence": "medium",
    "roles": [
     "creator funder"
+   ]
+  },
+  {
+   "address": "4t7dHZcUzNC96d79won5TRZsvwP1bumhPNf3awR5BHdu",
+   "label": "creator",
+   "evidence": "Deployer of pippin (Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump); pippin SKIP (#7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "2snHHreXbpJ7UwZxPe37gnUNf7Wx7wv6UKDSR2JckKuS",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the pippin creator (1.000 SOL); pippin SKIP (#7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "12BRrNxzJYMx7cRhuBdhA71AchuxWRcvGydNnDoZpump",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 4.8% of pippin in launch slot +2 and now holds 0.0%; pippin SKIP (#7 insider FAIL; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump"
+   ],
+   "confidence": "low",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "BAzxnafVFdqP7o5kLKXJmSXXoRohwxc4nzmBd6WThUpN",
+   "label": "creator",
+   "evidence": "Deployer of UKFLMS (tgEicproZD9xvLpKpLJQk8PS8FVv6n4KxhsPu9mpump); UKFLMS SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "tgEicproZD9xvLpKpLJQk8PS8FVv6n4KxhsPu9mpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "AkVdMgBZmBPaGe6U2QT86t4Le8KYpfyh1gHA3h3CKo9A",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the UKFLMS creator (230.100 SOL); UKFLMS SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "tgEicproZD9xvLpKpLJQk8PS8FVv6n4KxhsPu9mpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "sexyBGSFFCtEkV2wHzoku951RTr75SRyd4K63oXq1ir",
+   "label": "creator",
+   "evidence": "Deployer of QTC (Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8); QTC SKIP (#15 rug-list link; outcome survived)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
    ]
   }
  ]
