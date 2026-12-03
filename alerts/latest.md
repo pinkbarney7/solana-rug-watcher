@@ -1,7 +1,7 @@
-# Last scan 2026-12-03T02:01:16Z - mode: free (box heartbeat 4 min old (fresh) - box covers Helius)
+# Last scan 2026-12-03T02:01:37Z - mode: free (box heartbeat 5 min old (fresh) - box covers Helius)
 
 ```
-[fast_scan] 119 candidate mints from 9 source tags; 105 with pair data; 17 >= $50,000 liq; 5 pass survivor pre-gates (10s)
+[fast_scan] 119 candidate mints from 9 source tags; 105 with pair data; 17 >= $50,000 liq; 5 pass survivor pre-gates (0s)
 [fast_scan] FREE-ONLY pass: 4 candidate(s) NOT scored (no Helius) - results UNVERIFIED
 # Market scan 2026-12-03 02:01 UTC
 
@@ -54,7 +54,7 @@ Largest moves among coins with >= $10k liquidity. Pre-rank red flags only (free 
 | [Epstein Files](https://pump.fun/coin/8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump) | `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump` | $20.2k | $89.6k | +202% | +202% | +202% | 3.7x | thin liq $20.2k; spike (+202% 1h, +202% 6h); < 1h old | not scored |
 | [hCAT](https://dexscreener.com/solana/EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah) | `EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah` | $19.5k | $73.9k | +147% | +147% | +147% | 8.5x | thin liq $19.5k; spike (+147% 1h, +147% 6h); < 1h old | not scored |
 
-_Timing: total 25s (discovery 8.9s, screen 1.2s, GT prime 15.3s, scoring 0.0s for 0 coins, 0 newly scored). ~0 Helius credits (smart-money discovery 0). HTTP cache hits 2/17; Helius 429s 0; DEX Screener ok._
+_Timing: total 1s (discovery 0.0s, screen 0.2s, GT prime 0.4s, scoring 0.0s for 0 coins, 0 newly scored). ~0 Helius credits (smart-money discovery 0). HTTP cache hits 16/17; Helius 429s 0; DEX Screener ok._
 
 _Full reports: out/<mint>.md (+ .json)_
 ```
