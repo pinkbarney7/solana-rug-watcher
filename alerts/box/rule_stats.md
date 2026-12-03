@@ -1,24 +1,24 @@
 # Rule stats - outcome learning (info/risk only, not advice)
-Updated 2026-12-02 20:02 EST. Labeled coins: 1311 (1138 dead/pulled, 173 still alive). Base dead rate 86.8%. Forward 24h samples so far: 210.
+Updated 2026-12-02 20:12 EST. Labeled coins: 1311 (1139 dead/pulled, 172 still alive). Base dead rate 86.9%. Forward 24h samples so far: 210.
 
 **Caveats:** history labels are 'dead now vs alive now' plus the liquidity-pull watch, which mostly watched SKIP coins, so precision is biased upward for SKIP-heavy rules. Clean 1h/6h/24h forward samples need ~a week before thresholds should move. Nothing here changes alerting automatically.
 
 | check # | flagged (FAIL/WARN) n | dead when flagged (precision) | false positives (flagged, alive) | dead when PASS | lift vs base |
 |---|---|---|---|---|---|
-| 1 | 1096 | 87% | 143 (13%) | 68% of 63 | +0% |
+| 1 | 1096 | 87% | 142 (13%) | 68% of 63 | +0% |
 | 2 | 28 | 21% | 22 (79%) | 88% of 1148 | -65% |
 | 3 | 441 | 88% | 54 (12%) | 85% of 724 | +1% |
 | 4 | 156 | 96% | 6 (4%) | 84% of 1010 | +9% |
-| 5 | 939 | 91% | 83 (9%) | 66% of 238 | +4% |
+| 5 | 939 | 91% | 82 (9%) | 66% of 238 | +4% |
 | 6 | 107 | 62% | 41 (38%) | 88% of 968 | -25% |
-| 7 | 502 | 78% | 112 (22%) | 93% of 547 | -9% |
-| 8 | 565 | 83% | 95 (17%) | 86% of 475 | -4% |
-| 9 | 866 | 89% | 93 (11%) | 76% of 300 | +2% |
-| 10 | 886 | 92% | 72 (8%) | 67% of 277 | +5% |
+| 7 | 502 | 78% | 111 (22%) | 93% of 547 | -9% |
+| 8 | 565 | 83% | 94 (17%) | 86% of 475 | -4% |
+| 9 | 866 | 89% | 92 (11%) | 76% of 300 | +2% |
+| 10 | 886 | 92% | 71 (8%) | 67% of 277 | +5% |
 | 11 | 701 | 88% | 83 (12%) | 84% of 498 | +1% |
-| 12 | 1093 | 90% | 110 (10%) | 49% of 106 | +3% |
-| 13 | 772 | 87% | 102 (13%) | 85% of 427 | -0% |
-| 14 | 534 | 86% | 73 (14%) | 86% of 665 | -0% |
+| 12 | 1093 | 90% | 109 (10%) | 49% of 106 | +3% |
+| 13 | 772 | 87% | 101 (13%) | 85% of 427 | +0% |
+| 14 | 534 | 86% | 73 (14%) | 86% of 665 | -1% |
 | 15 | 620 | 81% | 119 (19%) | 92% of 579 | -6% |
 | 16 | 99 | 84% | 16 (16%) | 87% of 1100 | -3% |
 | 18 | 828 | 91% | 78 (9%) | 77% of 371 | +4% |
