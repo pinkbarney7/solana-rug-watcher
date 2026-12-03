@@ -38385,6 +38385,62 @@
    "roles": [
     "creator"
    ]
+  },
+  {
+   "address": "EGGuvXireJ5CVbpBpkAFNFeo3x9yBG16P6ztQGcrYP9n",
+   "label": "creator",
+   "evidence": "Deployer of QEPE (81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump); QEPE SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "Fvg7nexyiy9PtXrEfdrfHX55gzUxnXZC8UbhgtT9sB6e",
+   "label": "bundle buyer (sold into retail)",
+   "evidence": "Took 14.1% of QEPE in launch slot +0 and now holds 0.0%; QEPE SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "bundle buyer (sold into retail)"
+   ]
+  },
+  {
+   "address": "FQwyXR7msUqjscCYzVjm2FZ4wGCYc2eMjNr4yUnpbpLy",
+   "label": "creator",
+   "evidence": "Deployer of PASCAL (96wXu4FcRmJyDo2QdZ161Lx7bxuPWmnGpdFWUUG53AMX); PASCAL SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "96wXu4FcRmJyDo2QdZ161Lx7bxuPWmnGpdFWUUG53AMX"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "4Tet21c3GHtdFEdmjjf9Gb6Myd2qnUxgPgsVKYvgmkFi",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the PASCAL creator (1708.836 SOL); PASCAL SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "96wXu4FcRmJyDo2QdZ161Lx7bxuPWmnGpdFWUUG53AMX"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
   }
  ]
 }
