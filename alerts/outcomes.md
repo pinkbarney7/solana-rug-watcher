@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-03 17:33 UTC
+# Outcomes (DEX Screener, free) - 2026-12-03 17:45 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
