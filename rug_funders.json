@@ -38287,6 +38287,104 @@
    "roles": [
     "creator"
    ]
+  },
+  {
+   "address": "28NWNQxUPdoa7jccZTFVFicMcCJsbG8MoarwmV8J4fkp",
+   "label": "creator",
+   "evidence": "Deployer of ACR (1ZQ89G6fTudeEjVRyaqrxExZHiCpxs1LhqRHytypump); ACR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "1ZQ89G6fTudeEjVRyaqrxExZHiCpxs1LhqRHytypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "7fU49vbi35eBBcKAD2LsKmmSC4or7p9Qdyt1EKV6878L",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the ACR creator (36000.000 SOL); ACR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "1ZQ89G6fTudeEjVRyaqrxExZHiCpxs1LhqRHytypump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "J535oBjURwjXrVN21MqFXRsVqS3PJFbW2XzqiJT8Z1Ba",
+   "label": "creator",
+   "evidence": "Deployer of QRL (C6YL8zED8Wf6vZyJ39sdpkPRerKQ56jBpwZdXrepump); QRL SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "C6YL8zED8Wf6vZyJ39sdpkPRerKQ56jBpwZdXrepump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "H6WUsRJBVaJKDMPTtWvVAEWdz7wSpHoHDyYC57Lf7pu6",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the QRL creator (100.000 SOL); QRL SKIP (#15 rug-list link; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "C6YL8zED8Wf6vZyJ39sdpkPRerKQ56jBpwZdXrepump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "CEWzPo4pwpDFngckzkmun7WvaerXBiZQnfxi8FurGifx",
+   "label": "creator",
+   "evidence": "Deployer of SPCX19E (Ar8D1xk4epUq2E3G8824o6Lj5M6MuYRUL8kfRQnpump); SPCX19E SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "Ar8D1xk4epUq2E3G8824o6Lj5M6MuYRUL8kfRQnpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
+  },
+  {
+   "address": "J1UX6Q7UA3NwaamvhFZQp1hQYY4jZqi1rzASV8zWh74r",
+   "label": "creator funder",
+   "evidence": "First SOL funder of the SPCX19E creator (870.473 SOL); SPCX19E SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "Ar8D1xk4epUq2E3G8824o6Lj5M6MuYRUL8kfRQnpump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator funder"
+   ]
+  },
+  {
+   "address": "3ovEXnxnWiJfjXpxYdZVn4D96UEaGH6sVXFXSis7dNam",
+   "label": "creator",
+   "evidence": "Deployer of ACR (d18Zr64UzPzeH4eXyD86KEzvjLyz3vDiNWdm9fipump); ACR SKIP (#7 insider FAIL; outcome alive)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-03",
+   "linked_mints": [
+    "d18Zr64UzPzeH4eXyD86KEzvjLyz3vDiNWdm9fipump"
+   ],
+   "confidence": "medium",
+   "roles": [
+    "creator"
+   ]
   }
  ]
 }
