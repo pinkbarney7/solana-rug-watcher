@@ -1,17 +1,17 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 06:56 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 07:01 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
-| CAUTION | 1h | 1 | 8.0% | 0 |
+| CAUTION | 1h | 2 | 8.0% | 0 |
 | SKIP | 1h | 5 | 1.7% | 1 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
 | ACT | `GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump` | SKIP | 50 | - | - | - |
 | CATE | `Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump` | SKIP | 51 | - | - | - |
-| CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | CAUTION | 38 | - | - | - |
+| CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | CAUTION | 38 | 4.0% / liq $479,509 | - | - |
 | SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 73 | -0.3% / liq $2,467,793 | - | - |
 | MEEBO | `bX6mnrkRnNYC4RxezvfzyXnHpNQXGGxCrVmvfVnPhSK` | SKIP | 53 | -76.7% / liq $0 | - | - |
 | ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | 1.7% / liq $3,530,536 | - | - |
