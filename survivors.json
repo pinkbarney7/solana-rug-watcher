@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:12:19",
+ "updated": "2026-12-04T12:15:08",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -11,7 +11,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T12:11:39+00:00",
+   "scored_at": "2026-12-04T12:14:59+00:00",
    "path": "survivor"
   },
   {
@@ -110,7 +110,7 @@
     "rug-funder link",
     "wash trading"
    ],
-   "scored_at": "2026-12-04T12:12:18+00:00",
+   "scored_at": "2026-12-04T12:15:08+00:00",
    "path": "survivor"
   },
   {
@@ -195,7 +195,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T12:11:32+00:00",
+   "scored_at": "2026-12-04T12:15:08+00:00",
    "path": "survivor"
   },
   {

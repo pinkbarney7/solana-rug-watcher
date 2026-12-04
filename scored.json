@@ -14,8 +14,8 @@
 "verdict": "SKIP"
 },
 "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
-"ts": 1796386339.001038,
-"liq": 8178350.75,
+"ts": 1796386508.488234,
+"liq": 8202504.78,
 "holders": null,
 "risk": 72,
 "verdict": "SKIP"
@@ -56,8 +56,8 @@
 "verdict": "SKIP"
 },
 "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
-"ts": 1796386339.001042,
-"liq": 1021270.35,
+"ts": 1796386508.4882414,
+"liq": 1020825.11,
 "holders": null,
 "risk": 54,
 "verdict": "SKIP"
@@ -105,8 +105,8 @@
 "verdict": "SKIP"
 },
 "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": {
-"ts": 1796386339.0010319,
-"liq": 2672281.23,
+"ts": 1796386508.488239,
+"liq": 2675291.79,
 "holders": null,
 "risk": 52,
 "verdict": "SKIP"
