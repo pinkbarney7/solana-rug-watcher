@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 12:15 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 12:31 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -7,10 +7,12 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | CAUTION | 1h | 2 | 8.0% | 0 |
 | CAUTION | 6h | 2 | 33.2% | 0 |
 | SKIP | 1h | 13 | 7.5% | 1 |
-| SKIP | 6h | 5 | -0.3% | 2 |
+| SKIP | 6h | 7 | 0.3% | 2 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
+| VINE | `6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump` | SKIP | 51 | - | - | - |
+| Jesus | `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump` | SKIP | 56 | - | - | - |
 | KOOP | `8FULr7rAk7frPHiu68ZXx2MpuX4ssPCFncusaGjDbwt` | SKIP | 53 | - | - | - |
 | pippin | `Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump` | SKIP | 52 | - | - | - |
 | ALCH | `HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump` | SKIP | 53 | -2.0% / liq $1,940,489 | - | - |
@@ -19,8 +21,8 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | MEEBO | `998nsFRGNfby288zcKTcLt1iYNQoF5DnpbkiKFaALMGd` | SKIP | 53 | 18.0% / liq $167,880 | - | - |
 | VAULT | `5zE3CaN9kMiwWJVFPuwnry8mS5JsZhZCDfRedCWbuBmH` | SKIP | 56 | 33.9% / liq $207,237 | - | - |
 | FSD | `AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d` | SKIP | 53 | 24.8% / liq $165,083 | - | - |
-| ACT | `GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump` | SKIP | 50 | 7.5% / liq $1,033,682 | - | - |
-| CATE | `Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump` | SKIP | 51 | 2.9% / liq $1,320,739 | - | - |
+| ACT | `GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump` | SKIP | 50 | 7.5% / liq $1,033,682 | 9.5% / liq $1,036,482 | - |
+| CATE | `Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump` | SKIP | 51 | 2.9% / liq $1,320,739 | 1.2% / liq $1,300,087 | - |
 | CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | CAUTION | 38 | 4.0% / liq $479,509 | 1.8% / liq $471,330 | - |
 | SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 73 | -0.3% / liq $2,467,793 | 0.3% / liq $130,405 | - |
 | MEEBO | `bX6mnrkRnNYC4RxezvfzyXnHpNQXGGxCrVmvfVnPhSK` | SKIP | 53 | -76.7% / liq $0 | -76.7% / liq $0 | - |

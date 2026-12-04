@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-04T12:15:08",
+ "updated": "2026-12-04T12:31:08",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
    "ticker": "ZEC",
-   "risk": 72,
+   "risk": 73,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T12:14:59+00:00",
+   "scored_at": "2026-12-04T12:31:07+00:00",
    "path": "survivor"
   },
   {
@@ -103,14 +103,13 @@
   {
    "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
    "ticker": "ACT",
-   "risk": 54,
+   "risk": 50,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
-    "rug-funder link",
-    "wash trading"
+    "rug-funder link"
    ],
-   "scored_at": "2026-12-04T12:15:08+00:00",
+   "scored_at": "2026-12-04T12:31:08+00:00",
    "path": "survivor"
   },
   {
@@ -208,6 +207,30 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-04T11:58:49+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+   "ticker": "VINE",
+   "risk": 51,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-04T12:31:08+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
+   "ticker": "Jesus",
+   "risk": 56,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-04T12:30:59+00:00",
    "path": "young"
   }
  ]
