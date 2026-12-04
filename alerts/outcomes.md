@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 17:34 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 17:44 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -7,7 +7,7 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | CAUTION | 1h | 2 | 8.0% | 0 |
 | CAUTION | 6h | 2 | 33.2% | 0 |
 | SKIP | 1h | 18 | 7.5% | 2 |
-| SKIP | 6h | 13 | -9.4% | 6 |
+| SKIP | 6h | 14 | -2.1% | 6 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | VINE | `6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump` | SKIP | 51 | 9.5% / liq $1,379,012 | - | - |
 | Jesus | `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump` | SKIP | 56 | -8.6% / liq $50,115 | - | - |
 | KOOP | `8FULr7rAk7frPHiu68ZXx2MpuX4ssPCFncusaGjDbwt` | SKIP | 53 | 32.4% / liq $179,126 | - | - |
-| pippin | `Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump` | SKIP | 52 | 0.2% / liq $2,628,221 | - | - |
+| pippin | `Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump` | SKIP | 52 | 0.2% / liq $2,628,221 | -2.1% / liq $2,554,251 | - |
 | ALCH | `HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump` | SKIP | 53 | -2.0% / liq $1,940,489 | -9.4% / liq $1,830,731 | - |
 | MTC | `J1nkZvKtPR6DNn8jrKmgHH4jrm8mTc94AUsavYZk99Wj` | SKIP | 53 | 19.1% / liq $203,630 | -76.9% / liq $0 | - |
 | BANANAS31 | `35zRL2QxCAUACQpHq2genasijr9TycwM3N14315GFGjW` | SKIP | 57 | 0.0% / liq $7,926,119 | 0.0% / liq $7,926,123 | - |
