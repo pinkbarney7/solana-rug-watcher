@@ -1,5 +1,5 @@
-# Watcher status (2026-12-04 08:48 UTC)
+# Watcher status (2026-12-04 08:58 UTC)
 
-- Box heartbeat age: 290 min (realtime running: True, box Helius 8565.0/16000)
+- Box heartbeat age: 299 min (realtime running: True, box Helius 8565.0/16000)
 - Actions heartbeat age: 0 min (last mode: helius, GeckoTerminal down: False)
-- Actions Helius today: 174/3000 credits over 20 runs (20 used Helius)
+- Actions Helius today: 184/3000 credits over 21 runs (21 used Helius)

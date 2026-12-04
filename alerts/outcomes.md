@@ -1,17 +1,17 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 08:48 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 08:58 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
 | CAUTION | 1h | 2 | 8.0% | 0 |
-| SKIP | 1h | 8 | 7.5% | 1 |
+| SKIP | 1h | 9 | 7.5% | 1 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
 | BANANAS31 | `35zRL2QxCAUACQpHq2genasijr9TycwM3N14315GFGjW` | SKIP | 57 | - | - | - |
 | MEEBO | `998nsFRGNfby288zcKTcLt1iYNQoF5DnpbkiKFaALMGd` | SKIP | 53 | - | - | - |
-| VAULT | `5zE3CaN9kMiwWJVFPuwnry8mS5JsZhZCDfRedCWbuBmH` | SKIP | 56 | - | - | - |
+| VAULT | `5zE3CaN9kMiwWJVFPuwnry8mS5JsZhZCDfRedCWbuBmH` | SKIP | 56 | 33.9% / liq $207,237 | - | - |
 | FSD | `AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d` | SKIP | 53 | 24.8% / liq $165,083 | - | - |
 | ACT | `GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump` | SKIP | 50 | 7.5% / liq $1,033,682 | - | - |
 | CATE | `Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump` | SKIP | 51 | 2.9% / liq $1,320,739 | - | - |
