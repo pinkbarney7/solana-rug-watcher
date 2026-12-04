@@ -1,11 +1,11 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 11:58 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 12:12 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
 | CAUTION | 1h | 2 | 8.0% | 0 |
-| CAUTION | 6h | 1 | 33.2% | 0 |
+| CAUTION | 6h | 2 | 33.2% | 0 |
 | SKIP | 1h | 13 | 7.5% | 1 |
 | SKIP | 6h | 5 | -0.3% | 2 |
 
@@ -21,7 +21,7 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | FSD | `AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d` | SKIP | 53 | 24.8% / liq $165,083 | - | - |
 | ACT | `GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump` | SKIP | 50 | 7.5% / liq $1,033,682 | - | - |
 | CATE | `Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump` | SKIP | 51 | 2.9% / liq $1,320,739 | - | - |
-| CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | CAUTION | 38 | 4.0% / liq $479,509 | - | - |
+| CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | CAUTION | 38 | 4.0% / liq $479,509 | 0.3% / liq $468,959 | - |
 | SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 73 | -0.3% / liq $2,467,793 | 0.3% / liq $130,405 | - |
 | MEEBO | `bX6mnrkRnNYC4RxezvfzyXnHpNQXGGxCrVmvfVnPhSK` | SKIP | 53 | -76.7% / liq $0 | -76.7% / liq $0 | - |
 | ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | 1.7% / liq $3,530,536 | 1.8% / liq $3,547,849 | - |
