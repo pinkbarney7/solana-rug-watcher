@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 13:41 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 13:46 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,12 +6,12 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 2 | 8.0% | 0 |
 | CAUTION | 6h | 2 | 33.2% | 0 |
-| SKIP | 1h | 17 | 7.5% | 1 |
+| SKIP | 1h | 18 | 7.5% | 2 |
 | SKIP | 6h | 8 | 0.3% | 3 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| MEEBO | `HWAMu3hQs2jSaMf96A3F6p3sNJNYyrem7P7Pa99g5hJe` | SKIP | 53 | - | - | - |
+| MEEBO | `HWAMu3hQs2jSaMf96A3F6p3sNJNYyrem7P7Pa99g5hJe` | SKIP | 53 | -82.5% / liq $0 | - | - |
 | VINE | `6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump` | SKIP | 51 | 9.5% / liq $1,379,012 | - | - |
 | Jesus | `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump` | SKIP | 56 | -8.6% / liq $50,115 | - | - |
 | KOOP | `8FULr7rAk7frPHiu68ZXx2MpuX4ssPCFncusaGjDbwt` | SKIP | 53 | 32.4% / liq $179,126 | - | - |
