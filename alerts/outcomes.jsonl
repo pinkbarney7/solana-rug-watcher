@@ -8,3 +8,4 @@
 {"mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump", "ticker": "CATE", "t0": 1796364915.0, "verdict": "SKIP", "risk": 51, "p0": 0.01842, "liq0": 1664589.2, "mcap0": 17763160.0, "1h": {"price": 0.01896, "liq": 1320738.77, "chg_pct": 2.9, "liq_chg_pct": -20.7, "late_min": 3}}
 {"mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump", "ticker": "ACT", "t0": 1796365383.0, "verdict": "SKIP", "risk": 50, "p0": 0.007155, "liq0": 994644.49, "mcap0": 6784833.0, "1h": {"price": 0.007689, "liq": 1033681.75, "chg_pct": 7.5, "liq_chg_pct": 3.9, "late_min": 6}}
 {"mint": "AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d", "ticker": "FSD", "t0": 1796368707.0, "verdict": "SKIP", "risk": 53, "p0": 0.0001137, "liq0": 177086.74, "mcap0": 113799.0}
+{"mint": "5zE3CaN9kMiwWJVFPuwnry8mS5JsZhZCDfRedCWbuBmH", "ticker": "VAULT", "t0": 1796370515.0, "verdict": "SKIP", "risk": 56, "p0": 0.000249, "liq0": 173231.6, "mcap0": 249038.0}

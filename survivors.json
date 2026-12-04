@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:41:45",
+ "updated": "2026-12-04T07:48:47",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -37,7 +37,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:41:44+00:00",
+   "scored_at": "2026-12-04T07:48:45+00:00",
    "path": "survivor"
   },
   {
@@ -49,7 +49,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:41:35+00:00",
+   "scored_at": "2026-12-04T07:48:44+00:00",
    "path": "young"
   },
   {
@@ -85,7 +85,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T06:06:23+00:00",
+   "scored_at": "2026-12-04T07:48:45+00:00",
    "path": "survivor"
   },
   {
@@ -109,7 +109,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:41:45+00:00",
+   "scored_at": "2026-12-04T07:48:45+00:00",
    "path": "survivor"
   },
   {
@@ -121,7 +121,19 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:41:44+00:00",
+   "scored_at": "2026-12-04T07:48:44+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "5zE3CaN9kMiwWJVFPuwnry8mS5JsZhZCDfRedCWbuBmH",
+   "ticker": "VAULT",
+   "risk": 56,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-04T07:48:35+00:00",
    "path": "young"
   }
  ]
