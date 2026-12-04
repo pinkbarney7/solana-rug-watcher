@@ -1,14 +1,14 @@
 {
- "ts": "2026-12-04T07:48:47+00:00",
- "ts_epoch": 1796370527,
+ "ts": "2026-12-04T07:59:48+00:00",
+ "ts_epoch": 1796371188,
  "mode": "helius",
  "helius_used": true,
- "credits_this_run": 0,
- "credits_today": 80,
+ "credits_this_run": 10,
+ "credits_today": 90,
  "cap": 3000,
  "gt_down": false,
- "scored": 6,
+ "scored": 7,
  "reused": 0,
- "box_heartbeat_age_min": 229.8,
+ "box_heartbeat_age_min": 240.9,
  "run_ok": true
 }

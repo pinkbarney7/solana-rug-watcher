@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:48:47",
+ "updated": "2026-12-04T07:59:47",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -37,7 +37,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:48:45+00:00",
+   "scored_at": "2026-12-04T07:59:45+00:00",
    "path": "survivor"
   },
   {
@@ -49,7 +49,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:48:44+00:00",
+   "scored_at": "2026-12-04T07:59:46+00:00",
    "path": "young"
   },
   {
@@ -85,7 +85,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:48:45+00:00",
+   "scored_at": "2026-12-04T07:59:44+00:00",
    "path": "survivor"
   },
   {
@@ -109,19 +109,19 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:48:45+00:00",
+   "scored_at": "2026-12-04T07:59:36+00:00",
    "path": "survivor"
   },
   {
    "mint": "AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d",
    "ticker": "FSD",
-   "risk": 53,
+   "risk": 56,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:48:44+00:00",
+   "scored_at": "2026-12-04T07:59:46+00:00",
    "path": "young"
   },
   {
@@ -133,7 +133,19 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:48:35+00:00",
+   "scored_at": "2026-12-04T07:59:45+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "998nsFRGNfby288zcKTcLt1iYNQoF5DnpbkiKFaALMGd",
+   "ticker": "MEEBO",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-04T07:59:44+00:00",
    "path": "young"
   }
  ]
