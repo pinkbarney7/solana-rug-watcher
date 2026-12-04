@@ -1,18 +1,20 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 06:23 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 06:41 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
+| CAUTION | 1h | 1 | 8.0% | 0 |
+| SKIP | 1h | 5 | 1.7% | 1 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
 | ACT | `GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump` | SKIP | 50 | - | - | - |
 | CATE | `Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump` | SKIP | 51 | - | - | - |
 | CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | CAUTION | 38 | - | - | - |
-| SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 73 | - | - | - |
-| MEEBO | `bX6mnrkRnNYC4RxezvfzyXnHpNQXGGxCrVmvfVnPhSK` | SKIP | 53 | - | - | - |
-| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | - | - | - |
-| Warren | `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4` | CAUTION | 38 | - | - | - |
-| QTC | `Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8` | SKIP | 69 | - | - | - |
-| MTC | `9mJKkqGuvcJTVRefberQnAdWKntRQ6Lw4QQcHpEC7mxP` | SKIP | 53 | - | - | - |
+| SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 73 | -0.3% / liq $2,467,793 | - | - |
+| MEEBO | `bX6mnrkRnNYC4RxezvfzyXnHpNQXGGxCrVmvfVnPhSK` | SKIP | 53 | -76.7% / liq $0 | - | - |
+| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | 1.7% / liq $3,530,536 | - | - |
+| Warren | `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4` | CAUTION | 38 | 8.0% / liq $73,173 | - | - |
+| QTC | `Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8` | SKIP | 69 | 10.2% / liq $1,401,239 | - | - |
+| MTC | `9mJKkqGuvcJTVRefberQnAdWKntRQ6Lw4QQcHpEC7mxP` | SKIP | 53 | 21.7% / liq $200,562 | - | - |
