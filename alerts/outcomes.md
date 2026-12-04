@@ -1,14 +1,17 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 11:27 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 11:41 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
 | CAUTION | 1h | 2 | 8.0% | 0 |
+| CAUTION | 6h | 1 | 33.2% | 0 |
 | SKIP | 1h | 13 | 7.5% | 1 |
+| SKIP | 6h | 5 | -0.3% | 2 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
+| pippin | `Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump` | SKIP | 52 | - | - | - |
 | ALCH | `HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump` | SKIP | 53 | -2.0% / liq $1,940,489 | - | - |
 | MTC | `J1nkZvKtPR6DNn8jrKmgHH4jrm8mTc94AUsavYZk99Wj` | SKIP | 53 | 19.1% / liq $203,630 | - | - |
 | BANANAS31 | `35zRL2QxCAUACQpHq2genasijr9TycwM3N14315GFGjW` | SKIP | 57 | 0.0% / liq $7,926,119 | - | - |
@@ -18,9 +21,9 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | ACT | `GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump` | SKIP | 50 | 7.5% / liq $1,033,682 | - | - |
 | CATE | `Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump` | SKIP | 51 | 2.9% / liq $1,320,739 | - | - |
 | CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | CAUTION | 38 | 4.0% / liq $479,509 | - | - |
-| SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 73 | -0.3% / liq $2,467,793 | - | - |
-| MEEBO | `bX6mnrkRnNYC4RxezvfzyXnHpNQXGGxCrVmvfVnPhSK` | SKIP | 53 | -76.7% / liq $0 | - | - |
-| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | 1.7% / liq $3,530,536 | - | - |
-| Warren | `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4` | CAUTION | 38 | 8.0% / liq $73,173 | - | - |
-| QTC | `Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8` | SKIP | 69 | 10.2% / liq $1,401,239 | - | - |
-| MTC | `9mJKkqGuvcJTVRefberQnAdWKntRQ6Lw4QQcHpEC7mxP` | SKIP | 53 | 21.7% / liq $200,562 | - | - |
+| SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 73 | -0.3% / liq $2,467,793 | 0.3% / liq $130,405 | - |
+| MEEBO | `bX6mnrkRnNYC4RxezvfzyXnHpNQXGGxCrVmvfVnPhSK` | SKIP | 53 | -76.7% / liq $0 | -76.7% / liq $0 | - |
+| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | 1.7% / liq $3,530,536 | 1.8% / liq $3,547,849 | - |
+| Warren | `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4` | CAUTION | 38 | 8.0% / liq $73,173 | 33.2% / liq $81,689 | - |
+| QTC | `Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8` | SKIP | 69 | 10.2% / liq $1,401,239 | -0.3% / liq $1,299,401 | - |
+| MTC | `9mJKkqGuvcJTVRefberQnAdWKntRQ6Lw4QQcHpEC7mxP` | SKIP | 53 | 21.7% / liq $200,562 | -77.5% / liq $0 | - |
