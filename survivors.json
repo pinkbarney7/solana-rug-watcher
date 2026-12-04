@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:16:42",
+ "updated": "2026-12-04T08:27:23",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -11,7 +11,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T08:16:41+00:00",
+   "scored_at": "2026-12-04T08:27:14+00:00",
    "path": "survivor"
   },
   {
@@ -109,7 +109,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T07:59:36+00:00",
+   "scored_at": "2026-12-04T08:27:23+00:00",
    "path": "survivor"
   },
   {
@@ -121,7 +121,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T08:16:42+00:00",
+   "scored_at": "2026-12-04T08:27:23+00:00",
    "path": "young"
   },
   {
@@ -158,7 +158,7 @@
     "rug-funder link",
     "exit test"
    ],
-   "scored_at": "2026-12-04T08:16:41+00:00",
+   "scored_at": "2026-12-04T08:27:22+00:00",
    "path": "survivor"
   }
  ]
