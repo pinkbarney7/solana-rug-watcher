@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 09:48 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 09:55 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -9,6 +9,7 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
+| MTC | `J1nkZvKtPR6DNn8jrKmgHH4jrm8mTc94AUsavYZk99Wj` | SKIP | 53 | - | - | - |
 | BANANAS31 | `35zRL2QxCAUACQpHq2genasijr9TycwM3N14315GFGjW` | SKIP | 57 | 0.0% / liq $7,926,119 | - | - |
 | MEEBO | `998nsFRGNfby288zcKTcLt1iYNQoF5DnpbkiKFaALMGd` | SKIP | 53 | 18.0% / liq $167,880 | - | - |
 | VAULT | `5zE3CaN9kMiwWJVFPuwnry8mS5JsZhZCDfRedCWbuBmH` | SKIP | 56 | 33.9% / liq $207,237 | - | - |

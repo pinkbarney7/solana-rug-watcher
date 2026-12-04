@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:48:41",
+ "updated": "2026-12-04T09:55:15",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -11,7 +11,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T09:48:41+00:00",
+   "scored_at": "2026-12-04T09:55:15+00:00",
    "path": "survivor"
   },
   {
@@ -37,7 +37,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T09:48:32+00:00",
+   "scored_at": "2026-12-04T09:55:14+00:00",
    "path": "survivor"
   },
   {
@@ -109,7 +109,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T09:48:41+00:00",
+   "scored_at": "2026-12-04T09:55:06+00:00",
    "path": "survivor"
   },
   {
@@ -160,6 +160,18 @@
    ],
    "scored_at": "2026-12-04T08:27:22+00:00",
    "path": "survivor"
+  },
+  {
+   "mint": "J1nkZvKtPR6DNn8jrKmgHH4jrm8mTc94AUsavYZk99Wj",
+   "ticker": "MTC",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-04T09:55:15+00:00",
+   "path": "young"
   }
  ]
 }
