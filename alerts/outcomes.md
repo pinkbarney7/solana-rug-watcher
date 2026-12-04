@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 04:11 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 05:34 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -7,3 +7,9 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
+| SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 73 | - | - | - |
+| MEEBO | `bX6mnrkRnNYC4RxezvfzyXnHpNQXGGxCrVmvfVnPhSK` | SKIP | 53 | - | - | - |
+| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 73 | - | - | - |
+| Warren | `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4` | CAUTION | 38 | - | - | - |
+| QTC | `Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8` | SKIP | 69 | - | - | - |
+| MTC | `9mJKkqGuvcJTVRefberQnAdWKntRQ6Lw4QQcHpEC7mxP` | SKIP | 53 | - | - | - |
