@@ -30301,11 +30301,12 @@
   {
    "address": "2UPzAimP45QrxJbp5GvxtGYSgdQ1yxYemL6oZrTgMt4s",
    "label": "creator funder",
-   "evidence": "First SOL funder of the ELOOONG creator (19.920 SOL); ELOOONG SKIP (#15 rug-list link; outcome rugged)",
+   "evidence": "First SOL funder of the ELOOONG creator (19.920 SOL); ELOOONG SKIP (#15 rug-list link; outcome rugged) | First SOL funder of the ZOOKO creator (35.497 SOL); ZOOKO SKIP (#15 rug-list link; #7 insider FAIL; outcome rugged)",
    "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
    "first_seen": "2026-10-29",
    "linked_mints": [
-    "3zoyoJwywuALj49wi9ffsz49hJaToJ29f9JBSCGNpump"
+    "3zoyoJwywuALj49wi9ffsz49hJaToJ29f9JBSCGNpump",
+    "Eq8tWeftn1oECjfoF27QmEcckUWb3CN6QWfXNVwxpump"
    ],
    "confidence": "high",
    "roles": [
@@ -38440,6 +38441,20 @@
    "confidence": "medium",
    "roles": [
     "creator funder"
+   ]
+  },
+  {
+   "address": "6KvjBDMZ7peQpZvikM1fsfGx5y8GZGvgfxsKrPrtMN19",
+   "label": "creator",
+   "evidence": "Deployer of ZOOKO (Eq8tWeftn1oECjfoF27QmEcckUWb3CN6QWfXNVwxpump); ZOOKO SKIP (#15 rug-list link; #7 insider FAIL; outcome rugged)",
+   "source": "wallet_discovery.py (saved scorecards + daemon bursts, 0 credits)",
+   "first_seen": "2026-12-04",
+   "linked_mints": [
+    "Eq8tWeftn1oECjfoF27QmEcckUWb3CN6QWfXNVwxpump"
+   ],
+   "confidence": "high",
+   "roles": [
+    "creator"
    ]
   }
  ]
