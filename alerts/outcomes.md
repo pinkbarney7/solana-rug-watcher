@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 13:59 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 14:05 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -7,7 +7,7 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | CAUTION | 1h | 2 | 8.0% | 0 |
 | CAUTION | 6h | 2 | 33.2% | 0 |
 | SKIP | 1h | 18 | 7.5% | 2 |
-| SKIP | 6h | 9 | -0.3% | 4 |
+| SKIP | 6h | 10 | -0.3% | 5 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | ALCH | `HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump` | SKIP | 53 | -2.0% / liq $1,940,489 | - | - |
 | MTC | `J1nkZvKtPR6DNn8jrKmgHH4jrm8mTc94AUsavYZk99Wj` | SKIP | 53 | 19.1% / liq $203,630 | - | - |
 | BANANAS31 | `35zRL2QxCAUACQpHq2genasijr9TycwM3N14315GFGjW` | SKIP | 57 | 0.0% / liq $7,926,119 | - | - |
-| MEEBO | `998nsFRGNfby288zcKTcLt1iYNQoF5DnpbkiKFaALMGd` | SKIP | 53 | 18.0% / liq $167,880 | - | - |
+| MEEBO | `998nsFRGNfby288zcKTcLt1iYNQoF5DnpbkiKFaALMGd` | SKIP | 53 | 18.0% / liq $167,880 | -76.5% / liq $0 | - |
 | VAULT | `5zE3CaN9kMiwWJVFPuwnry8mS5JsZhZCDfRedCWbuBmH` | SKIP | 56 | 33.9% / liq $207,237 | -85.4% / liq $0 | - |
 | FSD | `AcyacVvTrGgUp2XWPqMCrmzBNdKeuJj3Um1sNnCHLH8d` | SKIP | 53 | 24.8% / liq $165,083 | -82.2% / liq $0 | - |
 | ACT | `GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump` | SKIP | 50 | 7.5% / liq $1,033,682 | 9.5% / liq $1,036,482 | - |
