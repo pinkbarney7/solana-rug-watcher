@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:56:41",
+ "updated": "2026-12-04T11:03:01",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -11,7 +11,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T10:56:41+00:00",
+   "scored_at": "2026-12-04T11:02:23+00:00",
    "path": "survivor"
   },
   {
@@ -30,14 +30,14 @@
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "ticker": "SPCX",
-   "risk": 73,
+   "risk": 72,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T10:56:41+00:00",
+   "scored_at": "2026-12-04T11:01:59+00:00",
    "path": "survivor"
   },
   {
@@ -109,7 +109,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T10:56:33+00:00",
+   "scored_at": "2026-12-04T11:03:01+00:00",
    "path": "survivor"
   },
   {

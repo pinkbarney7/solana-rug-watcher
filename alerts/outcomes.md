@@ -1,15 +1,15 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 10:56 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 11:03 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
 | CAUTION | 1h | 2 | 8.0% | 0 |
-| SKIP | 1h | 12 | 10.2% | 1 |
+| SKIP | 1h | 13 | 7.5% | 1 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| ALCH | `HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump` | SKIP | 53 | - | - | - |
+| ALCH | `HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump` | SKIP | 53 | -2.0% / liq $1,940,489 | - | - |
 | MTC | `J1nkZvKtPR6DNn8jrKmgHH4jrm8mTc94AUsavYZk99Wj` | SKIP | 53 | 19.1% / liq $203,630 | - | - |
 | BANANAS31 | `35zRL2QxCAUACQpHq2genasijr9TycwM3N14315GFGjW` | SKIP | 57 | 0.0% / liq $7,926,119 | - | - |
 | MEEBO | `998nsFRGNfby288zcKTcLt1iYNQoF5DnpbkiKFaALMGd` | SKIP | 53 | 18.0% / liq $167,880 | - | - |
