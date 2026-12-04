@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 12:36 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 12:46 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,15 +6,16 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 2 | 8.0% | 0 |
 | CAUTION | 6h | 2 | 33.2% | 0 |
-| SKIP | 1h | 13 | 7.5% | 1 |
+| SKIP | 1h | 15 | 7.5% | 1 |
 | SKIP | 6h | 7 | 0.3% | 2 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
+| MEEBO | `HWAMu3hQs2jSaMf96A3F6p3sNJNYyrem7P7Pa99g5hJe` | SKIP | 53 | - | - | - |
 | VINE | `6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump` | SKIP | 51 | - | - | - |
 | Jesus | `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump` | SKIP | 56 | - | - | - |
-| KOOP | `8FULr7rAk7frPHiu68ZXx2MpuX4ssPCFncusaGjDbwt` | SKIP | 53 | - | - | - |
-| pippin | `Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump` | SKIP | 52 | - | - | - |
+| KOOP | `8FULr7rAk7frPHiu68ZXx2MpuX4ssPCFncusaGjDbwt` | SKIP | 53 | 32.4% / liq $179,126 | - | - |
+| pippin | `Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump` | SKIP | 52 | 0.2% / liq $2,628,221 | - | - |
 | ALCH | `HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump` | SKIP | 53 | -2.0% / liq $1,940,489 | - | - |
 | MTC | `J1nkZvKtPR6DNn8jrKmgHH4jrm8mTc94AUsavYZk99Wj` | SKIP | 53 | 19.1% / liq $203,630 | - | - |
 | BANANAS31 | `35zRL2QxCAUACQpHq2genasijr9TycwM3N14315GFGjW` | SKIP | 57 | 0.0% / liq $7,926,119 | - | - |
