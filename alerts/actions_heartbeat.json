@@ -1,6 +1,6 @@
 {
- "ts": "2026-12-04T21:29:10+00:00",
- "ts_epoch": 1796419750,
+ "ts": "2026-12-04T21:36:57+00:00",
+ "ts_epoch": 1796420217,
  "mode": "free",
  "helius_used": false,
  "credits_this_run": 0,
@@ -9,6 +9,6 @@
  "gt_down": false,
  "scored": 0,
  "reused": 0,
- "box_heartbeat_age_min": 1.1,
+ "box_heartbeat_age_min": 8.7,
  "run_ok": true
 }
