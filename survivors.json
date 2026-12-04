@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:41:26",
+ "updated": "2026-12-04T11:46:21",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -11,7 +11,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T11:41:26+00:00",
+   "scored_at": "2026-12-04T11:46:21+00:00",
    "path": "survivor"
   },
   {
@@ -109,7 +109,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T11:41:26+00:00",
+   "scored_at": "2026-12-04T11:46:21+00:00",
    "path": "survivor"
   },
   {
@@ -194,8 +194,20 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T11:41:18+00:00",
+   "scored_at": "2026-12-04T11:46:20+00:00",
    "path": "survivor"
+  },
+  {
+   "mint": "8FULr7rAk7frPHiu68ZXx2MpuX4ssPCFncusaGjDbwt",
+   "ticker": "KOOP",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-04T11:46:12+00:00",
+   "path": "young"
   }
  ]
 }

@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 11:41 UTC
+# Outcomes (DEX Screener, free) - 2026-12-04 11:46 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -11,6 +11,7 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
+| KOOP | `8FULr7rAk7frPHiu68ZXx2MpuX4ssPCFncusaGjDbwt` | SKIP | 53 | - | - | - |
 | pippin | `Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump` | SKIP | 52 | - | - | - |
 | ALCH | `HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump` | SKIP | 53 | -2.0% / liq $1,940,489 | - | - |
 | MTC | `J1nkZvKtPR6DNn8jrKmgHH4jrm8mTc94AUsavYZk99Wj` | SKIP | 53 | 19.1% / liq $203,630 | - | - |

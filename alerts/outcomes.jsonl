@@ -14,3 +14,4 @@
 {"mint": "J1nkZvKtPR6DNn8jrKmgHH4jrm8mTc94AUsavYZk99Wj", "ticker": "MTC", "t0": 1796378115.0, "verdict": "SKIP", "risk": 53, "p0": 0.0001023, "liq0": 175770.75, "mcap0": 102360.0, "1h": {"price": 0.0001218, "liq": 203630.33, "chg_pct": 19.1, "liq_chg_pct": 15.8, "late_min": 1}}
 {"mint": "HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump", "ticker": "ALCH", "t0": 1796378574.0, "verdict": "SKIP", "risk": 53, "p0": 0.02684, "liq0": 1970143.58, "mcap0": 26840905.0, "1h": {"price": 0.0263, "liq": 1940488.91, "chg_pct": -2.0, "liq_chg_pct": -1.5, "late_min": 0}}
 {"mint": "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump", "ticker": "pippin", "t0": 1796384478.0, "verdict": "SKIP", "risk": 52, "p0": 0.01179, "liq0": 2676080.3200000003, "mcap0": 11798090.0}
+{"mint": "8FULr7rAk7frPHiu68ZXx2MpuX4ssPCFncusaGjDbwt", "ticker": "KOOP", "t0": 1796384772.0, "verdict": "SKIP", "risk": 53, "p0": 0.0001101, "liq0": 140965.31, "mcap0": 110119.0}
