@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:46:32",
+ "updated": "2026-12-04T06:01:20",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -11,7 +11,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T05:46:31+00:00",
+   "scored_at": "2026-12-04T06:01:18+00:00",
    "path": "survivor"
   },
   {
@@ -37,7 +37,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T05:46:22+00:00",
+   "scored_at": "2026-12-04T06:01:17+00:00",
    "path": "survivor"
   },
   {
@@ -49,7 +49,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T05:46:30+00:00",
+   "scored_at": "2026-12-04T06:01:09+00:00",
    "path": "young"
   },
   {
@@ -73,8 +73,20 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-04T05:46:31+00:00",
+   "scored_at": "2026-12-04T06:01:18+00:00",
    "path": "young"
+  },
+  {
+   "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+   "ticker": "CLAUDIA",
+   "risk": 38,
+   "verdict": "CAUTION",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-04T06:01:18+00:00",
+   "path": "survivor"
   }
  ]
 }
