@@ -1,12 +1,12 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-04 13:46 EST. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-04 13:56 EST. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
 Closed: 62 | Open: 1 | Not opened (failed sell gate): 0
 Win rate 21% | avg return -25.6% | expectancy $-6.39 per $25 trade | total $-396.39
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| Jesus | [`4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`](https://pump.fun/coin/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) | scored_fast_scan | CAUTION | 2026-12-04 13:16 EST | open | -6.8% |
+| Jesus | [`4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`](https://pump.fun/coin/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) | scored_fast_scan | CAUTION | 2026-12-04 13:16 EST | open | -8.8% |
 | RUGRIOT | [`EWuKfiF8mQFo4YWtKbALzyFtYMhxePjs1HJ4eCG9pump`](https://pump.fun/coin/EWuKfiF8mQFo4YWtKbALzyFtYMhxePjs1HJ4eCG9pump) | scored_realtime-launch | PASSES-BASIC-CHECKS | 2026-12-02 02:38 EST | closed (24h time exit) | -4.5% |
 | INFINITE | [`daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`](https://dexscreener.com/solana/daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or) | scored_fast_scan | CAUTION | 2026-12-01 13:06 EST | closed (stop -50%) | -50.4% |
 | mihao | [`4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump`](https://pump.fun/coin/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump) | new_launch_scored | PASSES-BASIC-CHECKS | 2026-12-01 11:30 EST | closed (24h time exit) | -3.4% |
