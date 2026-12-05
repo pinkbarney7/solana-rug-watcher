@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-04 21:41 UTC
+# Outcomes (DEX Screener, free) - 2026-12-05 03:10 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -11,6 +11,11 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
+| QI | `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump` | SKIP | 56 | - | - | - |
+| Fartcoin  | `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump` | SKIP | 55 | - | - | - |
+| ACR | `rZrkKKCCb7EV9LJp4adyrTyDuhzeobNucicwBkPpump` | SKIP | 75 | - | - | - |
+| TROLL | `5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2` | SKIP | 54 | - | - | - |
+| FURTIVE | `CyKoddiEPYvB76a2qnwyvwLD8pnXN6cN1QUJ5FH1MLgJ` | SKIP | 56 | - | - | - |
 | MEEBO | `HWAMu3hQs2jSaMf96A3F6p3sNJNYyrem7P7Pa99g5hJe` | SKIP | 53 | -82.5% / liq $0 | -82.5% / liq $0 | - |
 | VINE | `6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump` | SKIP | 51 | 9.5% / liq $1,379,012 | -2.1% / liq $1,278,816 | - |
 | Jesus | `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump` | SKIP | 56 | -8.6% / liq $50,115 | 129.5% / liq $82,215 | - |

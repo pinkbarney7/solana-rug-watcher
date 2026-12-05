@@ -1,60 +1,55 @@
-# Last scan 2026-12-04T21:41:23Z - mode: free (box heartbeat 12 min old (fresh) - box covers Helius)
+# Last scan 2026-12-05T03:10:53Z - mode: helius (box heartbeat stale (340 min); budget 380/3000)
 
 ```
-[fast_scan] 128 candidate mints from 9 source tags; 119 with pair data; 24 >= $50,000 liq; 7 pass survivor pre-gates (10s)
-[fast_scan] FREE-ONLY pass: 5 candidate(s) NOT scored (no Helius) - results UNVERIFIED
-# Market scan 2026-12-04 21:41 UTC
-
-**UNVERIFIED: free-API-only pass (no Helius scoring this run). Rows below are pre-rank red flags from DEX Screener/GeckoTerminal/pump.fun only.**
+[fast_scan] 125 candidate mints from 10 source tags; 123 with pair data; 25 >= $50,000 liq; 7 pass survivor pre-gates (72s)
+[fast_scan] scored FURTIVE in 71s
+[fast_scan] scored ACR in 79s
+[fast_scan] scored TROLL in 79s
+[fast_scan] scored Jesus in 80s
+[fast_scan] scored QI in 80s
+[fast_scan] scored Fartcoin  in 81s
+[fast_scan] scored SPCX in 81s
+# Market scan 2026-12-05 03:10 UTC
 
 Info/risk only, not advice. Risk 0-100, higher = riskier; a low score = fewer red flags found, NOT safe. * = incomplete score.
 
 ## Market context
-- Majors: BTC $48,151 (-10.0% 24h), ETH $1,506 (-7.9% 24h), SOL $61.33 (-11.2% 24h)
-- Fear & Greed: 6 (Extreme Fear)
-- Sector 24h (CoinGecko): solana-meme-coins -7.6% (mcap $1.71B, vol $480.50M), pump-fun -8.8% (mcap $684.32M, vol $156.58M)
+- Majors: BTC $43,888 (-16.2% 24h), ETH $1,384 (-13.4% 24h), SOL $56.05 (-18.3% 24h)
+- Fear & Greed: 9 (Extreme Fear)
+- Sector 24h (CoinGecko): solana-meme-coins -15.4% (mcap $1.54B, vol $536.24M), pump-fun -16.3% (mcap $612.10M, vol $169.92M)
 
 ## Cleanest on real liquidity (younger than 3 days)
-Top 2 by free pre-rank (deep liquidity, sane turnover, balanced buys/sells, no spike), then full scorecard. Sorted by risk.
+Top 4 by free pre-rank (deep liquidity, sane turnover, balanced buys/sells, no spike), then full scorecard. Sorted by risk.
 
 | Risk | Verdict | Ticker | Mint (full CA) | Liq | Mcap | Age | 24h | Main drivers / notes |
 |---|---|---|---|---|---|---|---|---|
-| - | - | none this run | - | - | - | - | - | - |
+| 53* | SKIP | [Jesus](https://pump.fun/coin/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) | `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump` | $79.0k | $504.8k | 1.1 d | h24 +1457% | #9 Price momentum FAIL (+14); #7 Insiders / bundles / LP lock WARN (+5); #8 Turnover / bot pattern WARN (+4) |
+| 56* | SKIP | [FURTIVE](https://dexscreener.com/solana/CyKoddiEPYvB76a2qnwyvwLD8pnXN6cN1QUJ5FH1MLgJ) | `CyKoddiEPYvB76a2qnwyvwLD8pnXN6cN1QUJ5FH1MLgJ` | $165.0k | $245.8k | 7.3 h | h24 +254% | #7 Insiders / bundles / LP lock FAIL (+14); #5 Token / pool age WARN (+5); #9 Price momentum WARN (+5) |
+| 56* | SKIP | [QI](https://pump.fun/coin/9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump) | `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump` | $122.8k | $3.38M | 1.0 d | h24 +29% | #3 Liquidity vs market cap FAIL (+18); liq/mcap 3.6% (+7.6); #8 Turnover / bot pattern WARN (+4) |
+| 75* | SKIP | [ACR](https://pump.fun/coin/rZrkKKCCb7EV9LJp4adyrTyDuhzeobNucicwBkPpump) | `rZrkKKCCb7EV9LJp4adyrTyDuhzeobNucicwBkPpump` | $635.1k | $102.78M | 20.9 h | h24 +369708% | #3 Liquidity vs market cap FAIL (+18); #7 Insiders / bundles / LP lock FAIL (+14); #9 Price momentum FAIL (+14) |
 
 ## Cleanest survivors (3+ days old, >= $100k liquidity, steady volume)
 Must also pass: no rug-funder or same-operator-as-rug link, no coordinated launch, exit test PASS, creator <= 5% (or sold out), no wash FAIL, authorities revoked. Coins that failed a gate are still listed with the gate named.
 
 | Risk | Verdict | Ticker | Mint (full CA) | Liq | Mcap | Age | 24h | Main drivers / notes |
 |---|---|---|---|---|---|---|---|---|
-| - | - | none this run | - | - | - | - | - | - |
-
-## Candidates (UNVERIFIED, not scored)
-
-| Ticker | Mint (full CA) | Liq | Mcap | 1h | 24h | Red flags | Free checks (RugCheck + Jupiter, UNVERIFIED) |
-|---|---|---|---|---|---|---|---|
-| [ZEC](https://dexscreener.com/solana/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS) | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | $3.49M | $23.8k | +1% | +3% | none flagged (UNVERIFIED) | Jupiter exit test PASS: $25 sell impact 0.2%, round-trip loss 0.0%; $100 sell impact 0.2%, round-trip 0.0% / RugCheck 71, LP locked 0.13096276295000564%: Mint Authority still enabled (danger); Mutable metadata (warn) |
-| [QTC](https://dexscreener.com/solana/Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8) | `Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8` | $1.52M | $19.40M | +21% | +25% | none flagged (UNVERIFIED) | Jupiter exit test PASS: $25 sell impact 0.5%, round-trip loss 0.5%; $100 sell impact 0.5%, round-trip 0.5% / RugCheck 74, LP locked 0%: Mint Authority still enabled (danger); Large Amount of LP Unlocked (danger); Mutable metadata (warn) |
-| [CLAUDIA](https://dexscreener.com/solana/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM) | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | $424.5k | $8.08M | -0% | -21% | none flagged (UNVERIFIED) | Jupiter exit test PASS: $25 sell impact 0.5%, round-trip loss 0.5%; $100 sell impact 0.5%, round-trip 0.6% / RugCheck 1, LP locked 58.544299614993754%: no risks listed |
-| [FLOAT](https://dexscreener.com/solana/Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr) | `Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr` | $193.6k | $1.35M | +0% | -15% | none flagged (UNVERIFIED) | Jupiter exit test PASS: $25 sell impact 0.7%, round-trip loss 0.8%; $100 sell impact 1.0%, round-trip 1.7% / RugCheck 1, LP locked 73.87438021543751%: no risks listed |
-| [CARDS](https://dexscreener.com/solana/CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp) | `CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp` | $2.76M | $119.87M | -2% | -13% | liq/mcap 2.3% | Jupiter exit test PASS: $25 sell impact 0.1%, round-trip loss 0.1%; $100 sell impact 0.2%, round-trip 0.3% / RugCheck 54, LP locked 0.00800230384243135%: Top 10 holders high ownership (danger); Single holder ownership (danger); Mutable metadata (warn) |
-| [mihao](https://pump.fun/coin/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump) | `4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump` | $207.9k | $2.82M | +0% | -23% | none flagged (UNVERIFIED) | Jupiter exit test PASS: $25 sell impact 0.5%, round-trip loss 0.5%; $100 sell impact 0.6%, round-trip 0.9% / RugCheck 1, LP locked 60.688258050589226%: no risks listed |
-| [CBUCKS](https://pump.fun/coin/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump) | `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump` | $187.7k | $2.56M | -1% | -33% | none flagged (UNVERIFIED) | Jupiter exit test PASS: $25 sell impact 1.9%, round-trip loss 1.9%; $100 sell impact 2.0%, round-trip 2.1% / RugCheck 1, LP locked 99.97066163667282%: no risks listed |
-| [FIONA](https://pump.fun/coin/B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump) | `B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump` | $87.3k | $606.3k | +3% | +2% | none flagged (UNVERIFIED) | Jupiter exit test PASS: $25 sell impact 1.0%, round-trip loss 2.1%; $100 sell impact 1.1%, round-trip 2.4% / RugCheck 1, LP locked 74.01886258029677%: no risks listed |
-| [ANSEM](https://pump.fun/coin/9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump) | `9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump` | $679.9k | $16.90M | +6% | -18% | liq/mcap 4.0% | Jupiter exit test PASS: $25 sell impact 0.4%, round-trip loss 0.5%; $100 sell impact 0.4%, round-trip 0.5% / RugCheck 43, LP locked 83.87247065588681%: Single holder ownership (danger); High holder concentration (warn) |
+| 54* | SKIP | [TROLL](https://dexscreener.com/solana/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2) | `5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2` | $1.64M | $18.67M | 854.7 d | h24 -14% | #7 Insiders / bundles / LP lock FAIL (+14); #3 Liquidity vs market cap WARN (+7); #6 Top-10 holders (excl. pools/programs) WARN (+4); GATES FAILED: rug-funder link; holders +0.2% in 182h (now 219,489) |
+| 55* | SKIP | [Fartcoin ](https://pump.fun/coin/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump) | `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump` | $4.16M | $58.25M | 777.9 d | h24 -27% | #7 Insiders / bundles / LP lock FAIL (+14); #3 Liquidity vs market cap WARN (+7); #6 Top-10 holders (excl. pools/programs) WARN (+4); GATES FAILED: rug-funder link; holders -0.0% in 148h (now 588,421) |
+| 70* | SKIP | [SPCX](https://dexscreener.com/solana/SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb) | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | $4.06M | $14.13M | 191.8 d | h24 -5% | #2 Authorities / extensions FAIL (+40); #7 Insiders / bundles / LP lock FAIL (+14); #11 not checked (+3); GATES FAILED: authorities, rug-funder link; holders +0.5% in 16h (now 422,370) |
 
 ## Biggest movers (mostly traps)
 Largest moves among coins with >= $10k liquidity. Pre-rank red flags only (free data); not scored unless --score-movers.
 
 | Ticker | Mint (full CA) | Liq | Mcap | 1h | 6h | 24h | Vol/liq | Red flags | Risk |
 |---|---|---|---|---|---|---|---|---|---|
-| [STC](https://pump.fun/coin/63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump) | `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump` | $80.7k | $1.43M | +1635% | +1635% | +1635% | 11.1x | spike (+1635% 1h, +1635% 6h); < 1h old | not scored |
-| [QI](https://pump.fun/coin/9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump) | `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump` | $136.2k | $3.82M | +12% | +87% | +3332% | 18.5x | liq/mcap 3.6% | not scored |
-| [Jesus](https://pump.fun/coin/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) | `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump` | $71.1k | $863.0k | -9% | +111% | +2561% | 59.0x | churn 59x vol/liq | not scored |
-| [MRV](https://dexscreener.com/solana/D5fZQPVP9pY7TExz6BK77h2yvniURPQuEDY5JWVm2GHi) | `D5fZQPVP9pY7TExz6BK77h2yvniURPQuEDY5JWVm2GHi` | $178.8k | $525.1k | +39% | +316% | +1051% | 126.4x | churn 126x vol/liq; spike (+39% 1h, +316% 6h) | not scored |
-| [CHAD](https://pump.fun/coin/Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump) | `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump` | $20.3k | $99.7k | +101% | +296% | +296% | 13.7x | thin liq $20.3k; spike (+101% 1h, +296% 6h) | not scored |
-| [Qvault](https://pump.fun/coin/BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump) | `BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump` | $15.0k | $57.8k | +133% | +133% | +133% | 5.1x | thin liq $15.0k; spike (+133% 1h, +133% 6h); < 1h old | not scored |
+| [ACR](https://pump.fun/coin/rZrkKKCCb7EV9LJp4adyrTyDuhzeobNucicwBkPpump) | `rZrkKKCCb7EV9LJp4adyrTyDuhzeobNucicwBkPpump` | $635.1k | $102.78M | +2% | -0% | +369708% | 0.6x | liq/mcap 0.6%; lopsided buys/sells 416.07 | 75 |
+| [P=NIS](https://pump.fun/coin/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump) | `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump` | $55.8k | $580.9k | -50% | +2275% | +2275% | 79.7x | churn 80x vol/liq; spike (-50% 1h, +2275% 6h) | not scored |
+| [QESUS](https://pump.fun/coin/P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump) | `P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump` | $50.5k | $617.7k | +766% | +766% | +766% | 12.5x | spike (+766% 1h, +766% 6h); < 1h old | not scored |
+| [QAURA](https://pump.fun/coin/DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump) | `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump` | $49.7k | $598.4k | +708% | +708% | +708% | 14.3x | thin liq $49.7k; spike (+708% 1h, +708% 6h); < 1h old | not scored |
+| [Potatude](https://pump.fun/coin/572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump) | `572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump` | $21.3k | $121.2k | +417% | +417% | +417% | 6.3x | thin liq $21.3k; spike (+417% 1h, +417% 6h); < 1h old | not scored |
+| [bro](https://dexscreener.com/solana/AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz) | `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz` | $36.8k | $173.5k | +391% | +391% | +391% | 75.8x | thin liq $36.8k; churn 76x vol/liq; spike (+391% 1h, +391% 6h); < 1h old | not scored |
 
-_Timing: total 25s (discovery 9.0s, screen 1.4s, GT prime 15.1s, scoring 0.0s for 0 coins, 0 newly scored). ~0 Helius credits (smart-money discovery 0). HTTP cache hits 0/18; Helius 429s 0; DEX Screener ok._
+_Timing: total 153s (discovery 70.8s, screen 1.4s, GT prime 0.4s, scoring 80.9s for 7 coins, 7 newly scored). ~20 Helius credits (smart-money discovery 20). HTTP cache hits 7/138; Helius 429s 80; DEX Screener ok._
 
 _Full reports: out/<mint>.md (+ .json)_
 ```
