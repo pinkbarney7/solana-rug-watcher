@@ -1,12 +1,12 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-05 11:52 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-05 19:36 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
 Closed: 73 | Open: 1 | Not opened (failed sell gate): 0
 Win rate 19% | avg return -28.2% | expectancy $-7.05 per $25 trade | total $-514.56
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| Jesus | [`4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`](https://pump.fun/coin/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) | scored_fast_scan | CAUTION | 2026-12-05 11:52 UTC | open | +0.0% |
+| Jesus | [`4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`](https://pump.fun/coin/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) | scored_fast_scan | CAUTION | 2026-12-05 11:52 UTC | open | -44.8% |
 | Warren | [`F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`](https://dexscreener.com/solana/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4) | scored_fast_scan | CAUTION | 2026-12-04 05:34 UTC | closed (24h time exit) | -41.3% |
 | CEO | [`FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat`](https://dexscreener.com/solana/FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat) | scored_fast_scan | CAUTION | 2026-11-28 23:40 UTC | closed (take profit +100%) | +100.6% |
 | MoonBoy | [`GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`](https://pump.fun/coin/GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump) | scored_fast_scan | CAUTION | 2026-11-28 23:40 UTC | closed (24h time exit) | -30.6% |
