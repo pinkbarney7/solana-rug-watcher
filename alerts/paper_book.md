@@ -1,11 +1,12 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-06 17:37 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-06 23:41 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 75 | Open: 0 | Not opened (failed sell gate): 0
+Closed: 75 | Open: 1 | Not opened (failed sell gate): 0
 Win rate 19% | avg return -28.8% | expectancy $-7.21 per $25 trade | total $-540.62
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
+| QI | [`9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump`](https://pump.fun/coin/9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump) | scored_fast_scan | CAUTION | 2026-12-06 23:41 UTC | open | +0.0% |
 | P=NIS | [`8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`](https://pump.fun/coin/8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump) | scored_fast_scan | CAUTION | 2026-12-06 01:14 UTC | closed (stop -50%) | -52.2% |
 | Jesus | [`4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`](https://pump.fun/coin/4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump) | scored_fast_scan | CAUTION | 2026-12-05 11:52 UTC | closed (stop -50%) | -52.0% |
 | Warren | [`F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`](https://dexscreener.com/solana/F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4) | scored_fast_scan | CAUTION | 2026-12-04 05:34 UTC | closed (24h time exit) | -41.3% |
@@ -55,4 +56,3 @@ Win rate 19% | avg return -28.8% | expectancy $-7.21 per $25 trade | total $-540
 | GME | [`8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB`](https://dexscreener.com/solana/8wXtPeU6557ETkp9WHFY1n1EcU6NxDvbAggHGsMYiHsB) | scored_fast_scan | CAUTION | 2026-11-19 17:26 UTC | closed (24h time exit) | +5.1% |
 | SHIT | [`Fn95NtGXWPaJXc4N5y9rVkUq1NwZbjBNJzPVvNRLpump`](https://pump.fun/coin/Fn95NtGXWPaJXc4N5y9rVkUq1NwZbjBNJzPVvNRLpump) | scored_fast_scan | CAUTION | 2026-11-19 08:14 UTC | closed (stop -50%) | -53.2% |
 | Leonida | [`9rbKkz2BDQBVgZmrHY6d7PTq2ge91gkpEyE4y9PPpump`](https://pump.fun/coin/9rbKkz2BDQBVgZmrHY6d7PTq2ge91gkpEyE4y9PPpump) | scored_fast_scan | CAUTION | 2026-11-19 08:14 UTC | closed (stop -50%) | -85.2% |
-| GTA | [`2NWgu4fqN2AxS5pp5v3f3SH54qArP9JepQFJm58gpump`](https://pump.fun/coin/2NWgu4fqN2AxS5pp5v3f3SH54qArP9JepQFJm58gpump) | scored_fast_scan | CAUTION | 2026-11-17 20:05 UTC | closed (stop -50%) | -99.8% |
