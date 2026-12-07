@@ -7,17 +7,17 @@
 "verdict": "SKIP"
 },
 "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
-"ts": 1796600467.9328287,
-"liq": 6878068.199999999,
+"ts": 1796618254.4584024,
+"liq": 6724070.13,
 "holders": null,
-"risk": 73,
+"risk": 68,
 "verdict": "SKIP"
 },
 "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
-"ts": 1796600467.9328258,
-"liq": 4518011.3100000005,
+"ts": 1796618254.4583945,
+"liq": 3995783.75,
 "holders": null,
-"risk": 72,
+"risk": 73,
 "verdict": "SKIP"
 },
 "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
@@ -48,25 +48,11 @@
 "risk": 51,
 "verdict": "SKIP"
 },
-"CyKoddiEPYvB76a2qnwyvwLD8pnXN6cN1QUJ5FH1MLgJ": {
-"ts": 1796440240.0668652,
-"liq": 165000.21,
-"holders": null,
-"risk": 56,
-"verdict": "SKIP"
-},
 "rZrkKKCCb7EV9LJp4adyrTyDuhzeobNucicwBkPpump": {
 "ts": 1796471514.7612798,
 "liq": 671815.18,
 "holders": null,
 "risk": 67,
-"verdict": "SKIP"
-},
-"5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2": {
-"ts": 1796440240.0668733,
-"liq": 1639908.3499999999,
-"holders": null,
-"risk": 54,
 "verdict": "SKIP"
 },
 "9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump": {
@@ -77,11 +63,11 @@
 "verdict": "CAUTION"
 },
 "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": {
-"ts": 1796471514.7612774,
-"liq": 3926645.92,
+"ts": 1796618254.4584005,
+"liq": 4451673.92,
 "holders": null,
-"risk": 55,
-"verdict": "SKIP"
+"risk": 47,
+"verdict": "CAUTION"
 },
 "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": {
 "ts": 1796471514.7612727,
@@ -212,6 +198,27 @@
 "AqdGUDWapWqs4wKAicjFBnuF71g6bDWKAN4bNh2LSqkN": {
 "ts": 1796600467.9328353,
 "liq": 184507.96,
+"holders": null,
+"risk": 53,
+"verdict": "SKIP"
+},
+"C5Mg3nw1kohvnnfaZK5a2JvcgdZ2BZJx6RdZFBvLtPUg": {
+"ts": 1796618254.4583907,
+"liq": 134222.47,
+"holders": null,
+"risk": 53,
+"verdict": "SKIP"
+},
+"4QYrpXcZJEET8B6ymQTtFB8AEU4KATGDiQCEYyhRn36y": {
+"ts": 1796618254.4583974,
+"liq": 211720.13,
+"holders": null,
+"risk": 56,
+"verdict": "SKIP"
+},
+"7nycdrcWFA7gXJDfQsmYXoazWoS2TAbEpiMdT79yQbR": {
+"ts": 1796618254.458399,
+"liq": 106238.14,
 "holders": null,
 "risk": 53,
 "verdict": "SKIP"
