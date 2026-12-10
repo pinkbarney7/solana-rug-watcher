@@ -1,11 +1,12 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-10 04:56 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-10 20:31 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 79 | Open: 0 | Not opened (failed sell gate): 0
+Closed: 79 | Open: 1 | Not opened (failed sell gate): 0
 Win rate 18% | avg return -30.5% | expectancy $-7.61 per $25 trade | total $-601.46
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
+| qrBTC | [`8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`](https://pump.fun/coin/8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump) | scored_fast_scan | CAUTION | 2026-12-10 20:31 UTC | open | +0.0% |
 | SATINU | [`wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`](https://pump.fun/coin/wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump) | scored_fast_scan | CAUTION | 2026-12-08 05:01 UTC | closed (stop -50%) | -81.5% |
 | Blip | [`2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`](https://pump.fun/coin/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump) | scored_fast_scan | CAUTION | 2026-12-07 16:11 UTC | closed (stop -50%) | -69.2% |
 | Fartcoin  | [`9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump`](https://pump.fun/coin/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump) | scored_fast_scan | CAUTION | 2026-12-07 04:37 UTC | closed (24h time exit) | -0.4% |
@@ -55,4 +56,3 @@ Win rate 18% | avg return -30.5% | expectancy $-7.61 per $25 trade | total $-601
 | Singularity | [`7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump`](https://pump.fun/coin/7R4MP6VX7n3RMNhL9zsk5Zu5ibZvwq8npUYnRq7epump) | scored_fast_scan | CAUTION | 2026-11-22 01:55 UTC | closed (take profit +100%) | +157.5% |
 | CoT | [`5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW`](https://dexscreener.com/solana/5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW) | scored_fast_scan | CAUTION | 2026-11-21 02:01 UTC | closed (take profit +100%) | +133.1% |
 | FIONA | [`B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump`](https://pump.fun/coin/B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump) | scored_fast_scan | CAUTION | 2026-11-20 13:04 UTC | closed (stop -50%) | -54.9% |
-| AI | [`EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat`](https://dexscreener.com/solana/EE6CRsqqpvHwkCYK8hF15RmNccdq32vdbcQdX4afLoat) | scored_fast_scan | CAUTION | 2026-11-19 17:26 UTC | closed (stop -50%) | -95.0% |
