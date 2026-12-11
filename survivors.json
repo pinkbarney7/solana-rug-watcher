@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:31:00",
+ "updated": "2026-12-11T10:32:42",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -11,7 +11,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-10T20:31:00+00:00",
+   "scored_at": "2026-12-11T10:32:42+00:00",
    "path": "survivor"
   },
   {
@@ -28,18 +28,6 @@
    "path": "survivor"
   },
   {
-   "mint": "DCBmg7rht4Nq97Hk9MLwQojaNxBqMN5VP5unYjFapump",
-   "ticker": "UBF",
-   "risk": 67,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-09T13:59:14+00:00",
-   "path": "young"
-  },
-  {
    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "ticker": "CASH",
    "risk": 72,
@@ -49,44 +37,8 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-10T20:29:57+00:00",
+   "scored_at": "2026-12-11T10:32:41+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
-   "ticker": "VINE",
-   "risk": 51,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-09T13:59:24+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "HyUiN3jjLVwtkx6ga2hCuJJCc6FcTGLai6QamdaDKGgM",
-   "ticker": "STRN",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-09T13:59:24+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump",
-   "ticker": "ALM",
-   "risk": 60,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-09T13:59:23+00:00",
-   "path": "young"
   },
   {
    "mint": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
@@ -208,6 +160,42 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-10T20:29:58+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+   "ticker": "ACT",
+   "risk": 52,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-11T10:32:41+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+   "ticker": "MOONCAT",
+   "risk": 56,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-11T10:32:33+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+   "ticker": "BITPE",
+   "risk": 66,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-11T10:32:42+00:00",
    "path": "young"
   }
  ]

@@ -1,12 +1,12 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-10 20:31 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-11 10:32 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 79 | Open: 1 | Not opened (failed sell gate): 0
-Win rate 18% | avg return -30.5% | expectancy $-7.61 per $25 trade | total $-601.46
+Closed: 80 | Open: 0 | Not opened (failed sell gate): 0
+Win rate 18% | avg return -31.3% | expectancy $-7.83 per $25 trade | total $-626.38
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| qrBTC | [`8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`](https://pump.fun/coin/8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump) | scored_fast_scan | CAUTION | 2026-12-10 20:31 UTC | open | +0.0% |
+| qrBTC | [`8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`](https://pump.fun/coin/8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump) | scored_fast_scan | CAUTION | 2026-12-10 20:31 UTC | closed (stop -50%) | -99.7% |
 | SATINU | [`wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`](https://pump.fun/coin/wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump) | scored_fast_scan | CAUTION | 2026-12-08 05:01 UTC | closed (stop -50%) | -81.5% |
 | Blip | [`2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`](https://pump.fun/coin/2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump) | scored_fast_scan | CAUTION | 2026-12-07 16:11 UTC | closed (stop -50%) | -69.2% |
 | Fartcoin  | [`9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump`](https://pump.fun/coin/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump) | scored_fast_scan | CAUTION | 2026-12-07 04:37 UTC | closed (24h time exit) | -0.4% |
