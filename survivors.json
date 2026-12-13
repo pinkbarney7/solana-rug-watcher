@@ -1,43 +1,6 @@
 {
- "updated": "2026-12-13T07:54:37",
+ "updated": "2026-12-13T23:24:05",
  "coins": [
-  {
-   "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-   "ticker": "TWO",
-   "risk": 50,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-12T03:43:26+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
-   "ticker": "QEPE",
-   "risk": 41,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-12T03:43:25+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "5YMkXAYccHSGnHn9nob9xEvv6Pvka9DZWH7nTbotTu9E",
-   "ticker": "hyUSD",
-   "risk": 68,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "authorities",
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-12T03:43:27+00:00",
-   "path": "survivor"
-  },
   {
    "mint": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
    "ticker": "PONKE",
@@ -63,54 +26,6 @@
    ],
    "scored_at": "2026-12-13T07:54:36+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump",
-   "ticker": "CALYPSO",
-   "risk": 55,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-12T03:43:25+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "5CZMsvv7t34dJkqKmomq5yExi8q7skFxZ12kjq4Xj31",
-   "ticker": "Optimus",
-   "risk": 56,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-12T03:43:27+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "CcTAxaMxRAC9h7ubdCacE3k476oJNPKRERcrJYu85zEf",
-   "ticker": "CALYPSO",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-12T03:43:24+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "N3q49nHGPHJn1sA2vWGRMjxDaZMAjYKdYg7Bonfb4A8",
-   "ticker": "CALYPSO",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-12T03:43:16+00:00",
-   "path": "young"
   },
   {
    "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
@@ -196,6 +111,66 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-13T07:54:36+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+   "ticker": "VINE",
+   "risk": 42,
+   "verdict": "CAUTION",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-13T23:23:31+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+   "ticker": "Punch",
+   "risk": 38,
+   "verdict": "CAUTION",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-13T23:23:31+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+   "ticker": "PENGUIN",
+   "risk": 38,
+   "verdict": "CAUTION",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-13T23:24:04+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N",
+   "ticker": "USQR",
+   "risk": 51,
+   "verdict": "CAUTION",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-13T23:23:40+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH",
+   "ticker": "ORDILINK",
+   "risk": 52,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-13T23:23:23+00:00",
    "path": "young"
   }
  ]
