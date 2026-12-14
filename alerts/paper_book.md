@@ -1,14 +1,14 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-13 23:24 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-14 10:57 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 82 | Open: 3 | Not opened (failed sell gate): 0
-Win rate 17% | avg return -31.7% | expectancy $-7.91 per $25 trade | total $-649.01
+Closed: 83 | Open: 2 | Not opened (failed sell gate): 0
+Win rate 17% | avg return -32.5% | expectancy $-8.12 per $25 trade | total $-674.01
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| Punch | [`NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump`](https://pump.fun/coin/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | open | +0.0% |
-| USQR | [`HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N`](https://dexscreener.com/solana/HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | open | +0.0% |
-| PENGUIN | [`8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump`](https://pump.fun/coin/8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | open | +0.0% |
+| Punch | [`NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump`](https://pump.fun/coin/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | open | -29.1% |
+| USQR | [`HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N`](https://dexscreener.com/solana/HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
+| PENGUIN | [`8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump`](https://pump.fun/coin/8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | open | +5.9% |
 | BEAT | [`3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`](https://pump.fun/coin/3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump) | scored_fast_scan | CAUTION | 2026-12-13 07:54 UTC | closed (stop -50%) | -69.4% |
 | QEPE | [`A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`](https://dexscreener.com/solana/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL) | scored_fast_scan | CAUTION | 2026-12-12 03:44 UTC | closed (24h time exit) | -21.1% |
 | qrBTC | [`8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`](https://pump.fun/coin/8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump) | scored_fast_scan | CAUTION | 2026-12-10 20:31 UTC | closed (stop -50%) | -99.7% |
