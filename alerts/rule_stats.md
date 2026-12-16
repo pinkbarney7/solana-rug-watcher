@@ -1,30 +1,30 @@
 # Rule stats - outcome learning (info/risk only, not advice)
-Updated 2026-12-15 08:11 UTC. Labeled coins: 370 (240 dead/pulled, 130 still alive). Base dead rate 64.9%. Forward 24h samples so far: 218.
+Updated 2026-12-16 03:43 UTC. Labeled coins: 374 (242 dead/pulled, 132 still alive). Base dead rate 64.7%. Forward 24h samples so far: 218.
 
 **Caveats:** history labels are 'dead now vs alive now' plus the liquidity-pull watch, which mostly watched SKIP coins, so precision is biased upward for SKIP-heavy rules. Clean 1h/6h/24h forward samples need ~a week before thresholds should move. Nothing here changes alerting automatically.
 
 | check # | flagged (FAIL/WARN) n | dead when flagged (precision) | false positives (flagged, alive) | dead when PASS | lift vs base |
 |---|---|---|---|---|---|
-| 1 | 345 | 68% | 110 (32%) | 17% of 23 | +3% |
-| 2 | 23 | 4% | 22 (96%) | 69% of 347 | -61% |
-| 3 | 119 | 66% | 41 (34%) | 65% of 251 | +1% |
-| 5 | 264 | 82% | 48 (18%) | 23% of 106 | +17% |
-| 6 | 49 | 22% | 38 (78%) | 71% of 313 | -42% |
-| 7 | 251 | 64% | 91 (36%) | 78% of 90 | -1% |
-| 8 | 295 | 76% | 70 (24%) | 20% of 75 | +11% |
-| 9 | 149 | 65% | 52 (35%) | 65% of 221 | +0% |
-| 10 | 227 | 77% | 53 (23%) | 46% of 143 | +12% |
-| 11 | 370 | 65% | 130 (35%) | n/a | +0% |
-| 12 | 370 | 65% | 130 (35%) | n/a | +0% |
-| 13 | 370 | 65% | 130 (35%) | n/a | +0% |
-| 14 | 370 | 65% | 130 (35%) | n/a | +0% |
-| 15 | 370 | 65% | 130 (35%) | n/a | +0% |
-| 16 | 52 | 54% | 24 (46%) | 67% of 318 | -11% |
-| 18 | 370 | 65% | 130 (35%) | n/a | +0% |
+| 1 | 349 | 68% | 112 (32%) | 17% of 23 | +3% |
+| 2 | 23 | 4% | 22 (96%) | 69% of 351 | -60% |
+| 3 | 121 | 65% | 42 (35%) | 64% of 253 | +1% |
+| 5 | 266 | 82% | 48 (18%) | 22% of 108 | +17% |
+| 6 | 50 | 26% | 37 (74%) | 71% of 316 | -39% |
+| 7 | 254 | 63% | 93 (37%) | 78% of 91 | -1% |
+| 8 | 299 | 76% | 72 (24%) | 20% of 75 | +11% |
+| 9 | 152 | 65% | 53 (35%) | 64% of 222 | +0% |
+| 10 | 229 | 76% | 54 (24%) | 46% of 145 | +12% |
+| 11 | 374 | 65% | 132 (35%) | n/a | +0% |
+| 12 | 374 | 65% | 132 (35%) | n/a | +0% |
+| 13 | 374 | 65% | 132 (35%) | n/a | +0% |
+| 14 | 374 | 65% | 132 (35%) | n/a | +0% |
+| 15 | 374 | 65% | 132 (35%) | n/a | +0% |
+| 16 | 52 | 54% | 24 (46%) | 66% of 322 | -11% |
+| 18 | 374 | 65% | 132 (35%) | n/a | +0% |
 
 ## Suggested bar changes (logged to bar_changes.jsonl, need Barney's yes; not applied)
-- check #3: lower weight: flagged coins die no more often than average (precision 66% vs base 65%, n=119)
-- check #6: lower weight: flagged coins die no more often than average (precision 22% vs base 65%, n=49)
-- check #7: lower weight: flagged coins die no more often than average (precision 64% vs base 65%, n=251)
-- check #9: lower weight: flagged coins die no more often than average (precision 65% vs base 65%, n=149)
+- check #3: lower weight: flagged coins die no more often than average (precision 65% vs base 65%, n=121)
+- check #6: lower weight: flagged coins die no more often than average (precision 26% vs base 65%, n=50)
+- check #7: lower weight: flagged coins die no more often than average (precision 63% vs base 65%, n=254)
+- check #9: lower weight: flagged coins die no more often than average (precision 65% vs base 65%, n=152)
 - check #16: lower weight: flagged coins die no more often than average (precision 54% vs base 65%, n=52)
