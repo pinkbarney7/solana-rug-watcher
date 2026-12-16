@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:43:18",
+ "updated": "2026-12-16T14:57:06",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -121,7 +121,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-16T03:43:17+00:00",
+   "scored_at": "2026-12-16T14:56:57+00:00",
    "path": "survivor"
   },
   {
@@ -145,7 +145,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-16T03:43:17+00:00",
+   "scored_at": "2026-12-16T14:57:05+00:00",
    "path": "survivor"
   },
   {
@@ -170,6 +170,30 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-16T03:43:17+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
+   "ticker": "jellyjelly",
+   "risk": 54,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-16T14:57:05+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump",
+   "ticker": "NBC",
+   "risk": 67,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-16T14:57:05+00:00",
    "path": "young"
   }
  ]

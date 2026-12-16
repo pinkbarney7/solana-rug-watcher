@@ -1,12 +1,12 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-16 03:43 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-16 14:57 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 85 | Open: 1 | Not opened (failed sell gate): 0
-Win rate 16% | avg return -32.8% | expectancy $-8.19 per $25 trade | total $-696.28
+Closed: 86 | Open: 0 | Not opened (failed sell gate): 0
+Win rate 16% | avg return -32.4% | expectancy $-8.10 per $25 trade | total $-696.28
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| AKE | [`3ScH5ArYNCrCTEUJbwZWAvuFUm8ZfXcsrVvM5yVdww7w`](https://dexscreener.com/solana/3ScH5ArYNCrCTEUJbwZWAvuFUm8ZfXcsrVvM5yVdww7w) | scored_fast_scan | CAUTION | 2026-12-15 08:12 UTC | open | +0.0% |
+| AKE | [`3ScH5ArYNCrCTEUJbwZWAvuFUm8ZfXcsrVvM5yVdww7w`](https://dexscreener.com/solana/3ScH5ArYNCrCTEUJbwZWAvuFUm8ZfXcsrVvM5yVdww7w) | scored_fast_scan | CAUTION | 2026-12-15 08:12 UTC | closed (24h time exit) | +0.0% |
 | Punch | [`NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump`](https://pump.fun/coin/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | closed (24h time exit) | -47.1% |
 | USQR | [`HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N`](https://dexscreener.com/solana/HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
 | PENGUIN | [`8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump`](https://pump.fun/coin/8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | closed (24h time exit) | -42.0% |
