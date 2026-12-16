@@ -1,49 +1,53 @@
-# Last scan 2026-12-16T14:57:24Z - mode: helius (box heartbeat stale (16886 min); budget 0/3000)
+# Last scan 2026-12-16T22:29:32Z - mode: helius (box heartbeat stale (17338 min); budget 20/3000)
 
 ```
-[fast_scan] 117 candidate mints from 11 source tags; 116 with pair data; 23 >= $50,000 liq; 11 pass survivor pre-gates (72s)
-[fast_scan] scored CASH in 67s
-[fast_scan] scored jellyjelly in 76s
-[fast_scan] scored NBC in 76s
-[fast_scan] scored Punch in 76s
-# Market scan 2026-12-16 14:57 UTC
+[fast_scan] 126 candidate mints from 10 source tags; 124 with pair data; 28 >= $50,000 liq; 14 pass survivor pre-gates (73s)
+[fast_scan] scored ULTIMA in 70s
+[fast_scan] scored AgenC in 78s
+[fast_scan] scored ZEC in 79s
+[fast_scan] scored SPCX in 79s
+[fast_scan] scored NOAH in 79s
+[fast_scan] scored jellyjelly in 80s
+# Market scan 2026-12-16 22:29 UTC
 
 Info/risk only, not advice. Risk 0-100, higher = riskier; a low score = fewer red flags found, NOT safe. * = incomplete score.
 
 ## Market context
-- Majors: BTC $43,355 (-4.2% 24h), ETH $1,339 (-4.0% 24h), SOL $54.45 (-2.8% 24h)
+- Majors: BTC $43,985 (-2.9% 24h), ETH $1,350 (-3.9% 24h), SOL $54.23 (-2.6% 24h)
 - Fear & Greed: 6 (Extreme Fear)
-- Sector 24h (CoinGecko): solana-meme-coins +0.6% (mcap $1.59B, vol $459.22M), pump-fun -0.3% (mcap $644.05M, vol $161.86M)
+- Sector 24h (CoinGecko): solana-meme-coins +0.7% (mcap $1.60B, vol $421.93M), pump-fun +2.1% (mcap $656.74M, vol $156.42M)
 
 ## Cleanest on real liquidity (younger than 3 days)
-Top 1 by free pre-rank (deep liquidity, sane turnover, balanced buys/sells, no spike), then full scorecard. Sorted by risk.
+Top 3 by free pre-rank (deep liquidity, sane turnover, balanced buys/sells, no spike), then full scorecard. Sorted by risk.
 
 | Risk | Verdict | Ticker | Mint (full CA) | Liq | Mcap | Age | 24h | Main drivers / notes |
 |---|---|---|---|---|---|---|---|---|
-| 67* | SKIP | [NBC](https://pump.fun/coin/vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump) | `vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump` | $1.05M | $285.30M | 16.4 h | h24 +1225074% | #3 Liquidity vs market cap FAIL (+18); #9 Price momentum FAIL (+14); liq/mcap 0.4% (+11.6) |
+| 53* | SKIP | [NOAH](https://dexscreener.com/solana/GAQvU8LTyv4rVFxTFH5n54j7pi1Ut3nu841SqXyadhpb) | `GAQvU8LTyv4rVFxTFH5n54j7pi1Ut3nu841SqXyadhpb` | $149.3k | $113.1k | 2.8 h | h24 +90% | #7 Insiders / bundles / LP lock FAIL (+14); #5 Token / pool age WARN (+5); #8 Turnover / bot pattern WARN (+4) |
+| 64* | SKIP | [AgenC](https://dexscreener.com/solana/Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D) | `Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D` | $190.5k | $1.00M | 9.0 h | h24 +2481% | #7 Insiders / bundles / LP lock FAIL (+14); #9 Price momentum FAIL (+14); #5 Token / pool age WARN (+5) |
+| 70* | SKIP | [ULTIMA](https://pump.fun/coin/duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump) | `duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump` | $160.7k | $6.71M | 18.5 h | h24 +28651% | #3 Liquidity vs market cap FAIL (+18); #9 Price momentum FAIL (+14); liq/mcap 2.4% (+9.1) |
 
 ## Cleanest survivors (3+ days old, >= $100k liquidity, steady volume)
 Must also pass: no rug-funder or same-operator-as-rug link, no coordinated launch, exit test PASS, creator <= 5% (or sold out), no wash FAIL, authorities revoked. Coins that failed a gate are still listed with the gate named.
 
 | Risk | Verdict | Ticker | Mint (full CA) | Liq | Mcap | Age | 24h | Main drivers / notes |
 |---|---|---|---|---|---|---|---|---|
-| 38* | CAUTION | [Punch](https://pump.fun/coin/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | `NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump` | $282.0k | $1.05M | 314.3 d | h24 -20% | #7 Insiders / bundles / LP lock WARN (+5); #11 not checked (+3); #12 not checked (+3); GATES FAILED: rug-funder link; holders -0.1% in 11h (now 107,732) |
-| 54* | SKIP | [jellyjelly](https://pump.fun/coin/FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump) | `FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump` | $4.16M | $67.92M | 685.6 d | h24 +26% | #3 Liquidity vs market cap WARN (+7); #6 Top-10 holders (excl. pools/programs) FAIL (+5); #7 Insiders / bundles / LP lock WARN (+5); GATES FAILED: rug-funder link; holders +0.2% in 231h (now 145,033) |
-| 72* | SKIP | [CASH](https://dexscreener.com/solana/CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH) | `CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH` | $2.70M | $104.5k | 473.6 d | h24 -0% | #2 Authorities / extensions FAIL (+40); #7 Insiders / bundles / LP lock FAIL (+14); #6 Top-10 holders (excl. pools/programs) FAIL (+5); GATES FAILED: authorities, rug-funder link; holders +0.1% in 11h (now 1,744,004) |
+| 53* | SKIP | [jellyjelly](https://pump.fun/coin/FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump) | `FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump` | $4.13M | $67.01M | 686.0 d | h24 +17% | #3 Liquidity vs market cap WARN (+7); #6 Top-10 holders (excl. pools/programs) FAIL (+5); #7 Insiders / bundles / LP lock WARN (+5); GATES FAILED: rug-funder link; holders +0.1% in 8h (now 145,129) |
+| 72* | SKIP | [SPCX](https://dexscreener.com/solana/SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb) | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | $4.48M | $15.36M | 203.6 d | h24 -1% | #2 Authorities / extensions FAIL (+40); #7 Insiders / bundles / LP lock FAIL (+14); #6 Top-10 holders (excl. pools/programs) WARN (+4); GATES FAILED: authorities, rug-funder link; holders +0.6% in 38h (now 442,667) |
+| 73* | SKIP | [ZEC](https://dexscreener.com/solana/A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS) | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | $9.37M | $15.7k | 427.2 d | h24 +1% | #2 Authorities / extensions FAIL (+40); #7 Insiders / bundles / LP lock FAIL (+14); #6 Top-10 holders (excl. pools/programs) WARN (+4); GATES FAILED: authorities, rug-funder link; holders +0.3% in 38h (now 415,842) |
 
 ## Biggest movers (mostly traps)
 Largest moves among coins with >= $10k liquidity. Pre-rank red flags only (free data); not scored unless --score-movers.
 
 | Ticker | Mint (full CA) | Liq | Mcap | 1h | 6h | 24h | Vol/liq | Red flags | Risk |
 |---|---|---|---|---|---|---|---|---|---|
-| [NBC](https://pump.fun/coin/vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump) | `vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump` | $1.05M | $285.30M | +0% | +6% | +1225074% | 0.5x | liq/mcap 0.4% | 67 |
-| [BROK](https://pump.fun/coin/AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump) | `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump` | $160.3k | $1.30M | -12% | +7627% | +11397% | 6.1x | spike (-12% 1h, +7627% 6h) | not scored |
-| [Matrioshka](https://pump.fun/coin/9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump) | `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump` | $19.6k | $90.5k | +27% | +4351% | +217% | 47.8x | thin liq $19.6k; churn 48x vol/liq; spike (+27% 1h, +4351% 6h) | not scored |
-| [Achi](https://dexscreener.com/solana/BbukJqJc9xidtk258j9Yp3B9ku215Vc36piYWv6VkkyR) | `BbukJqJc9xidtk258j9Yp3B9ku215Vc36piYWv6VkkyR` | $20.5k | $85.3k | +838% | +838% | +838% | 1.4x | thin liq $20.5k; spike (+838% 1h, +838% 6h); < 1h old | not scored |
-| [DMR](https://pump.fun/coin/63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump) | `63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump` | $71.5k | $863.9k | +115% | -18% | +3612% | 81.6x | churn 82x vol/liq; spike (+115% 1h, -18% 6h) | not scored |
-| [TETSUO](https://pump.fun/coin/8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump) | `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump` | $21.2k | $171.6k | -37% | +617% | +617% | 3.6x | thin liq $21.2k; spike (-37% 1h, +617% 6h) | not scored |
+| [NOAH](https://dexscreener.com/solana/5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt) | `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt` | $145.3k | $2.44M | +1% | +11050% | +11050% | 13.4x | spike (+1% 1h, +11050% 6h) | not scored |
+| [ULTIMA](https://pump.fun/coin/duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump) | `duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump` | $160.7k | $6.71M | +2% | +12% | +28651% | 4.8x | liq/mcap 2.4%; lopsided buys/sells 17.89 | 70 |
+| [BROKBTC](https://pump.fun/coin/FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump) | `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump` | $60.2k | $884.5k | +1083% | +1083% | +1083% | 16.3x | spike (+1083% 1h, +1083% 6h); lopsided buys/sells 3.19; < 1h old | not scored |
+| [BROK](https://pump.fun/coin/AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump) | `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump` | $126.4k | $913.8k | -4% | -53% | +5200% | 14.5x | none flagged (still high risk) | not scored |
+| [AgenC](https://dexscreener.com/solana/Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D) | `Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D` | $190.5k | $1.00M | +5% | +133% | +2481% | 73.5x | churn 73x vol/liq | 64 |
+| [ASSTRA](https://pump.fun/coin/9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump) | `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump` | $53.4k | $254.0k | +29% | +747% | +747% | 12.5x | spike (+29% 1h, +747% 6h) | not scored |
 
-_Timing: total 149s (discovery 70.9s, screen 1.1s, GT prime 0.3s, scoring 76.5s for 4 coins, 4 newly scored). ~20 Helius credits (smart-money discovery 20). HTTP cache hits 4/94; Helius 429s 50; DEX Screener ok._
+_Timing: total 153s (discovery 71.5s, screen 1.4s, GT prime 0.4s, scoring 79.6s for 6 coins, 6 newly scored). ~10 Helius credits (smart-money discovery 10). HTTP cache hits 6/122; Helius 429s 75; DEX Screener ok._
 
 _Full reports: out/<mint>.md (+ .json)_
 ```
