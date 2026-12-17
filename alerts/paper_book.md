@@ -1,11 +1,12 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-17 15:32 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-17 19:56 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 86 | Open: 0 | Not opened (failed sell gate): 0
+Closed: 86 | Open: 1 | Not opened (failed sell gate): 0
 Win rate 16% | avg return -32.4% | expectancy $-8.10 per $25 trade | total $-696.28
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
+| NOAH | [`5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`](https://dexscreener.com/solana/5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt) | scored_fast_scan | CAUTION | 2026-12-17 19:56 UTC | open | +0.0% |
 | AKE | [`3ScH5ArYNCrCTEUJbwZWAvuFUm8ZfXcsrVvM5yVdww7w`](https://dexscreener.com/solana/3ScH5ArYNCrCTEUJbwZWAvuFUm8ZfXcsrVvM5yVdww7w) | scored_fast_scan | CAUTION | 2026-12-15 08:12 UTC | closed (24h time exit) | +0.0% |
 | Punch | [`NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump`](https://pump.fun/coin/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | closed (24h time exit) | -47.1% |
 | USQR | [`HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N`](https://dexscreener.com/solana/HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
@@ -55,4 +56,3 @@ Win rate 16% | avg return -32.4% | expectancy $-8.10 per $25 trade | total $-696
 | SIDOOR | [`zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor`](https://dexscreener.com/solana/zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor) | scored_fast_scan | CAUTION | 2026-11-23 11:01 UTC | closed (24h time exit) | -14.7% |
 | cateball | [`4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump`](https://pump.fun/coin/4npJ3avxnGhCzKbWQpLrQXAHsjWzKr4JqBsbu5Fspump) | scored_fast_scan | CAUTION | 2026-11-23 09:56 UTC | closed (stop -50%) | -60.6% |
 | VINE | [`6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump`](https://pump.fun/coin/6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump) | scored_fast_scan | CAUTION | 2026-11-23 07:20 UTC | closed (24h time exit) | -0.5% |
-| TROLL | [`5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2`](https://dexscreener.com/solana/5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2) | scored_fast_scan | CAUTION | 2026-11-23 07:20 UTC | closed (24h time exit) | -9.0% |

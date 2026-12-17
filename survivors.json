@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:32:38",
+ "updated": "2026-12-17T19:56:53",
  "coins": [
   {
    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
@@ -15,18 +15,6 @@
    "path": "survivor"
   },
   {
-   "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
-   "ticker": "Pnut ",
-   "risk": 57,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-16T03:43:18+00:00",
-   "path": "survivor"
-  },
-  {
    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
    "ticker": "Punch",
    "risk": 38,
@@ -39,30 +27,6 @@
    "path": "survivor"
   },
   {
-   "mint": "S2DotScFvahimHZ2Q7GW9bteKwuSKxwLPMt27cYTkLd",
-   "ticker": "G20",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-16T03:43:08+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
-   "ticker": "DMR",
-   "risk": 55,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-16T03:43:17+00:00",
-   "path": "young"
-  },
-  {
    "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
    "ticker": "jellyjelly",
    "risk": 53,
@@ -71,7 +35,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T15:32:38+00:00",
+   "scored_at": "2026-12-17T19:56:53+00:00",
    "path": "survivor"
   },
   {
@@ -89,14 +53,14 @@
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
    "ticker": "ZEC",
-   "risk": 72,
+   "risk": 71,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T15:32:37+00:00",
+   "scored_at": "2026-12-17T19:56:53+00:00",
    "path": "survivor"
   },
   {
@@ -109,7 +73,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T02:41:38+00:00",
+   "scored_at": "2026-12-17T19:56:53+00:00",
    "path": "survivor"
   },
   {
@@ -164,13 +128,13 @@
   {
    "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
    "ticker": "NOAH",
-   "risk": 63,
-   "verdict": "SKIP",
+   "risk": 48,
+   "verdict": "CAUTION",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T15:32:29+00:00",
+   "scored_at": "2026-12-17T19:56:44+00:00",
    "path": "young"
   },
   {

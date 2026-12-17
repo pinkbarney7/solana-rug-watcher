@@ -1,16 +1,15 @@
-# Outcomes (DEX Screener, free) - 2026-12-17 15:32 UTC
+# Outcomes (DEX Screener, free) - 2026-12-17 19:56 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
-| SKIP | 1h | 15 | -2.3% | 5 |
-| SKIP | 6h | 15 | -2.3% | 5 |
-| SKIP | 24h | 2 | 0.9% | 0 |
+| SKIP | 1h | 14 | -2.3% | 5 |
+| SKIP | 6h | 13 | -4.6% | 5 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| Fartcoin  | `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump` | SKIP | 58 | - | - | - |
+| Fartcoin  | `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump` | SKIP | 58 | -0.4% / liq $3,869,825 | - | - |
 | swarms | `74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump` | SKIP | 50 | 5.1% / liq $953,161 | 5.1% / liq $953,161 | - |
 | Christmas | `2GLjcE2i1KDHcYzse9HCAEGsdZapV1FK6dG5WNfZXJoc` | SKIP | 53 | -30.3% / liq $0 | -30.3% / liq $0 | - |
 | ASSTRA | `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump` | SKIP | 59 | -2.3% / liq $105,861 | -2.3% / liq $105,861 | - |
@@ -24,5 +23,3 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 72 | 0.6% / liq $2,356,870 | 1.0% / liq $2,351,299 | - |
 | AgenC | `Bjt7yMmNatevfY6hNvdKYruJAyK5uDdwC8zNRwpapr4D` | SKIP | 64 | 1714.2% / liq $0 | 1714.2% / liq $0 | - |
 | ULTIMA | `duqfKmP4vgnFBupCvC4igcVDqeXQBte9tGG3nfepump` | SKIP | 70 | -100.0% / liq $1,040 | -100.0% / liq $1,086 | - |
-| jellyjelly | `FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump` | SKIP | 54 | -1.3% / liq $4,031,325 | -1.3% / liq $4,031,325 | 0.9% / liq $4,187,808 |
-| NBC | `vaNUp8gQqoGCi6u17NDLaiQi9iRVwkqA9EmLGnRpump` | SKIP | 67 | 8.9% / liq $1,088,342 | 8.9% / liq $1,088,342 | -100.0% / liq $16,651 |
