@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:29:14",
+ "updated": "2026-12-17T02:42:41",
  "coins": [
   {
    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
@@ -71,7 +71,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-16T22:29:14+00:00",
+   "scored_at": "2026-12-17T02:41:39+00:00",
    "path": "survivor"
   },
   {
@@ -109,7 +109,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-16T22:29:13+00:00",
+   "scored_at": "2026-12-17T02:41:38+00:00",
    "path": "survivor"
   },
   {
@@ -146,6 +146,80 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-16T22:29:04+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
+   "ticker": "OPENAI",
+   "risk": 66,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "authorities",
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T02:41:38+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
+   "ticker": "NOAH",
+   "risk": 63,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T02:41:38+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+   "ticker": "ASSTRA",
+   "risk": 59,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link",
+    "exit test"
+   ],
+   "scored_at": "2026-12-17T02:42:41+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "6i19vkZmBH9JJ8qLBbqAuBP3ohaEnhaVsiWdhz1RynuL",
+   "ticker": "TENEO",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T02:41:37+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk",
+   "ticker": "Optimus",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T02:41:39+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "4DTazmrcRx91mwbXmpAyCEJVpLuPs6Ez9Y7iCW7Bpump",
+   "ticker": "USQR",
+   "risk": 75,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T02:41:37+00:00",
    "path": "young"
   }
  ]
