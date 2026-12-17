@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:42:41",
+ "updated": "2026-12-17T08:53:56",
  "coins": [
   {
    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
@@ -35,7 +35,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-16T14:57:05+00:00",
+   "scored_at": "2026-12-17T08:53:55+00:00",
    "path": "survivor"
   },
   {
@@ -71,7 +71,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T02:41:39+00:00",
+   "scored_at": "2026-12-17T08:53:54+00:00",
    "path": "survivor"
   },
   {
@@ -170,20 +170,19 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T02:41:38+00:00",
+   "scored_at": "2026-12-17T08:53:45+00:00",
    "path": "young"
   },
   {
    "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
    "ticker": "ASSTRA",
-   "risk": 59,
+   "risk": 55,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
-    "rug-funder link",
-    "exit test"
+    "rug-funder link"
    ],
-   "scored_at": "2026-12-17T02:42:41+00:00",
+   "scored_at": "2026-12-17T08:53:53+00:00",
    "path": "young"
   },
   {
@@ -219,7 +218,31 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T02:41:37+00:00",
+   "scored_at": "2026-12-17T08:53:53+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
+   "ticker": "swarms",
+   "risk": 50,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T08:53:55+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "2GLjcE2i1KDHcYzse9HCAEGsdZapV1FK6dG5WNfZXJoc",
+   "ticker": "Christmas",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T08:53:54+00:00",
    "path": "young"
   }
  ]
