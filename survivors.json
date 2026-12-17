@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:53:56",
+ "updated": "2026-12-17T15:32:38",
  "coins": [
   {
    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
@@ -71,7 +71,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T08:53:54+00:00",
+   "scored_at": "2026-12-17T15:32:38+00:00",
    "path": "survivor"
   },
   {
@@ -89,14 +89,14 @@
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
    "ticker": "ZEC",
-   "risk": 73,
+   "risk": 72,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-16T22:29:13+00:00",
+   "scored_at": "2026-12-17T15:32:37+00:00",
    "path": "survivor"
   },
   {
@@ -170,7 +170,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T08:53:45+00:00",
+   "scored_at": "2026-12-17T15:32:29+00:00",
    "path": "young"
   },
   {
@@ -244,6 +244,18 @@
    ],
    "scored_at": "2026-12-17T08:53:54+00:00",
    "path": "young"
+  },
+  {
+   "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+   "ticker": "Fartcoin ",
+   "risk": 58,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T15:32:37+00:00",
+   "path": "survivor"
   }
  ]
 }
