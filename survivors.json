@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:56:53",
+ "updated": "2026-12-17T23:19:47",
  "coins": [
   {
    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
@@ -35,7 +35,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T19:56:53+00:00",
+   "scored_at": "2026-12-17T23:18:43+00:00",
    "path": "survivor"
   },
   {
@@ -60,7 +60,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T19:56:53+00:00",
+   "scored_at": "2026-12-17T23:18:43+00:00",
    "path": "survivor"
   },
   {
@@ -134,7 +134,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-17T19:56:44+00:00",
+   "scored_at": "2026-12-17T23:18:34+00:00",
    "path": "young"
   },
   {
@@ -220,6 +220,80 @@
    ],
    "scored_at": "2026-12-17T15:32:37+00:00",
    "path": "survivor"
+  },
+  {
+   "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+   "ticker": "Pnut ",
+   "risk": 49,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T23:19:47+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "FCuRnHGymnLEhemtVm1P3wvLLz7PZEJPA6mA7D2jpump",
+   "ticker": "USQR",
+   "risk": 73,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T23:18:42+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
+   "ticker": "ODALL",
+   "risk": 76,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "authorities",
+    "rug-funder link",
+    "exit test"
+   ],
+   "scored_at": "2026-12-17T23:18:44+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "87teUipoqS1vFDDDRSgNRmKKdNysNA4cC3iUTMy1Wqno",
+   "ticker": "GEN",
+   "risk": 47,
+   "verdict": "CAUTION",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T23:18:43+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "F3igfF7ESQcsaSoC2cSS3cka3XJWJsBaLRR1wRqEG2RS",
+   "ticker": "NFL",
+   "risk": 47,
+   "verdict": "CAUTION",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T23:18:42+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "HLXUehknfBiMsQ74QJE9gvnzeKicdLCPgzftxwDdpump",
+   "ticker": "DOF",
+   "risk": 67,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-17T23:18:44+00:00",
+   "path": "young"
   }
  ]
 }
