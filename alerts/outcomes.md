@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-18 19:52 UTC
+# Outcomes (DEX Screener, free) - 2026-12-18 23:12 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,16 +6,19 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 7 | 7.8% | 3 |
 | CAUTION | 6h | 7 | 7.8% | 4 |
-| SKIP | 1h | 13 | 0.0% | 3 |
-| SKIP | 6h | 11 | 1.2% | 2 |
+| SKIP | 1h | 16 | 1.2% | 4 |
+| SKIP | 6h | 13 | 1.2% | 3 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| USFF | `d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump` | SKIP | 68 | - | - | - |
-| P27 | `FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump` | SKIP | 71 | - | - | - |
-| GUNGUN | `7UGwacLyugSgZfqFtmzsq6rAT8SCznJHw5szNujU17ws` | SKIP | 52 | - | - | - |
-| CASH | `CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH` | SKIP | 72 | 0.0% / liq $2,659,279 | - | - |
-| TENEO | `GaNKmUiCCXAfiZUaJF33P36ETAe78XQA4iMUAA7EqRMe` | SKIP | 53 | 8000.6% / liq $0 | - | - |
+| GEN | `F2SfpjbHtKMa5CV6epzgMkcG72onVPsfyk3uyzQdbYbs` | SKIP | 53 | - | - | - |
+| ASTRA 6.3 | `9uShinH4akNZ83hv6BrqYU1H51tf6bNct4Q68e5wdLWX` | SKIP | 59 | - | - | - |
+| OPENAI | `PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF` | SKIP | 67 | - | - | - |
+| USFF | `d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump` | SKIP | 68 | 6.3% / liq $215,598 | - | - |
+| P27 | `FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump` | SKIP | 71 | 3.3% / liq $243,760 | - | - |
+| GUNGUN | `7UGwacLyugSgZfqFtmzsq6rAT8SCznJHw5szNujU17ws` | SKIP | 52 | 5477.4% / liq $0 | - | - |
+| CASH | `CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH` | SKIP | 72 | 0.0% / liq $2,659,279 | 0.0% / liq $2,659,292 | - |
+| TENEO | `GaNKmUiCCXAfiZUaJF33P36ETAe78XQA4iMUAA7EqRMe` | SKIP | 53 | 8000.6% / liq $0 | 8000.6% / liq $0 | - |
 | LENS | `7kmbkStkcxNRYfgWguwyYiAHtuM2mmcEXUJGUfCZcWMK` | SKIP | 53 | -38.9% / liq $0 | -38.9% / liq $0 | - |
 | SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 72 | -1.0% / liq $2,282,051 | -1.0% / liq $2,282,051 | - |
 | ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 71 | 1.2% / liq $3,920,249 | 1.2% / liq $3,920,249 | - |
