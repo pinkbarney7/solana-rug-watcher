@@ -1,14 +1,18 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-17 23:20 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-18 02:28 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 86 | Open: 3 | Not opened (failed sell gate): 0
-Win rate 16% | avg return -32.4% | expectancy $-8.10 per $25 trade | total $-696.28
+Closed: 87 | Open: 6 | Not opened (failed sell gate): 0
+Win rate 16% | avg return -33.2% | expectancy $-8.29 per $25 trade | total $-721.28
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| NFL | [`F3igfF7ESQcsaSoC2cSS3cka3XJWJsBaLRR1wRqEG2RS`](https://dexscreener.com/solana/F3igfF7ESQcsaSoC2cSS3cka3XJWJsBaLRR1wRqEG2RS) | scored_fast_scan | CAUTION | 2026-12-17 23:20 UTC | open | +0.0% |
-| GEN | [`87teUipoqS1vFDDDRSgNRmKKdNysNA4cC3iUTMy1Wqno`](https://dexscreener.com/solana/87teUipoqS1vFDDDRSgNRmKKdNysNA4cC3iUTMy1Wqno) | scored_fast_scan | CAUTION | 2026-12-17 23:20 UTC | open | +0.0% |
-| NOAH | [`5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`](https://dexscreener.com/solana/5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt) | scored_fast_scan | CAUTION | 2026-12-17 19:56 UTC | open | +11.2% |
+| BITCAT | [`AVUjnmRnizm2g6mZEzidDbkdKdNhJbcQu95eufbiurJh`](https://dexscreener.com/solana/AVUjnmRnizm2g6mZEzidDbkdKdNhJbcQu95eufbiurJh) | scored_fast_scan | CAUTION | 2026-12-18 02:28 UTC | open | +0.0% |
+| BYTE | [`BEjY7UpzkHYdxihFbb39mZymWUJackgPPXeZbyZdK5bt`](https://dexscreener.com/solana/BEjY7UpzkHYdxihFbb39mZymWUJackgPPXeZbyZdK5bt) | scored_fast_scan | CAUTION | 2026-12-18 02:28 UTC | open | +0.0% |
+| AgenC | [`5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump`](https://pump.fun/coin/5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump) | scored_fast_scan | CAUTION | 2026-12-18 02:28 UTC | open | +0.0% |
+| JOB | [`9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`](https://pump.fun/coin/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump) | scored_fast_scan | CAUTION | 2026-12-18 02:28 UTC | open | +0.0% |
+| NFL | [`F3igfF7ESQcsaSoC2cSS3cka3XJWJsBaLRR1wRqEG2RS`](https://dexscreener.com/solana/F3igfF7ESQcsaSoC2cSS3cka3XJWJsBaLRR1wRqEG2RS) | scored_fast_scan | CAUTION | 2026-12-17 23:20 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
+| GEN | [`87teUipoqS1vFDDDRSgNRmKKdNysNA4cC3iUTMy1Wqno`](https://dexscreener.com/solana/87teUipoqS1vFDDDRSgNRmKKdNysNA4cC3iUTMy1Wqno) | scored_fast_scan | CAUTION | 2026-12-17 23:20 UTC | open | +52.5% |
+| NOAH | [`5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`](https://dexscreener.com/solana/5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt) | scored_fast_scan | CAUTION | 2026-12-17 19:56 UTC | open | -0.5% |
 | AKE | [`3ScH5ArYNCrCTEUJbwZWAvuFUm8ZfXcsrVvM5yVdww7w`](https://dexscreener.com/solana/3ScH5ArYNCrCTEUJbwZWAvuFUm8ZfXcsrVvM5yVdww7w) | scored_fast_scan | CAUTION | 2026-12-15 08:12 UTC | closed (24h time exit) | +0.0% |
 | Punch | [`NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump`](https://pump.fun/coin/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | closed (24h time exit) | -47.1% |
 | USQR | [`HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N`](https://dexscreener.com/solana/HMXDFEzPN3zwjjKmwpYW6tGqT6scTyxGZ3vAj3LjxK2N) | scored_fast_scan | CAUTION | 2026-12-13 23:24 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
@@ -52,7 +56,3 @@ Win rate 16% | avg return -32.4% | expectancy $-8.10 per $25 trade | total $-696
 | COPIUM | [`BAKsQrynzwadyACDMsg3J5R8a4CTvj1u7kEYyjq7pump`](https://pump.fun/coin/BAKsQrynzwadyACDMsg3J5R8a4CTvj1u7kEYyjq7pump) | scored_fast_scan | CAUTION | 2026-11-24 11:54 UTC | closed (stop -50%) | -66.7% |
 | TRON-USDT | [`JEJBCQ451WSHS73vzVH843qSvWySWudXfuC3hANnbr6L`](https://dexscreener.com/solana/JEJBCQ451WSHS73vzVH843qSvWySWudXfuC3hANnbr6L) | scored_fast_scan | CAUTION | 2026-11-24 11:42 UTC | closed (24h time exit) | +0.0% |
 | USDT-ERC20 | [`WXxZMqHEPsbA91HYuAvtGM4eh5d2LC5tjqEktXVjbs6`](https://dexscreener.com/solana/WXxZMqHEPsbA91HYuAvtGM4eh5d2LC5tjqEktXVjbs6) | scored_fast_scan | CAUTION | 2026-11-24 11:42 UTC | closed (24h time exit) | +0.0% |
-| IOST | [`3qdTp8k7HJBivFFQdGXzfV9fBLLHGNXsWqznVyKQwytz`](https://dexscreener.com/solana/3qdTp8k7HJBivFFQdGXzfV9fBLLHGNXsWqznVyKQwytz) | scored_fast_scan | CAUTION | 2026-11-24 11:25 UTC | closed (24h time exit) | +0.0% |
-| JIMMY | [`38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`](https://pump.fun/coin/38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump) | scored_fast_scan | CAUTION | 2026-11-24 08:53 UTC | closed (take profit +100%) | +125.7% |
-| JENSEN | [`HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump`](https://pump.fun/coin/HKiMA2mKQHU2cjfZ4Kbmru5GBGCauSNqPtpu8cfmpump) | scored_fast_scan | CAUTION | 2026-11-24 05:44 UTC | closed (stop -50%) | -52.9% |
-| SIDOOR | [`zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor`](https://dexscreener.com/solana/zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor) | scored_fast_scan | CAUTION | 2026-11-23 11:01 UTC | closed (24h time exit) | -14.7% |
