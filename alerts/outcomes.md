@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-18 15:19 UTC
+# Outcomes (DEX Screener, free) - 2026-12-18 19:52 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,13 +6,16 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 7 | 7.8% | 3 |
 | CAUTION | 6h | 7 | 7.8% | 4 |
-| SKIP | 1h | 12 | -0.4% | 2 |
-| SKIP | 6h | 12 | 1.8% | 2 |
+| SKIP | 1h | 13 | 0.0% | 3 |
+| SKIP | 6h | 11 | 1.2% | 2 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| CASH | `CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH` | SKIP | 72 | - | - | - |
-| TENEO | `GaNKmUiCCXAfiZUaJF33P36ETAe78XQA4iMUAA7EqRMe` | SKIP | 53 | - | - | - |
+| USFF | `d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump` | SKIP | 68 | - | - | - |
+| P27 | `FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump` | SKIP | 71 | - | - | - |
+| GUNGUN | `7UGwacLyugSgZfqFtmzsq6rAT8SCznJHw5szNujU17ws` | SKIP | 52 | - | - | - |
+| CASH | `CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH` | SKIP | 72 | 0.0% / liq $2,659,279 | - | - |
+| TENEO | `GaNKmUiCCXAfiZUaJF33P36ETAe78XQA4iMUAA7EqRMe` | SKIP | 53 | 8000.6% / liq $0 | - | - |
 | LENS | `7kmbkStkcxNRYfgWguwyYiAHtuM2mmcEXUJGUfCZcWMK` | SKIP | 53 | -38.9% / liq $0 | -38.9% / liq $0 | - |
 | SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 72 | -1.0% / liq $2,282,051 | -1.0% / liq $2,282,051 | - |
 | ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 71 | 1.2% / liq $3,920,249 | 1.2% / liq $3,920,249 | - |
@@ -31,4 +34,3 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | GEN | `87teUipoqS1vFDDDRSgNRmKKdNysNA4cC3iUTMy1Wqno` | CAUTION | 47 | 52.8% / liq $198,340 | 6707.3% / liq $0 | - |
 | USQR | `FCuRnHGymnLEhemtVm1P3wvLLz7PZEJPA6mA7D2jpump` | SKIP | 73 | 5.7% / liq $1,014,267 | 89.4% / liq $1,358,332 | - |
 | NFL | `F3igfF7ESQcsaSoC2cSS3cka3XJWJsBaLRR1wRqEG2RS` | CAUTION | 47 | 6723.4% / liq $0 | 6723.4% / liq $0 | - |
-| Fartcoin  | `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump` | SKIP | 58 | -0.4% / liq $3,869,825 | 1.8% / liq $3,889,325 | - |
