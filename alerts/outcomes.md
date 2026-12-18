@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-18 08:37 UTC
+# Outcomes (DEX Screener, free) - 2026-12-18 15:19 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,16 +6,18 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 7 | 7.8% | 3 |
 | CAUTION | 6h | 7 | 7.8% | 4 |
-| SKIP | 1h | 9 | -0.4% | 1 |
-| SKIP | 6h | 9 | 2.6% | 1 |
+| SKIP | 1h | 12 | -0.4% | 2 |
+| SKIP | 6h | 12 | 1.8% | 2 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| LENS | `7kmbkStkcxNRYfgWguwyYiAHtuM2mmcEXUJGUfCZcWMK` | SKIP | 53 | - | - | - |
-| SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 72 | - | - | - |
-| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 71 | - | - | - |
-| NOAF | `s3ufnforBeBgWNrFAqryvXo3aEvtMTxGYVktGEgpump` | SKIP | 60 | - | - | - |
-| Christmas | `GFZyznV81vevcPR4pV6vSaNCN2eTd6AKt4nZUis8NSNJ` | SKIP | 53 | - | - | - |
+| CASH | `CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH` | SKIP | 72 | - | - | - |
+| TENEO | `GaNKmUiCCXAfiZUaJF33P36ETAe78XQA4iMUAA7EqRMe` | SKIP | 53 | - | - | - |
+| LENS | `7kmbkStkcxNRYfgWguwyYiAHtuM2mmcEXUJGUfCZcWMK` | SKIP | 53 | -38.9% / liq $0 | -38.9% / liq $0 | - |
+| SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 72 | -1.0% / liq $2,282,051 | -1.0% / liq $2,282,051 | - |
+| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 71 | 1.2% / liq $3,920,249 | 1.2% / liq $3,920,249 | - |
+| NOAF | `s3ufnforBeBgWNrFAqryvXo3aEvtMTxGYVktGEgpump` | SKIP | 60 | 29.0% / liq $1,035,867 | 29.0% / liq $1,035,867 | - |
+| Christmas | `GFZyznV81vevcPR4pV6vSaNCN2eTd6AKt4nZUis8NSNJ` | SKIP | 53 | -58.4% / liq $0 | -58.4% / liq $0 | - |
 | JOB | `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump` | CAUTION | 48 | 7.8% / liq $171,574 | 7.8% / liq $171,574 | - |
 | Punch | `NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump` | CAUTION | 38 | 12.7% / liq $207,909 | 12.7% / liq $207,909 | - |
 | AgenC | `5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump` | CAUTION | 38 | 5.4% / liq $214,117 | 5.4% / liq $214,117 | - |
@@ -30,5 +32,3 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | USQR | `FCuRnHGymnLEhemtVm1P3wvLLz7PZEJPA6mA7D2jpump` | SKIP | 73 | 5.7% / liq $1,014,267 | 89.4% / liq $1,358,332 | - |
 | NFL | `F3igfF7ESQcsaSoC2cSS3cka3XJWJsBaLRR1wRqEG2RS` | CAUTION | 47 | 6723.4% / liq $0 | 6723.4% / liq $0 | - |
 | Fartcoin  | `9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump` | SKIP | 58 | -0.4% / liq $3,869,825 | 1.8% / liq $3,889,325 | - |
-| swarms | `74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump` | SKIP | 50 | 5.1% / liq $953,161 | 5.1% / liq $953,161 | - |
-| Christmas | `2GLjcE2i1KDHcYzse9HCAEGsdZapV1FK6dG5WNfZXJoc` | SKIP | 53 | -30.3% / liq $0 | -30.3% / liq $0 | - |
