@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:55:07",
+ "updated": "2026-12-19T20:46:00",
  "coins": [
   {
    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
@@ -28,14 +28,14 @@
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
    "ticker": "ZEC",
-   "risk": 73,
+   "risk": 72,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T02:06:09+00:00",
+   "scored_at": "2026-12-19T20:46:00+00:00",
    "path": "survivor"
   },
   {
@@ -64,20 +64,6 @@
    "path": "young"
   },
   {
-   "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
-   "ticker": "ODALL",
-   "risk": 73,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "authorities",
-    "rug-funder link",
-    "exit test"
-   ],
-   "scored_at": "2026-12-18T08:37:11+00:00",
-   "path": "young"
-  },
-  {
    "mint": "HLXUehknfBiMsQ74QJE9gvnzeKicdLCPgzftxwDdpump",
    "ticker": "DOF",
    "risk": 67,
@@ -100,30 +86,6 @@
    ],
    "scored_at": "2026-12-18T15:19:27+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "7kmbkStkcxNRYfgWguwyYiAHtuM2mmcEXUJGUfCZcWMK",
-   "ticker": "LENS",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-18T08:37:13+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "GFZyznV81vevcPR4pV6vSaNCN2eTd6AKt4nZUis8NSNJ",
-   "ticker": "Christmas",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-18T08:37:10+00:00",
-   "path": "young"
   },
   {
    "mint": "s3ufnforBeBgWNrFAqryvXo3aEvtMTxGYVktGEgpump",
@@ -292,7 +254,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T17:55:07+00:00",
+   "scored_at": "2026-12-19T20:45:52+00:00",
    "path": "survivor"
   },
   {
@@ -353,6 +315,30 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-19T17:55:06+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+   "ticker": "Pnut ",
+   "risk": 50,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-19T20:46:00+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "BY79DF8mCXVv2Ftga4AdbXMW9bd8VWTGUvBQ9e8HDEJk",
+   "ticker": "GEN",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-19T20:46:00+00:00",
    "path": "young"
   }
  ]
