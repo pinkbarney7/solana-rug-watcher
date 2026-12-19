@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:07:10",
+ "updated": "2026-12-19T07:48:25",
  "coins": [
   {
    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
@@ -22,7 +22,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-18T08:37:11+00:00",
+   "scored_at": "2026-12-19T07:48:24+00:00",
    "path": "survivor"
   },
   {
@@ -48,32 +48,20 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T02:06:09+00:00",
+   "scored_at": "2026-12-19T07:48:24+00:00",
    "path": "survivor"
   },
   {
    "mint": "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt",
    "ticker": "NOAH",
-   "risk": 48,
+   "risk": 39,
    "verdict": "CAUTION",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-18T02:27:30+00:00",
+   "scored_at": "2026-12-19T07:48:22+00:00",
    "path": "young"
-  },
-  {
-   "mint": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-   "ticker": "Fartcoin ",
-   "risk": 58,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-17T15:32:37+00:00",
-   "path": "survivor"
   },
   {
    "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
@@ -146,7 +134,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T02:06:09+00:00",
+   "scored_at": "2026-12-19T07:48:23+00:00",
    "path": "young"
   },
   {
@@ -291,19 +279,19 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T02:06:07+00:00",
+   "scored_at": "2026-12-19T07:48:25+00:00",
    "path": "young"
   },
   {
    "mint": "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump",
    "ticker": "USFF",
-   "risk": 68,
+   "risk": 59,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-18T23:12:00+00:00",
+   "scored_at": "2026-12-19T07:48:14+00:00",
    "path": "young"
   },
   {
@@ -370,13 +358,13 @@
   {
    "mint": "4zbwsvuVvWmPxDS86AdiGZYzffM7TwZ4KhhJ1Eu5pump",
    "ticker": "USFF",
-   "risk": 75,
+   "risk": 67,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T02:05:59+00:00",
+   "scored_at": "2026-12-19T07:48:23+00:00",
    "path": "young"
   },
   {
@@ -390,6 +378,18 @@
    ],
    "scored_at": "2026-12-19T02:06:08+00:00",
    "path": "young"
+  },
+  {
+   "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "ticker": "BIRB",
+   "risk": 57,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-19T07:48:25+00:00",
+   "path": "survivor"
   }
  ]
 }
