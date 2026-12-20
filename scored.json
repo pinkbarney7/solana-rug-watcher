@@ -6,16 +6,9 @@
 "risk": 72,
 "verdict": "SKIP"
 },
-"NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
-"ts": 1797623548.1586027,
-"liq": 303490.26,
-"holders": null,
-"risk": 38,
-"verdict": "CAUTION"
-},
 "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
-"ts": 1797792939.0144317,
-"liq": 4504473.28,
+"ts": 1797804229.228231,
+"liq": 4402234.8,
 "holders": null,
 "risk": 72,
 "verdict": "SKIP"
@@ -28,17 +21,17 @@
 "verdict": "SKIP"
 },
 "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": {
-"ts": 1797792939.0144336,
-"liq": 1092792.4100000001,
+"ts": 1797804229.228237,
+"liq": 1051919.02,
 "holders": null,
 "risk": 50,
 "verdict": "SKIP"
 },
 "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": {
-"ts": 1797702907.9586923,
-"liq": 4313540.18,
+"ts": 1797804229.2282393,
+"liq": 2559522.71,
 "holders": null,
-"risk": 59,
+"risk": 52,
 "verdict": "SKIP"
 },
 "5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt": {
@@ -62,16 +55,9 @@
 "risk": 67,
 "verdict": "SKIP"
 },
-"7UGwacLyugSgZfqFtmzsq6rAT8SCznJHw5szNujU17ws": {
-"ts": 1797623548.1586,
-"liq": 166783.29,
-"holders": null,
-"risk": 52,
-"verdict": "SKIP"
-},
 "FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump": {
-"ts": 1797792939.0144303,
-"liq": 346296.02,
+"ts": 1797804229.2282138,
+"liq": 354127.12,
 "holders": null,
 "risk": 62,
 "verdict": "SKIP"
@@ -182,11 +168,11 @@
 "verdict": "SKIP"
 },
 "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": {
-"ts": 1797792939.0144281,
-"liq": 177727.47,
+"ts": 1797804229.2282338,
+"liq": 150281.1,
 "holders": null,
-"risk": 52,
-"verdict": "SKIP"
+"risk": 41,
+"verdict": "CAUTION"
 },
 "9L7KdiwsMpXcYMxvgAh9DCR1sW5cLttdEYJAXpVJoZMJ": {
 "ts": 1797733281.7065935,
@@ -231,10 +217,24 @@
 "verdict": "SKIP"
 },
 "AwStzpr3uEzWuCPPnp1FwcS28E8GwAoQmwzJTbRBpump": {
-"ts": 1797792939.0144327,
-"liq": 655967.19,
+"ts": 1797804229.2282262,
+"liq": 654813.67,
 "holders": null,
 "risk": 75,
+"verdict": "SKIP"
+},
+"9bLvRoWFYFoQZMsTt3F9YfKcbgW5iJPeu2QYTaipGS8C": {
+"ts": 1797804229.2282214,
+"liq": 175613.39,
+"holders": null,
+"risk": 53,
+"verdict": "SKIP"
+},
+"7rKmRknEd6yNkTnVXtX9NRDXLi6MUup2fhKfTMki8U4E": {
+"ts": 1797804229.228242,
+"liq": 191530.23,
+"holders": null,
+"risk": 56,
 "verdict": "SKIP"
 }
 }

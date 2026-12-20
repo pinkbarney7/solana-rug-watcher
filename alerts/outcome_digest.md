@@ -1,5 +1,5 @@
 # Outcome digest (info/risk only, not advice)
-Updated 2026-12-20 18:55 UTC. Coins tracked: 19.
+Updated 2026-12-20 22:03 UTC. Coins tracked: 18.
 
 | verdict | horizon | n | dead (<$5k liq) | up vs first score |
 |---|---|---|---|---|
