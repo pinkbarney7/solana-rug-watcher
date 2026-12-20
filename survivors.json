@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-20T02:21:21",
+ "updated": "2026-12-20T08:25:53",
  "coins": [
-  {
-   "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-   "ticker": "Punch",
-   "risk": 38,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-18T19:51:24+00:00",
-   "path": "survivor"
-  },
   {
    "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
    "ticker": "jellyjelly",
@@ -76,30 +64,6 @@
    "path": "young"
   },
   {
-   "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
-   "ticker": "AgenC",
-   "risk": 38,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-18T15:19:27+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "s3ufnforBeBgWNrFAqryvXo3aEvtMTxGYVktGEgpump",
-   "ticker": "NOAF",
-   "risk": 60,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-18T15:19:28+00:00",
-   "path": "young"
-  },
-  {
    "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
    "ticker": "CASH",
    "risk": 72,
@@ -109,32 +73,8 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-20T02:21:11+00:00",
+   "scored_at": "2026-12-20T08:25:51+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "GaNKmUiCCXAfiZUaJF33P36ETAe78XQA4iMUAA7EqRMe",
-   "ticker": "TENEO",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-18T15:19:26+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "7UGwacLyugSgZfqFtmzsq6rAT8SCznJHw5szNujU17ws",
-   "ticker": "GUNGUN",
-   "risk": 52,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-18T19:51:25+00:00",
-   "path": "young"
   },
   {
    "mint": "FqMvLEgsfrorTsjYa73AZG3nQBBjyPfsnWyBG4npump",
@@ -254,7 +194,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-20T02:21:20+00:00",
+   "scored_at": "2026-12-20T08:25:52+00:00",
    "path": "survivor"
   },
   {
@@ -326,7 +266,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-20T02:21:19+00:00",
+   "scored_at": "2026-12-20T08:25:43+00:00",
    "path": "survivor"
   },
   {
@@ -380,13 +320,25 @@
   {
    "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
    "ticker": "INSTAR",
-   "risk": 55,
+   "risk": 49,
+   "verdict": "CAUTION",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-20T08:25:52+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump",
+   "ticker": "WAVE",
+   "risk": 58,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-20T02:21:21+00:00",
+   "scored_at": "2026-12-20T08:25:53+00:00",
    "path": "young"
   }
  ]
