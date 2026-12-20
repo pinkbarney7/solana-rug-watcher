@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:37:49",
+ "updated": "2026-12-20T02:21:21",
  "coins": [
   {
    "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
@@ -109,7 +109,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T23:37:49+00:00",
+   "scored_at": "2026-12-20T02:21:11+00:00",
    "path": "survivor"
   },
   {
@@ -254,7 +254,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T23:37:49+00:00",
+   "scored_at": "2026-12-20T02:21:20+00:00",
    "path": "survivor"
   },
   {
@@ -308,13 +308,13 @@
   {
    "mint": "4EaAQNk8PJxP3YYbFYxPkMgQas6W2uGMAHAmzNb8JbcC",
    "ticker": "GEMINI HEL",
-   "risk": 56,
+   "risk": 64,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T23:37:40+00:00",
+   "scored_at": "2026-12-20T02:21:20+00:00",
    "path": "young"
   },
   {
@@ -326,7 +326,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T23:37:48+00:00",
+   "scored_at": "2026-12-20T02:21:19+00:00",
    "path": "survivor"
   },
   {
@@ -351,6 +351,42 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-19T23:37:48+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "9L7KdiwsMpXcYMxvgAh9DCR1sW5cLttdEYJAXpVJoZMJ",
+   "ticker": "UGOS",
+   "risk": 59,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-20T02:21:21+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "3HMaYxGUaSJ7KzKDHmZGpjVmyzZ4MSJFeydTTAcyiy9k",
+   "ticker": "GUNGUN",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-20T02:21:21+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+   "ticker": "INSTAR",
+   "risk": 55,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-20T02:21:21+00:00",
    "path": "young"
   }
  ]
