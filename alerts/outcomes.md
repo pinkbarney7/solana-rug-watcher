@@ -1,19 +1,18 @@
-# Outcomes (DEX Screener, free) - 2026-12-20 08:25 UTC
+# Outcomes (DEX Screener, free) - 2026-12-20 14:45 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
 | verdict | horizon | n | median price chg | dead (liq<$1k or delisted) |
 |---|---|---|---|---|
-| CAUTION | 1h | 1 | -9.9% | 0 |
-| CAUTION | 6h | 1 | -4.1% | 0 |
-| CAUTION | 24h | 1 | -10.9% | 0 |
-| SKIP | 1h | 17 | 20.4% | 7 |
-| SKIP | 6h | 17 | 6.2% | 7 |
-| SKIP | 24h | 3 | 9.8% | 0 |
+| SKIP | 1h | 15 | 58.3% | 7 |
+| SKIP | 6h | 15 | 41.4% | 7 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| WAVE | `5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump` | SKIP | 58 | - | - | - |
+| PEPEMAS | `BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump` | SKIP | 64 | - | - | - |
+| GUNGUN | `CBzR3WMCkKdChVQn7pJKWRXZFJrSCWy7aenpBQrzgrLJ` | SKIP | 53 | - | - | - |
+| CSM | `Gs8Vv2qjGBNV5tb75ZZA8y8JrtoXrTdbEJaAZmsJfBaP` | SKIP | 53 | - | - | - |
+| WAVE | `5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump` | SKIP | 58 | -99.9% / liq $1,326 | -99.9% / liq $1,326 | - |
 | INSTAR | `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump` | SKIP | 55 | 84.3% / liq $71,297 | 84.3% / liq $71,297 | - |
 | UGOS | `9L7KdiwsMpXcYMxvgAh9DCR1sW5cLttdEYJAXpVJoZMJ` | SKIP | 59 | 77780.5% / liq $0 | 77780.5% / liq $0 | - |
 | GUNGUN | `3HMaYxGUaSJ7KzKDHmZGpjVmyzZ4MSJFeydTTAcyiy9k` | SKIP | 53 | 7500.9% / liq $0 | 7500.9% / liq $0 | - |
@@ -28,7 +27,3 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | 梁杰财 | `6TWSwrt6fcxAHu3evys2c9VHDxddEdxrr5zkxeL75jBy` | SKIP | 53 | -99.3% / liq $0 | -99.3% / liq $0 | - |
 | SPEED | `8yr5GZSwEhmPBCRxPig6gkN5w3EoqGf9TdwWTA7UAauc` | SKIP | 50 | 0.0% / liq $80,010 | 0.0% / liq $80,010 | - |
 | SuperGeorg | `85oXn2ySVdGwbSE2r9iyZDdM5xi6SM31rNSQc5pPQZLg` | SKIP | 53 | 6757.5% / liq $0 | 6757.5% / liq $0 | - |
-| BIRB | `G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG` | SKIP | 57 | 7.3% / liq $1,660,307 | 6.2% / liq $1,655,994 | 9.8% / liq $1,670,709 |
-| jellyjelly | `FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump` | SKIP | 53 | -2.8% / liq $4,383,048 | -7.9% / liq $4,253,221 | -67.0% / liq $2,566,179 |
-| DOF | `HLXUehknfBiMsQ74QJE9gvnzeKicdLCPgzftxwDdpump` | SKIP | 67 | 3.7% / liq $757,139 | 5.7% / liq $761,555 | 16.5% / liq $800,430 |
-| NOAH | `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt` | CAUTION | 39 | -9.9% / liq $129,760 | -4.1% / liq $131,514 | -10.9% / liq $130,211 |

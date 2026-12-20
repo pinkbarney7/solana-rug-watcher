@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:25:53",
+ "updated": "2026-12-20T14:45:01",
  "coins": [
   {
    "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
@@ -36,7 +36,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-19T17:55:06+00:00",
+   "scored_at": "2026-12-20T14:45:00+00:00",
    "path": "survivor"
   },
   {
@@ -101,67 +101,6 @@
    "path": "young"
   },
   {
-   "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
-   "ticker": "OPENAI",
-   "risk": 67,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "authorities",
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-19T02:07:10+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "F2SfpjbHtKMa5CV6epzgMkcG72onVPsfyk3uyzQdbYbs",
-   "ticker": "GEN",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-18T23:11:59+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "9uShinH4akNZ83hv6BrqYU1H51tf6bNct4Q68e5wdLWX",
-   "ticker": "ASTRA 6.3",
-   "risk": 59,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-18T23:11:59+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "3pphucRRMansPJAfaj181yE6uLynJDqCb5eumSnbmceY",
-   "ticker": "GEN",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-19T02:06:07+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump",
-   "ticker": "SI",
-   "risk": 59,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-19T02:06:08+00:00",
-   "path": "young"
-  },
-  {
    "mint": "4zbwsvuVvWmPxDS86AdiGZYzffM7TwZ4KhhJ1Eu5pump",
    "ticker": "USFF",
    "risk": 67,
@@ -174,18 +113,6 @@
    "path": "young"
   },
   {
-   "mint": "G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump",
-   "ticker": "CLANKER",
-   "risk": 45,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-19T02:06:08+00:00",
-   "path": "young"
-  },
-  {
    "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
    "ticker": "BIRB",
    "risk": 57,
@@ -194,7 +121,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-20T08:25:52+00:00",
+   "scored_at": "2026-12-20T14:45:00+00:00",
    "path": "survivor"
   },
   {
@@ -266,7 +193,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-20T08:25:43+00:00",
+   "scored_at": "2026-12-20T14:44:59+00:00",
    "path": "survivor"
   },
   {
@@ -320,13 +247,13 @@
   {
    "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
    "ticker": "INSTAR",
-   "risk": 49,
-   "verdict": "CAUTION",
+   "risk": 55,
+   "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-20T08:25:52+00:00",
+   "scored_at": "2026-12-20T14:44:51+00:00",
    "path": "young"
   },
   {
@@ -339,6 +266,42 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-20T08:25:53+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "CBzR3WMCkKdChVQn7pJKWRXZFJrSCWy7aenpBQrzgrLJ",
+   "ticker": "GUNGUN",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-20T14:45:01+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
+   "ticker": "PEPEMAS",
+   "risk": 64,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-20T14:45:01+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "Gs8Vv2qjGBNV5tb75ZZA8y8JrtoXrTdbEJaAZmsJfBaP",
+   "ticker": "CSM",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-20T14:45:01+00:00",
    "path": "young"
   }
  ]
