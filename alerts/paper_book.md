@@ -1,12 +1,14 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-21 07:15 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-21 16:57 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 94 | Open: 1 | Not opened (failed sell gate): 0
-Win rate 17% | avg return -34.9% | expectancy $-8.73 per $25 trade | total $-820.72
+Closed: 95 | Open: 2 | Not opened (failed sell gate): 0
+Win rate 17% | avg return -35.3% | expectancy $-8.81 per $25 trade | total $-837.34
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| INSTAR | [`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`](https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | scored_fast_scan | CAUTION | 2026-12-20 08:26 UTC | open | -17.7% |
+| SOLC | [`9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`](https://dexscreener.com/solana/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC) | scored_fast_scan | CAUTION | 2026-12-21 16:57 UTC | open | +0.0% |
+| MISANTHROPIC | [`BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`](https://pump.fun/coin/BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump) | scored_fast_scan | CAUTION | 2026-12-21 16:57 UTC | open | +0.0% |
+| INSTAR | [`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`](https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | scored_fast_scan | CAUTION | 2026-12-20 08:26 UTC | closed (stop -50%) | -66.5% |
 | CLANKER | [`G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`](https://pump.fun/coin/G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump) | scored_fast_scan | CAUTION | 2026-12-19 02:07 UTC | closed (stop -50%) | -98.8% |
 | BITCAT | [`AVUjnmRnizm2g6mZEzidDbkdKdNhJbcQu95eufbiurJh`](https://dexscreener.com/solana/AVUjnmRnizm2g6mZEzidDbkdKdNhJbcQu95eufbiurJh) | scored_fast_scan | CAUTION | 2026-12-18 02:28 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
 | BYTE | [`BEjY7UpzkHYdxihFbb39mZymWUJackgPPXeZbyZdK5bt`](https://dexscreener.com/solana/BEjY7UpzkHYdxihFbb39mZymWUJackgPPXeZbyZdK5bt) | scored_fast_scan | CAUTION | 2026-12-18 02:28 UTC | closed (pool dead/delisted (-100%)) | -100.0% |
@@ -54,5 +56,3 @@ Win rate 17% | avg return -34.9% | expectancy $-8.73 per $25 trade | total $-820
 | DCTY | [`9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump`](https://pump.fun/coin/9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump) | scored_fast_scan | CAUTION | 2026-11-25 04:56 UTC | closed (24h time exit) | +10.6% |
 | GROKIA | [`3cL47ohWa2HApLYKtqPsqkjaxJ6HLvT5Ri1KvWdXpump`](https://pump.fun/coin/3cL47ohWa2HApLYKtqPsqkjaxJ6HLvT5Ri1KvWdXpump) | scored_fast_scan | CAUTION | 2026-11-25 04:49 UTC | closed (stop -50%) | -50.3% |
 | Scamsem | [`5JWeGmA9z6yHd5F9P6B23A8wthho8BpZuDmQv5DfLoat`](https://dexscreener.com/solana/5JWeGmA9z6yHd5F9P6B23A8wthho8BpZuDmQv5DfLoat) | scored_fast_scan | CAUTION | 2026-11-24 12:54 UTC | closed (stop -50%) | -52.7% |
-| CATE | [`Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump`](https://pump.fun/coin/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump) | scored_fast_scan | CAUTION | 2026-11-24 12:54 UTC | closed (24h time exit) | -5.6% |
-| COPIUM | [`BAKsQrynzwadyACDMsg3J5R8a4CTvj1u7kEYyjq7pump`](https://pump.fun/coin/BAKsQrynzwadyACDMsg3J5R8a4CTvj1u7kEYyjq7pump) | scored_fast_scan | CAUTION | 2026-11-24 11:54 UTC | closed (stop -50%) | -66.7% |
