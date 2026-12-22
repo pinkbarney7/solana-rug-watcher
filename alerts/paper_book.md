@@ -1,12 +1,12 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-21 23:25 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-22 04:02 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
 Closed: 97 | Open: 1 | Not opened (failed sell gate): 0
 Win rate 18% | avg return -32.3% | expectancy $-8.09 per $25 trade | total $-784.36
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| BANTHROPIC | [`A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`](https://pump.fun/coin/A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump) | scored_fast_scan | CAUTION | 2026-12-21 23:25 UTC | open | +0.0% |
+| BANTHROPIC | [`A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`](https://pump.fun/coin/A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump) | scored_fast_scan | CAUTION | 2026-12-21 23:25 UTC | open | +37.2% |
 | SOLC | [`9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`](https://dexscreener.com/solana/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC) | scored_fast_scan | CAUTION | 2026-12-21 16:57 UTC | closed (take profit +100%) | +302.6% |
 | MISANTHROPIC | [`BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`](https://pump.fun/coin/BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump) | scored_fast_scan | CAUTION | 2026-12-21 16:57 UTC | closed (stop -50%) | -90.7% |
 | INSTAR | [`9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`](https://pump.fun/coin/9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump) | scored_fast_scan | CAUTION | 2026-12-20 08:26 UTC | closed (stop -50%) | -66.5% |
