@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:07:40",
+ "updated": "2026-12-22T23:00:37",
  "coins": [
   {
    "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
@@ -23,20 +23,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T18:07:37+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
-   "ticker": "CASH",
-   "risk": 72,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "authorities",
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-21T07:15:36+00:00",
+   "scored_at": "2026-12-22T22:59:32+00:00",
    "path": "survivor"
   },
   {
@@ -60,20 +47,8 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-21T16:56:45+00:00",
+   "scored_at": "2026-12-22T23:00:37+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-   "ticker": "INSTAR",
-   "risk": 41,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-21T07:15:26+00:00",
-   "path": "young"
   },
   {
    "mint": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
@@ -85,18 +60,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-22T18:07:35+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "9JcW3NPQHd51KQhEf3RapkiLQ8aCY4UFbyfpPm1if7Er",
-   "ticker": "NoahAI",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-21T07:15:34+00:00",
    "path": "young"
   },
   {
@@ -144,7 +107,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T18:07:37+00:00",
+   "scored_at": "2026-12-22T22:59:23+00:00",
    "path": "young"
   },
   {
@@ -181,7 +144,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T04:02:54+00:00",
+   "scored_at": "2026-12-22T22:59:33+00:00",
    "path": "survivor"
   },
   {
@@ -199,13 +162,13 @@
   {
    "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
    "ticker": "Pilly",
-   "risk": 56,
+   "risk": 59,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T18:07:36+00:00",
+   "scored_at": "2026-12-22T22:59:34+00:00",
    "path": "young"
   },
   {
@@ -218,6 +181,54 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-22T18:07:27+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump",
+   "ticker": "USQR",
+   "risk": 71,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-22T22:59:31+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "4Sej4MZ6oVncxSpPVopytpuuNEq7FR3weDdgDVhL4Tyr",
+   "ticker": "\u5584\u7ef5\u7ef5",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-22T22:59:34+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "FVVtqULtiTtjcDQk9q39KFV5UZAYBHzWFi36aTy51sK6",
+   "ticker": "CSM",
+   "risk": 56,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-22T22:59:32+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "7LsdmHaDukkQzYT9GrzGS2RmJEVdNGRqgErbCFVDpump",
+   "ticker": "USFF",
+   "risk": 75,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-22T22:59:33+00:00",
    "path": "young"
   }
  ]
