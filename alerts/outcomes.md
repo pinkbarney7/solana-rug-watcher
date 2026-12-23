@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-23 16:57 UTC
+# Outcomes (DEX Screener, free) - 2026-12-23 21:47 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,15 +6,17 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 1 | 21.8% | 0 |
 | CAUTION | 6h | 1 | 21.8% | 0 |
-| SKIP | 1h | 14 | 0.9% | 5 |
-| SKIP | 6h | 14 | 1.6% | 5 |
+| SKIP | 1h | 16 | 1.6% | 5 |
+| SKIP | 6h | 12 | 4.0% | 4 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 72 | - | - | - |
-| CSM | `8vG55fhwuCGBqispqcWjs4BA63SjfzNtv9emBZwkFKWB` | SKIP | 53 | - | - | - |
-| Qavvi | `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump` | SKIP | 55 | - | - | - |
-| GTFS | `vUPTX3M6BrTcmAifsLPd84t84VnUC7U44WuutFPpump` | SKIP | 60 | - | - | - |
+| CASH | `HvnwzNqGPmUL81YvzgCZZmWuRNpBUQNCmJTxVkgEaonm` | SKIP | 56 | - | - | - |
+| Pilly | `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump` | SKIP | 50 | - | - | - |
+| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 72 | 1.9% / liq $4,686,307 | - | - |
+| CSM | `8vG55fhwuCGBqispqcWjs4BA63SjfzNtv9emBZwkFKWB` | SKIP | 53 | -82.1% / liq $0 | - | - |
+| Qavvi | `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump` | SKIP | 55 | -39.8% / liq $49,363 | - | - |
+| GTFS | `vUPTX3M6BrTcmAifsLPd84t84VnUC7U44WuutFPpump` | SKIP | 60 | 13.5% / liq $834,745 | - | - |
 | CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | SKIP | 51 | 1.6% / liq $466,345 | 1.6% / liq $466,345 | - |
 | KIMCHI | `7dcyUNeUxKscCbr7i5WmF76jaYN3KHwWW3yeUCpFFjbA` | SKIP | 53 | 5871.9% / liq $0 | 5871.9% / liq $0 | - |
 | GRIFFAIN | `KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP` | SKIP | 45 | -13.8% / liq $1,089,043 | -13.8% / liq $1,089,043 | - |
@@ -28,5 +30,3 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | USFF | `7LsdmHaDukkQzYT9GrzGS2RmJEVdNGRqgErbCFVDpump` | SKIP | 75 | -1.4% / liq $693,948 | 4.0% / liq $713,810 | - |
 | CSM | `FVVtqULtiTtjcDQk9q39KFV5UZAYBHzWFi36aTy51sK6` | SKIP | 56 | -80.8% / liq $0 | -80.8% / liq $0 | - |
 | USQR | `SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump` | SKIP | 71 | 5.3% / liq $887,007 | 23.4% / liq $961,655 | - |
-| Cheese | `5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump` | SKIP | 50 | -33.5% / liq $50,183 | -32.5% / liq $49,585 | - |
-| FIGHT | `7eCzctjCWWEN8UwZ2WvjPubYqu59BnGNXETCnJee2TrB` | SKIP | 64 | -99.6% / liq $0 | -99.6% / liq $0 | - |

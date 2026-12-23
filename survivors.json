@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:57:41",
+ "updated": "2026-12-23T21:47:25",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -35,7 +35,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-23T03:06:24+00:00",
+   "scored_at": "2026-12-23T21:47:25+00:00",
    "path": "survivor"
   },
   {
@@ -65,13 +65,13 @@
   {
    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
    "ticker": "SOLC",
-   "risk": 41,
+   "risk": 38,
    "verdict": "CAUTION",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-23T16:56:30+00:00",
+   "scored_at": "2026-12-23T21:46:22+00:00",
    "path": "young"
   },
   {
@@ -83,7 +83,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-23T16:57:41+00:00",
+   "scored_at": "2026-12-23T21:46:24+00:00",
    "path": "survivor"
   },
   {
@@ -96,7 +96,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-23T16:56:40+00:00",
+   "scored_at": "2026-12-23T21:46:23+00:00",
    "path": "survivor"
   },
   {
@@ -114,13 +114,13 @@
   {
    "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
    "ticker": "Pilly",
-   "risk": 59,
+   "risk": 50,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T22:59:34+00:00",
+   "scored_at": "2026-12-23T21:46:21+00:00",
    "path": "young"
   },
   {
@@ -138,13 +138,13 @@
   {
    "mint": "SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump",
    "ticker": "USQR",
-   "risk": 62,
+   "risk": 60,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-23T16:56:39+00:00",
+   "scored_at": "2026-12-23T21:46:13+00:00",
    "path": "young"
   },
   {
@@ -252,7 +252,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-23T16:56:30+00:00",
+   "scored_at": "2026-12-23T21:46:23+00:00",
    "path": "young"
   },
   {
@@ -270,13 +270,25 @@
   {
    "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
    "ticker": "Qavvi",
-   "risk": 55,
+   "risk": 52,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-23T16:56:38+00:00",
+   "scored_at": "2026-12-23T21:46:23+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "HvnwzNqGPmUL81YvzgCZZmWuRNpBUQNCmJTxVkgEaonm",
+   "ticker": "CASH",
+   "risk": 56,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-23T21:46:22+00:00",
    "path": "young"
   }
  ]
