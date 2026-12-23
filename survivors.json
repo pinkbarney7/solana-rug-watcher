@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:00:37",
+ "updated": "2026-12-23T03:06:24",
  "coins": [
   {
    "mint": "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump",
@@ -23,7 +23,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T22:59:32+00:00",
+   "scored_at": "2026-12-23T03:05:21+00:00",
    "path": "survivor"
   },
   {
@@ -47,7 +47,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T23:00:37+00:00",
+   "scored_at": "2026-12-23T03:06:24+00:00",
    "path": "survivor"
   },
   {
@@ -107,7 +107,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T22:59:23+00:00",
+   "scored_at": "2026-12-23T03:05:23+00:00",
    "path": "young"
   },
   {
@@ -144,7 +144,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T22:59:33+00:00",
+   "scored_at": "2026-12-23T03:05:22+00:00",
    "path": "survivor"
   },
   {
@@ -186,13 +186,13 @@
   {
    "mint": "SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump",
    "ticker": "USQR",
-   "risk": 71,
+   "risk": 60,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T22:59:31+00:00",
+   "scored_at": "2026-12-23T03:05:12+00:00",
    "path": "young"
   },
   {
@@ -228,7 +228,43 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-22T22:59:33+00:00",
+   "scored_at": "2026-12-23T03:05:23+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "F2XVmVrn4xy4vTemvzVjzLxG2EJWjVfrCQRbf9WfEqRj",
+   "ticker": "QUANTAPAWS",
+   "risk": 52,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-23T03:05:21+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "47MpD2CfEZEmJESzkrAmtGi74ieuWC96o1hRRbTDpump",
+   "ticker": "USFF",
+   "risk": 69,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-23T03:05:22+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler",
+   "ticker": "Grinch",
+   "risk": 56,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-23T03:05:21+00:00",
    "path": "young"
   }
  ]
