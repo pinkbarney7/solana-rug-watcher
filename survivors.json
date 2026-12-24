@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:01:17",
+ "updated": "2026-12-24T08:19:40",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -11,19 +11,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-24T02:00:14+00:00",
-   "path": "survivor"
-  },
-  {
-   "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
-   "ticker": "BIRB",
-   "risk": 57,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-22T18:07:36+00:00",
+   "scored_at": "2026-12-24T08:19:40+00:00",
    "path": "survivor"
   },
   {
@@ -37,30 +25,6 @@
    ],
    "scored_at": "2026-12-23T21:47:25+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
-   "ticker": "Cheese",
-   "risk": 50,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-22T18:07:35+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump",
-   "ticker": "BANTHROPIC",
-   "risk": 46,
-   "verdict": "CAUTION",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-22T18:07:37+00:00",
-   "path": "young"
   },
   {
    "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
@@ -96,7 +60,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-24T02:00:12+00:00",
+   "scored_at": "2026-12-24T08:19:30+00:00",
    "path": "survivor"
   },
   {
@@ -112,18 +76,6 @@
    "path": "young"
   },
   {
-   "mint": "7eCzctjCWWEN8UwZ2WvjPubYqu59BnGNXETCnJee2TrB",
-   "ticker": "FIGHT",
-   "risk": 64,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-22T18:07:27+00:00",
-   "path": "young"
-  },
-  {
    "mint": "SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump",
    "ticker": "USQR",
    "risk": 60,
@@ -132,7 +84,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-24T02:00:14+00:00",
+   "scored_at": "2026-12-24T08:19:40+00:00",
    "path": "young"
   },
   {
@@ -258,13 +210,13 @@
   {
    "mint": "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump",
    "ticker": "Qavvi",
-   "risk": 45,
+   "risk": 41,
    "verdict": "CAUTION",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-24T02:00:13+00:00",
+   "scored_at": "2026-12-24T08:19:39+00:00",
    "path": "young"
   },
   {
@@ -325,6 +277,30 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-24T02:00:03+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG",
+   "ticker": "BIRB",
+   "risk": 57,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-24T08:19:39+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo",
+   "ticker": "CHRISTMAS",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-24T08:19:40+00:00",
    "path": "young"
   }
  ]
