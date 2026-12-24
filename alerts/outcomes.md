@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-24 08:19 UTC
+# Outcomes (DEX Screener, free) - 2026-12-24 15:47 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,14 +6,16 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 1 | -20.9% | 0 |
 | CAUTION | 6h | 1 | -20.9% | 0 |
-| SKIP | 1h | 12 | 1.9% | 4 |
-| SKIP | 6h | 12 | 19.6% | 4 |
+| SKIP | 1h | 12 | 7.1% | 4 |
+| SKIP | 6h | 12 | 7.5% | 4 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| USQR | `SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump` | SKIP | 60 | - | - | - |
-| CHRISTMAS | `ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo` | SKIP | 53 | - | - | - |
-| BIRB | `G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG` | SKIP | 57 | - | - | - |
+| JUNE | `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump` | SKIP | 62 | - | - | - |
+| QSOLC | `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump` | SKIP | 55 | - | - | - |
+| USQR | `SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump` | SKIP | 60 | 7.1% / liq $1,158,443 | 7.1% / liq $1,158,443 | - |
+| CHRISTMAS | `ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo` | SKIP | 53 | -46.7% / liq $0 | -46.7% / liq $0 | - |
+| BIRB | `G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG` | SKIP | 57 | 7.5% / liq $1,742,484 | 7.5% / liq $1,742,484 | - |
 | 67 | `9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump` | CAUTION | 38 | -20.9% / liq $205,388 | -20.9% / liq $205,388 | - |
 | FCR | `4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump` | SKIP | 69 | 20.4% / liq $1,101,464 | 20.4% / liq $1,101,464 | - |
 | DGAi | `4LqNLLLGtCcQmKPYAFTvLFj3YWSvT7mMiFEqdm7aQdvf` | SKIP | 53 | 5940.2% / liq $0 | 5940.2% / liq $0 | - |
@@ -24,6 +26,3 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | CSM | `8vG55fhwuCGBqispqcWjs4BA63SjfzNtv9emBZwkFKWB` | SKIP | 53 | -82.1% / liq $0 | -82.1% / liq $0 | - |
 | Qavvi | `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump` | SKIP | 55 | -39.8% / liq $49,363 | -29.5% / liq $53,877 | - |
 | GTFS | `vUPTX3M6BrTcmAifsLPd84t84VnUC7U44WuutFPpump` | SKIP | 60 | 13.5% / liq $834,745 | 26.2% / liq $883,091 | - |
-| CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | SKIP | 51 | 1.6% / liq $466,345 | 1.6% / liq $466,345 | - |
-| KIMCHI | `7dcyUNeUxKscCbr7i5WmF76jaYN3KHwWW3yeUCpFFjbA` | SKIP | 53 | 5871.9% / liq $0 | 5871.9% / liq $0 | - |
-| GRIFFAIN | `KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP` | SKIP | 45 | -13.8% / liq $1,089,043 | -13.8% / liq $1,089,043 | - |

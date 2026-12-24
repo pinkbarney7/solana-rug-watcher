@@ -1,13 +1,13 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-24 08:20 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-24 15:47 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
 Closed: 98 | Open: 2 | Not opened (failed sell gate): 0
 Win rate 17% | avg return -32.7% | expectancy $-8.18 per $25 trade | total $-801.33
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| Qavvi | [`F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`](https://pump.fun/coin/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump) | scored_fast_scan | CAUTION | 2026-12-24 02:01 UTC | open | -4.6% |
-| 67 | [`9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump`](https://pump.fun/coin/9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump) | scored_fast_scan | CAUTION | 2026-12-24 02:01 UTC | open | -20.1% |
+| Qavvi | [`F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`](https://pump.fun/coin/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump) | scored_fast_scan | CAUTION | 2026-12-24 02:01 UTC | open | -35.6% |
+| 67 | [`9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump`](https://pump.fun/coin/9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump) | scored_fast_scan | CAUTION | 2026-12-24 02:01 UTC | open | -13.4% |
 | BANTHROPIC | [`A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`](https://pump.fun/coin/A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump) | scored_fast_scan | CAUTION | 2026-12-21 23:25 UTC | closed (stop -50%) | -67.9% |
 | SOLC | [`9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`](https://dexscreener.com/solana/9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC) | scored_fast_scan | CAUTION | 2026-12-21 16:57 UTC | closed (take profit +100%) | +302.6% |
 | MISANTHROPIC | [`BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`](https://pump.fun/coin/BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump) | scored_fast_scan | CAUTION | 2026-12-21 16:57 UTC | closed (stop -50%) | -90.7% |
