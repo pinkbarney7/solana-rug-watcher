@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-24 15:47 UTC
+# Outcomes (DEX Screener, free) - 2026-12-24 20:55 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,13 +6,15 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 1 | -20.9% | 0 |
 | CAUTION | 6h | 1 | -20.9% | 0 |
-| SKIP | 1h | 12 | 7.1% | 4 |
-| SKIP | 6h | 12 | 7.5% | 4 |
+| SKIP | 1h | 10 | 7.1% | 3 |
+| SKIP | 6h | 8 | 19.6% | 3 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| JUNE | `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump` | SKIP | 62 | - | - | - |
-| QSOLC | `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump` | SKIP | 55 | - | - | - |
+| USFF | `7ZgW77wgXpmoTMD2eovyQnVwwDP7jDQJMgH8uambSFuz` | SKIP | 56 | - | - | - |
+| CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | SKIP | 45 | - | - | - |
+| JUNE | `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump` | SKIP | 62 | -99.9% / liq $1,970 | - | - |
+| QSOLC | `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump` | SKIP | 55 | -5.5% / liq $82,782 | - | - |
 | USQR | `SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump` | SKIP | 60 | 7.1% / liq $1,158,443 | 7.1% / liq $1,158,443 | - |
 | CHRISTMAS | `ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo` | SKIP | 53 | -46.7% / liq $0 | -46.7% / liq $0 | - |
 | BIRB | `G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG` | SKIP | 57 | 7.5% / liq $1,742,484 | 7.5% / liq $1,742,484 | - |
@@ -22,7 +24,3 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | FCR | `uFXk2XvXtxjL57E18dLQhkVHUKEKdNYMDw9WTqtpump` | SKIP | 71 | -91.2% / liq $168,945 | -91.2% / liq $168,945 | - |
 | CASH | `HvnwzNqGPmUL81YvzgCZZmWuRNpBUQNCmJTxVkgEaonm` | SKIP | 56 | 5319.4% / liq $0 | 5319.4% / liq $0 | - |
 | Pilly | `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump` | SKIP | 50 | 1.1% / liq $83,101 | 19.6% / liq $93,420 | - |
-| ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 72 | 1.9% / liq $4,686,307 | 1.4% / liq $4,692,882 | - |
-| CSM | `8vG55fhwuCGBqispqcWjs4BA63SjfzNtv9emBZwkFKWB` | SKIP | 53 | -82.1% / liq $0 | -82.1% / liq $0 | - |
-| Qavvi | `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump` | SKIP | 55 | -39.8% / liq $49,363 | -29.5% / liq $53,877 | - |
-| GTFS | `vUPTX3M6BrTcmAifsLPd84t84VnUC7U44WuutFPpump` | SKIP | 60 | 13.5% / liq $834,745 | 26.2% / liq $883,091 | - |
