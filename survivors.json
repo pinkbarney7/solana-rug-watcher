@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:01:32",
+ "updated": "2026-12-25T07:29:56",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -60,7 +60,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-25T01:01:31+00:00",
+   "scored_at": "2026-12-25T07:29:56+00:00",
    "path": "survivor"
   },
   {
@@ -108,7 +108,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-24T20:55:29+00:00",
+   "scored_at": "2026-12-25T07:29:55+00:00",
    "path": "survivor"
   },
   {
@@ -121,18 +121,6 @@
     "rug-funder link"
    ],
    "scored_at": "2026-12-23T21:46:23+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "8vG55fhwuCGBqispqcWjs4BA63SjfzNtv9emBZwkFKWB",
-   "ticker": "CSM",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-23T16:56:40+00:00",
    "path": "young"
   },
   {
@@ -216,7 +204,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-25T01:01:32+00:00",
+   "scored_at": "2026-12-25T07:29:56+00:00",
    "path": "survivor"
   },
   {
@@ -270,13 +258,25 @@
   {
    "mint": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
    "ticker": "ZECT",
-   "risk": 58,
+   "risk": 54,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-25T01:01:32+00:00",
+   "scored_at": "2026-12-25T07:29:47+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "CpTNhLKHTc7c8E23PAD5yQXWHDRkauFNQ2VjwUnquKHF",
+   "ticker": "Christmas",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-25T07:29:55+00:00",
    "path": "young"
   }
  ]
