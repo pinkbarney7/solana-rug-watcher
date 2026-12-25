@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:02:07",
+ "updated": "2026-12-25T20:28:59",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -24,20 +24,8 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-25T15:01:54+00:00",
+   "scored_at": "2026-12-25T20:28:58+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump",
-   "ticker": "USQR",
-   "risk": 60,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-24T08:19:40+00:00",
-   "path": "young"
   },
   {
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
@@ -48,7 +36,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-25T07:29:55+00:00",
+   "scored_at": "2026-12-25T20:28:59+00:00",
    "path": "survivor"
   },
   {
@@ -72,20 +60,8 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-25T15:02:04+00:00",
+   "scored_at": "2026-12-25T20:28:59+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo",
-   "ticker": "CHRISTMAS",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-24T08:19:40+00:00",
-   "path": "young"
   },
   {
    "mint": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
@@ -198,13 +174,25 @@
   {
    "mint": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
    "ticker": "HELP",
-   "risk": 65,
+   "risk": 64,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-25T15:02:04+00:00",
+   "scored_at": "2026-12-25T20:28:50+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+   "ticker": "SANT",
+   "risk": 59,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-25T20:28:59+00:00",
    "path": "young"
   }
  ]
