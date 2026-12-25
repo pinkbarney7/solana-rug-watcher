@@ -1,4 +1,4 @@
-# Outcomes (DEX Screener, free) - 2026-12-25 07:29 UTC
+# Outcomes (DEX Screener, free) - 2026-12-25 15:02 UTC
 
 Price/liquidity change after first score. Info only; a low risk score means fewer red flags, not safe.
 
@@ -6,12 +6,17 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 |---|---|---|---|---|
 | CAUTION | 1h | 1 | -20.8% | 0 |
 | CAUTION | 6h | 1 | -20.8% | 0 |
-| SKIP | 1h | 10 | 1.6% | 2 |
-| SKIP | 6h | 10 | 2.3% | 2 |
+| SKIP | 1h | 8 | 1.6% | 2 |
+| SKIP | 6h | 8 | 2.3% | 2 |
 
 | ticker | CA | verdict | risk | 1h | 6h | 24h |
 |---|---|---|---|---|---|---|
-| Christmas | `CpTNhLKHTc7c8E23PAD5yQXWHDRkauFNQ2VjwUnquKHF` | SKIP | 53 | - | - | - |
+| jellyjelly | `FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump` | SKIP | 49 | - | - | - |
+| DSI | `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump` | CAUTION | 49 | - | - | - |
+| HELP | `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG` | SKIP | 65 | - | - | - |
+| BOO | `7nbFtSEDUbkaw6skA81AVejNoztteH6nfuak6xmW7CDM` | SKIP | 53 | - | - | - |
+| JESUS | `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump` | CAUTION | 45 | - | - | - |
+| Christmas | `CpTNhLKHTc7c8E23PAD5yQXWHDRkauFNQ2VjwUnquKHF` | SKIP | 53 | 7766.9% / liq $2 | 7766.9% / liq $2 | - |
 | ZECT | `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump` | SKIP | 58 | 11.4% / liq $58,264 | 11.4% / liq $58,264 | - |
 | SPCX | `SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb` | SKIP | 72 | -0.4% / liq $2,241,692 | -0.4% / liq $2,241,692 | - |
 | ZEC | `A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS` | SKIP | 72 | -0.2% / liq $5,243,802 | -0.2% / liq $5,243,802 | - |
@@ -20,6 +25,3 @@ Price/liquidity change after first score. Info only; a low risk score means fewe
 | CLAUDIA | `2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM` | SKIP | 45 | 1.6% / liq $438,225 | 2.3% / liq $440,442 | - |
 | JUNE | `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump` | SKIP | 62 | -99.9% / liq $1,970 | -99.8% / liq $2,644 | - |
 | QSOLC | `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump` | SKIP | 55 | -5.5% / liq $82,782 | -78.0% / liq $31,933 | - |
-| USQR | `SQhKHvJ1jHjcv5VwifMGvGWHkrPdhAxcB9pkJSApump` | SKIP | 60 | 7.1% / liq $1,158,443 | 7.1% / liq $1,158,443 | - |
-| CHRISTMAS | `ABsex9ZDgkCfn5Jas9okgBHYBErpVHsVUDhoV7udvxQo` | SKIP | 53 | -46.7% / liq $0 | -46.7% / liq $0 | - |
-| BIRB | `G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG` | SKIP | 57 | 7.5% / liq $1,742,484 | 7.5% / liq $1,742,484 | - |
