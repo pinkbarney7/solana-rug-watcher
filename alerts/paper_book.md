@@ -1,13 +1,14 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-26 00:24 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-26 06:25 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
-Closed: 101 | Open: 2 | Not opened (failed sell gate): 0
-Win rate 17% | avg return -33.1% | expectancy $-8.28 per $25 trade | total $-836.41
+Closed: 103 | Open: 1 | Not opened (failed sell gate): 0
+Win rate 17% | avg return -33.8% | expectancy $-8.46 per $25 trade | total $-871.60
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| JESUS | [`8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`](https://pump.fun/coin/8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | open | -19.8% |
-| ZECT | [`699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`](https://pump.fun/coin/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | open | -34.3% |
+| $1 | [`GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump`](https://pump.fun/coin/GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump) | scored_fast_scan | CAUTION | 2026-12-26 06:25 UTC | open | +0.0% |
+| JESUS | [`8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`](https://pump.fun/coin/8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | closed (stop -50%) | -73.0% |
+| ZECT | [`699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`](https://pump.fun/coin/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | closed (stop -50%) | -67.8% |
 | DSI | [`3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`](https://pump.fun/coin/3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | closed (stop -50%) | -99.5% |
 | Qavvi | [`F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`](https://pump.fun/coin/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump) | scored_fast_scan | CAUTION | 2026-12-24 02:01 UTC | closed (24h time exit) | -28.9% |
 | 67 | [`9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump`](https://pump.fun/coin/9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump) | scored_fast_scan | CAUTION | 2026-12-24 02:01 UTC | closed (24h time exit) | -11.9% |
@@ -55,4 +56,3 @@ Win rate 17% | avg return -33.1% | expectancy $-8.28 per $25 trade | total $-836
 | baton | [`Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump`](https://pump.fun/coin/Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump) | scored_fast_scan | CAUTION | 2026-11-27 11:24 UTC | closed (24h time exit) | -7.9% |
 | Snowball | [`9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`](https://pump.fun/coin/9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump) | scored_fast_scan | CAUTION | 2026-11-27 09:38 UTC | closed (stop -50%) | -56.9% |
 | Rizzmas | [`85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`](https://dexscreener.com/solana/85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg) | scored_fast_scan | CAUTION | 2026-11-27 03:36 UTC | closed (24h time exit) | -7.7% |
-| MOODENG | [`ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY`](https://dexscreener.com/solana/ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY) | scored_fast_scan | CAUTION | 2026-11-26 05:40 UTC | closed (24h time exit) | -1.8% |
