@@ -1,13 +1,13 @@
 # Paper book - SIMULATION ONLY, not advice, no real trades
-Updated 2026-12-25 20:29 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
+Updated 2026-12-26 00:24 UTC. Rules: $25 simulated entry at the DEX Screener price when a non-SKIP alert passes the Jupiter $25 sell-back gate; exit at +100%, -50%, or 24h, checked every run (~10 min), so real fills would differ (slippage, fees, gaps past the stop). Dead pool = -100%.
 
 Closed: 101 | Open: 2 | Not opened (failed sell gate): 0
 Win rate 17% | avg return -33.1% | expectancy $-8.28 per $25 trade | total $-836.41
 
 | ticker | CA | type | verdict | opened | status | return |
 |---|---|---|---|---|---|---|
-| JESUS | [`8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`](https://pump.fun/coin/8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | open | -32.1% |
-| ZECT | [`699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`](https://pump.fun/coin/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | open | -34.4% |
+| JESUS | [`8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`](https://pump.fun/coin/8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | open | -19.8% |
+| ZECT | [`699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`](https://pump.fun/coin/699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | open | -34.3% |
 | DSI | [`3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`](https://pump.fun/coin/3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump) | scored_fast_scan | CAUTION | 2026-12-25 15:02 UTC | closed (stop -50%) | -99.5% |
 | Qavvi | [`F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`](https://pump.fun/coin/F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump) | scored_fast_scan | CAUTION | 2026-12-24 02:01 UTC | closed (24h time exit) | -28.9% |
 | 67 | [`9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump`](https://pump.fun/coin/9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump) | scored_fast_scan | CAUTION | 2026-12-24 02:01 UTC | closed (24h time exit) | -11.9% |
