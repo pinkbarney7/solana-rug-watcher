@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:13:42",
+ "updated": "2026-12-27T22:56:03",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -11,7 +11,7 @@
     "authorities",
     "rug-funder link"
    ],
-   "scored_at": "2026-12-27T19:13:42+00:00",
+   "scored_at": "2026-12-27T22:56:03+00:00",
    "path": "survivor"
   },
   {
@@ -251,7 +251,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-27T19:13:41+00:00",
+   "scored_at": "2026-12-27T22:55:46+00:00",
    "path": "survivor"
   },
   {
@@ -302,6 +302,30 @@
    ],
    "scored_at": "2026-12-27T19:13:33+00:00",
    "path": "survivor"
+  },
+  {
+   "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
+   "ticker": "TROLL",
+   "risk": 55,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-27T22:55:55+00:00",
+   "path": "survivor"
+  },
+  {
+   "mint": "H5TiwHdDsGDGniFHUpfpDDiYqnim2xzeAWcL6BmksUxL",
+   "ticker": "U.S.CUBA",
+   "risk": 53,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-27T22:55:54+00:00",
+   "path": "young"
   }
  ]
 }
