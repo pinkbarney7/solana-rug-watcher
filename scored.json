@@ -21,18 +21,11 @@
 "verdict": "SKIP"
 },
 "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
-"ts": 1798230539.820386,
-"liq": 804589.92,
+"ts": 1798334777.1873987,
+"liq": 773651.13,
 "holders": null,
 "risk": 45,
 "verdict": "SKIP"
-},
-"F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
-"ts": 1798160492.97479,
-"liq": 98281.64,
-"holders": null,
-"risk": 38,
-"verdict": "CAUTION"
 },
 "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
 "ts": 1798210927.806447,
@@ -70,8 +63,8 @@
 "verdict": "CAUTION"
 },
 "FeR8VBqNRSUD5NtXAj2n3j1dAHkZHfyDktKuLXD4pump": {
-"ts": 1798210927.8064456,
-"liq": 2631496.51,
+"ts": 1798334777.1873896,
+"liq": 2581848.87,
 "holders": null,
 "risk": 49,
 "verdict": "SKIP"
@@ -140,10 +133,10 @@
 "verdict": "SKIP"
 },
 "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump": {
-"ts": 1798322716.1950924,
-"liq": 374031.96,
+"ts": 1798334777.1873949,
+"liq": 347469.66000000003,
 "holders": null,
-"risk": 49,
+"risk": 45,
 "verdict": "SKIP"
 },
 "DHXA8CBnHD5w5t5UjiaJNZsLBX37ae3trhp6DMTqtxMX": {
@@ -161,8 +154,8 @@
 "verdict": "SKIP"
 },
 "7XgKeax3riJM36uhdyZgmGd6HL1PjVpz6Eoj2DKspump": {
-"ts": 1798322716.195091,
-"liq": 1303613.27,
+"ts": 1798334777.1873925,
+"liq": 1106223.92,
 "holders": null,
 "risk": 69,
 "verdict": "SKIP"
@@ -175,10 +168,10 @@
 "verdict": "SKIP"
 },
 "Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump": {
-"ts": 1798322716.1950939,
-"liq": 1222772.97,
+"ts": 1798334777.1874,
+"liq": 1251604.5,
 "holders": null,
-"risk": 62,
+"risk": 60,
 "verdict": "SKIP"
 },
 "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": {
@@ -203,10 +196,24 @@
 "verdict": "SKIP"
 },
 "FYXEJgKPg1FByQ6nkbsbfL9ePgZWqzkfeRjguFzBHQbZ": {
-"ts": 1798322716.1950893,
-"liq": 130688.89,
+"ts": 1798334777.1874015,
+"liq": 130916.32,
 "holders": null,
 "risk": 75,
+"verdict": "SKIP"
+},
+"dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump": {
+"ts": 1798334777.187385,
+"liq": 60591.31,
+"holders": null,
+"risk": 55,
+"verdict": "SKIP"
+},
+"SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump": {
+"ts": 1798334777.1873968,
+"liq": 836948.0499999999,
+"holders": null,
+"risk": 67,
 "verdict": "SKIP"
 }
 }

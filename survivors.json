@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:05:16",
+ "updated": "2026-12-27T01:26:17",
  "coins": [
   {
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
@@ -36,7 +36,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-25T20:28:59+00:00",
+   "scored_at": "2026-12-27T01:26:16+00:00",
    "path": "survivor"
   },
   {
@@ -72,7 +72,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-25T15:02:05+00:00",
+   "scored_at": "2026-12-27T01:26:14+00:00",
    "path": "survivor"
   },
   {
@@ -162,13 +162,13 @@
   {
    "mint": "GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump",
    "ticker": "$1",
-   "risk": 49,
+   "risk": 45,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-26T22:05:15+00:00",
+   "scored_at": "2026-12-27T01:26:15+00:00",
    "path": "survivor"
   },
   {
@@ -264,19 +264,19 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-26T22:05:15+00:00",
+   "scored_at": "2026-12-27T01:26:15+00:00",
    "path": "young"
   },
   {
    "mint": "Hn459m2vcCEgofdS5HfsCNSpMuJmwj7RkZdZSQ3Kpump",
    "ticker": "GTFS",
-   "risk": 62,
+   "risk": 60,
    "verdict": "SKIP",
    "structural_ok": false,
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-26T22:05:16+00:00",
+   "scored_at": "2026-12-27T01:26:16+00:00",
    "path": "young"
   },
   {
@@ -336,7 +336,31 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-26T22:05:15+00:00",
+   "scored_at": "2026-12-27T01:26:17+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "SubN51L7bwUroSsDpQyNwjNGTScArHRofy64EXEpump",
+   "ticker": "DOF",
+   "risk": 67,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-27T01:26:16+00:00",
+   "path": "young"
+  },
+  {
+   "mint": "dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump",
+   "ticker": "ZANT",
+   "risk": 55,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-27T01:26:06+00:00",
    "path": "young"
   }
  ]
