@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:56:03",
+ "updated": "2026-12-28T02:34:29",
  "coins": [
   {
    "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
@@ -73,30 +73,6 @@
    ],
    "scored_at": "2026-12-27T14:46:43+00:00",
    "path": "survivor"
-  },
-  {
-   "mint": "DHXA8CBnHD5w5t5UjiaJNZsLBX37ae3trhp6DMTqtxMX",
-   "ticker": "IFRG",
-   "risk": 53,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-26T13:34:38+00:00",
-   "path": "young"
-  },
-  {
-   "mint": "4MvoyHyZbUnsj1yy67n85SuC5QtqZDQUq7D3DQ8ppump",
-   "ticker": "FCR",
-   "risk": 60,
-   "verdict": "SKIP",
-   "structural_ok": false,
-   "gates_failed": [
-    "rug-funder link"
-   ],
-   "scored_at": "2026-12-26T13:34:47+00:00",
-   "path": "young"
   },
   {
    "mint": "7XgKeax3riJM36uhdyZgmGd6HL1PjVpz6Eoj2DKspump",
@@ -251,7 +227,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-27T22:55:46+00:00",
+   "scored_at": "2026-12-28T02:34:29+00:00",
    "path": "survivor"
   },
   {
@@ -312,7 +288,7 @@
    "gates_failed": [
     "rug-funder link"
    ],
-   "scored_at": "2026-12-27T22:55:55+00:00",
+   "scored_at": "2026-12-28T02:34:29+00:00",
    "path": "survivor"
   },
   {
@@ -326,6 +302,19 @@
    ],
    "scored_at": "2026-12-27T22:55:54+00:00",
    "path": "young"
+  },
+  {
+   "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
+   "ticker": "SPCX",
+   "risk": 72,
+   "verdict": "SKIP",
+   "structural_ok": false,
+   "gates_failed": [
+    "authorities",
+    "rug-funder link"
+   ],
+   "scored_at": "2026-12-28T02:34:21+00:00",
+   "path": "survivor"
   }
  ]
 }
